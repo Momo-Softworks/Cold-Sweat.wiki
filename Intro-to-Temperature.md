@@ -8,4 +8,8 @@ The main things that affect the player's temperature are part of the world itsel
 * The time of day
 * Nearby blocks, such as lava or ice
 
+### Effects of Temperature
+If the player's temperature is not maintained for long enough and it reaches a critical point (-100 or 100), they will begin to take unblockable damage. Letting your temperature get to this point should be avoided at all costs, because this will slowly lead to death.
+To more accurately monitor your temperature, you can view it in the inventory screen on the top-left.
+
 ### Next Topic: ([Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods))
