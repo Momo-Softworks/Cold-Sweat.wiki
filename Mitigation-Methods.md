@@ -11,7 +11,8 @@ Some great things about waterskins are that they are:
 * Portable
 * Inexpensive
 * Fast
-### But, they are also
+
+But, they are also
 * Temporary
 * Single-use
 
