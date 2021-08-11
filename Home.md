@@ -1,4 +1,4 @@
-![Logo](https://i.imgur.com/8MQNLqv.png)
+                                                      ![Logo](https://i.imgur.com/8MQNLqv.png)
 Official Wiki
 
 ***
