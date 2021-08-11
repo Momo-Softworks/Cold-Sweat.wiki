@@ -4,6 +4,8 @@
 
 
 ### Click a category to get started:
+* Effects of Temperature
+* Mitigation methods
 * Mechanics
 * Blocks
 * Items
