@@ -17,6 +17,7 @@ But, they are also
 * Single-use
 
 
+***
 In a more permanent solution, like a base or outpost, it is possible to stave off the temperature outside with:
 
 ### The Hearth
