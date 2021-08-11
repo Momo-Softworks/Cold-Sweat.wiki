@@ -7,4 +7,4 @@ The main things that affect the player's temperature are part of the world itsel
 * The time of day
 * Nearby blocks, such as lava or ice
 
-### Next Topic: Mitigation Methods
+### Next Topic: [Mitigation Methods]([Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods))
