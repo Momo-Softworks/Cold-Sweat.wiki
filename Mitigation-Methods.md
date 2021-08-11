@@ -24,3 +24,15 @@ In a more permanent solution, like a base or outpost, it is possible to stave of
 This block can make an entire base safe from the elements. To operate, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. 
 
 After a short 1-minute setup time, the hearth will begin emitting room-temperature air. Any player that stands inside this air will be completely safe from whatever the ambient temperature is outside, hot or cold. When the player leaves its radius, though, they are once again exposed to the elements.
+Details about the Hearth:
+* 30-block radius (anything outside of this radius is not regulated)
+* Fuel: Coal, Charcoal, Coal Blocks, Magma Blocks, Lava Buckets (configurable in future versions)
+
+
+***
+There are also solution that do not outright change temperature, but do slow the rate at which your core temperature changes. allowing you to stay in perilous circumstances for longer. Chief among these is:
+
+###Leather Armor & Insulation
+Leather armor naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects. Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the "Insulated" tag. 
+
+Fully insulated armor allows the player to stay in a hot or cold biome for about 3 times as long as regular armor.
