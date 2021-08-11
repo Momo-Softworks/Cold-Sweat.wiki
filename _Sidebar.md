@@ -1,4 +1,4 @@
 ### Navigation:
-*Mechanics
-*Blocks
-*Items
+* Mechanics
+* Blocks
+* Items
