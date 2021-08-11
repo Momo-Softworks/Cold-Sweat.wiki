@@ -31,8 +31,7 @@ Details about the Hearth:
 
 ***
 There are also solutions that do not outright change your body temperature or the ambient temperature, but do slow the rate at which your core temperature changes. allowing you to stay in perilous circumstances for longer. Chief among these is:
-
-###Leather Armor & Insulation
+### Leather Armor & Insulation
 
 Leather armor naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects. Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the "Insulated" tag. 
 
