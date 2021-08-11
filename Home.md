@@ -1,5 +1,5 @@
 ![Logo](https://i.imgur.com/8MQNLqv.png)
-# Official Wiki
+Official Wiki
 
 ***
 
