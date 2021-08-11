@@ -6,6 +6,7 @@ The simplest solution to this problem is to craft:
 These are best for quick outings. To prep them, they must first be filled with water at any water source, then they must be placed into an Ice Box or Boiler. Hovering over them in the inventory, displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa.
 
 To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.
+Some great things about waterskins are that they are:
 * Portable
 * Inexpensive
 * Fast
@@ -13,3 +14,10 @@ But, they are also
 * Temporary
 * Single-use
 
+
+In a more permanent solution, like a base or outpost, it is possible to stave off the temperature outside with:
+
+### The Hearth
+This block can make an entire base safe from the elements. To operate, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. 
+
+After a short 1-minute setup time, the hearth will begin emitting room-temperature air. Any player that stands inside this air will be completely safe from whatever the ambient temperature is outside, hot or cold. When the player leaves its radius, though, they are once again exposed to the elements.
