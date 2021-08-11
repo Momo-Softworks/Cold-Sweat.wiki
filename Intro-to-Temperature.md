@@ -11,6 +11,6 @@ The main things that affect the player's temperature are part of the world itsel
 ### Effects of Temperature
 If the player's temperature is not maintained for long enough and it reaches a critical point, they will begin to take unblockable damage. Letting your temperature get to this point should be avoided at all costs, because this will slowly lead to death.
 
-To more accurately monitor your temperature, you can view it in the inventory screen on the top-left. Temperature is critical when it reaches -100 or 100, but it can go up to -150 or 150
+To accurately monitor your temperature, you can view it in the inventory screen on the top-left. Temperature is critical when it reaches -100 or 100, but it can go up to -150 or 150
 
 ### Next Topic: ([Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods))
