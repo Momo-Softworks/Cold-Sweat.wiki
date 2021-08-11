@@ -4,8 +4,8 @@
 
 
 ### Click a category to get started:
-* Effects of Temperature
-* Mitigation methods
+* [Intro to Temperature](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/intro-to-temperature)
+* [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/mitigation-methods)
 * Mechanics
 * Blocks
 * Items
