@@ -47,7 +47,7 @@ After a short 1-minute setup time, the hearth will begin emitting room-temperatu
 
 <p>It naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects. </p> 
 
-<p class="aligncenter">Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the <img class="marginauto" src="https://i.imgur.com/ZJwI1qa.png" width=85 height=28 /> tag.</p>
+<p>Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the <img src="https://i.imgur.com/ZJwI1qa.png" width=85 height=28 /> tag.</p>
 
 <br></br>
 Fully insulated armor allows the player to stay in a hot or cold biome for about 3 times as long as regular armor. It should be noted that other types of armor have a small amount of natural insulation based on their defense value, so the best setup for long trips would be a set of highly-protective armor that has been insulated with leather.
@@ -56,3 +56,5 @@ Fully insulated armor allows the player to stay in a hot or cold biome for about
 
 <h2>Minecart Insulation</h2>
 
+<p>This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of leather armor or insulated armor, making it an effective and inexpensive way to travel between inter-connected bases safely.</p>
+<p>Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.</p>
