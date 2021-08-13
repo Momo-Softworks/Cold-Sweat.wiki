@@ -2,41 +2,58 @@ Keeping the ambient conditions check is important, but there are often times in 
 
 The simplest solution to this problem is to craft:
 
-### Waterskins
-<p><align="left" src="https://i.imgur.com/Rx83GSH.png" style="float:left;width:10px;height:10px;">
+<h2>Waterskins</h2>
+<p><img align="left" src="https://i.imgur.com/Rx83GSH.png" style="width:100px;height:100px;">
 These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or Boiler. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.</p>
 
 To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.
 
-Some great things about waterskins are that they are:
-* Portable
-* Inexpensive
-* Fast
+<br></br>
+<br></br>
+<p>The most useful things about waterskins are that they are:</p>
+<ul>
+<li>Portable</li>
+<li>Inexpensive</li>
+<li>Fast</li>
+</ul>
+<p>However, they are also</p>
+<ul>
+<li>Temporary</li>
+<li>Single-use</li>
+</ul>
+<br></br>
+<h2>The Hearth</h2>
+<p><img align="left" src="https://i.imgur.com/loXOvsE.png" width=108 height=216>In a more permanent solution, like a base or outpost, a hearth is a more apt solution to stave off the elements. In the long run, is it much less to operate and does not have to be constantly monitored.</p>
 
-However, they are also
-* Temporary
-* Single-use
-
-
-***
-In a more permanent solution, like a base or outpost, it is possible to stave off the temperature outside with:
-
-### The Hearth
-This block can make an entire base safe from the elements. To operate, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. 
+<p>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will not be safe, even if it's still within your base. It is possible to use multiple hearths, however, so large bases are not out of the question. </p>
 
 After a short 1-minute setup time, the hearth will begin emitting room-temperature air. Any player that stands inside this air will be completely safe from whatever the ambient temperature is outside, hot or cold. When the player leaves its radius, though, they are once again exposed to the elements.
-Details about the Hearth:
-* 30-block radius (anything outside of this radius is not regulated)
-* Fuel: Coal, Charcoal, Coal Blocks, Magma Blocks, Lava Buckets (configurable in future versions)
-
+<br></br>
+<br></br>
+<h3>To summarize:</h3>
+<ul>
+<li>The hearth is best used in bases or outposts</li>
+<li>It has a 30-block radius, but it is possible to use multiple if one hearth is not enough</li>
+<li>It accepts Coal, Charcoal, Coal Blocks, Magma Blocks, and Lava Buckets as fuel</li>
+<li><b>Before the hearth can be used, it has to have completed its 1-minute setup first</b></li>
+<li>The hearth both cools and heats the surrounding area to be perfectly livable</li>
+</ul>
 
 ***
-There are also solutions that do not outright change your body temperature or the ambient temperature, but do slow the rate at which your core temperature changes, allowing you to stay in perilous circumstances for longer. Chief among these is:
-### Leather Armor & Insulation
 
-Leather armor naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects. Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the "Insulated" tag. 
+<h2>Leather Armor & Insulation</h2>
 
-Fully insulated armor allows the player to stay in a hot or cold biome for about 3 times as long as regular armor.
+<p><img align="left" src="https://i.imgur.com/aOVuRIp.png" width=120 height=120> There are also solutions that do not outright change your body temperature or the ambient temperature, but do slow the rate at which your core temperature changes, allowing you to stay in perilous circumstances for longer. Leather Armor is chief among these. </p> 
 
-### Minecart Insulation
+<p>It naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects. </p> 
+
+<p>Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the 
+<img src="https://i.imgur.com/ZJwI1qa.png" width=85 height=28/> tag.</p>
+
+<br></br>
+Fully insulated armor allows the player to stay in a hot or cold biome for about 3 times as long as regular armor. It should be noted that other types of armor have a small amount of natural insulation based on their defense value, so the best setup for long trips would be a set of highly-protective armor that has been insulated with leather.
+
+<br></br>
+
+<h2>Minecart Insulation</h2>
 
