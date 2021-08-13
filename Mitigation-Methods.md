@@ -2,8 +2,8 @@ Keeping the ambient conditions check is important, but there are often times in 
 
 The simplest solution to this problem is to craft:
 
-<align="middle">### Waterskins
-<img align="left" src="https://i.imgur.com/Rx83GSH.png">These are best for quick outings. To prep them, they must first be filled with water at any water source, then they must be placed into an Ice Box or Boiler. Hovering over them in the inventory, displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa.
+### Waterskins
+<img align="left" src="https://i.imgur.com/Rx83GSH.png" style="width:400px;height:400px;">These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or Boiler. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.
 
 To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.
 
@@ -12,7 +12,7 @@ Some great things about waterskins are that they are:
 * Inexpensive
 * Fast
 
-But, they are also
+However, they are also
 * Temporary
 * Single-use
 
