@@ -4,7 +4,7 @@ The simplest solution to this problem is to craft:
 
 Waterskins
 ----------
-<img align="left" src="https://i.imgur.com/Rx83GSH.png" width=120 height=120>
+<img align="left" src="https://i.imgur.com/fmOCPVv.png" width=120 height=120>
 
 These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or [Boiler]. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.
 
