@@ -6,7 +6,7 @@ Waterskins
 ----------
 <img align="left" src="https://i.imgur.com/fmOCPVv.png" width=120 height=145>
 
-These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or [Boiler]. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.
+These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an [Ice Box] or [Boiler]. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.
 
 To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.
 
@@ -57,7 +57,9 @@ Fully insulated armor allows the player to stay in a hot or cold biome for about
 
 Minecart Insulation
 -------------------
-<img align="left" src="https://i.imgur.com/XUV8quz.png" width=120 height=120>This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of leather armor or insulated armor, making it an effective and inexpensive way to travel between inter-connected bases safely.
+<img align="left" src="https://i.imgur.com/XUV8quz.png" width=120 height=120>
+
+This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of [leather armor] or [insulated armor], making it an effective and inexpensive way to travel between inter-connected bases safely.
 
 Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.
 
@@ -67,3 +69,6 @@ Others
 Potions of Fire Resistance and Ice Resistance will completely protect the player against their respective temperatures. Ice Resistance potions can be crafted by brewing packed ice with awkward potions.
 
 [boiler]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Blocks#boiler
+[ice box]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Blocks#ice-box
+[leather armor]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#leather-armor--insulation
+[insulated armor]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#leather-armor--insulation
