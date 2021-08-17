@@ -20,6 +20,6 @@ The Ice Box is a technical block that is used to cool down [Waterskins]. It acce
 While the Ice Box has fuel remaining, it will attempt to decrease the temperature of any [Waterskins] in its input slots (up to their minimum temperature of 50 °F by default). The amount of remaining fuel can be seen in its in-gui fuel gauge.
 
 <br></br>
-The Ice Box slowly loses fuel over time, regardless of whether or not it is cooling any items. It is advised to provide it fuel only when necessary to avoid wasting resources. It can be crafted by placing cobblestone in a reverse-piston-like pattern with 3 planks at the top, cobblestone at the sides and bottom, and a bucket in the middle.
+The Ice Box slowly loses fuel over time, regardless of whether or not it is cooling any items. It is advised to provide it fuel only when necessary to avoid wasting resources. It can be crafted by placing cobblestone in a reverse-piston-like pattern, with 3 cobblestone at the top, planks at the sides and bottom, and a bucket in the middle.
 
 [waterskins]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#waterskins
