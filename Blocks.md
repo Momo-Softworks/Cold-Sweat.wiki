@@ -26,7 +26,7 @@ The Ice Box slowly loses fuel over time, regardless of whether or not it is cool
 
 Hearth
 ------
-<img align="left" src="https://i.imgur.com/sHtdbHL.png" width=108 height=240>
+<img align="left" src="https://i.imgur.com/6HciAW0.png" width=108 height=270>
 
 The Hearth is a technical block that is designed to be a more permanent solution to uninhabitable temperatures. As long as it is provided fuel, it will fill the 30-block radius around it with temperature-controlled air that keeps the player within the perfect habitable temperature. 
 
@@ -36,7 +36,7 @@ The Hearth is a technical block that is designed to be a more permanent solution
 > To remedy this, the hearth is planned to be replaced by a multi-tier system of multiple hearth-like blocks; with the most simple hearth being inexpensive and small, but ineffective, and the most powerful hearth being a relatively end-game multi-block structure that serves as a definitive solution.  
 > ***This rework is planned to be implemented in Cold Sweat 2.0***
 
-
+<br></br>
 #### Quoted from [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#the-hearth)
 <p><blockquote>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will not be safe, even if it's still within your base. It is possible to use multiple hearths, however, so large bases are not out of the question.
 
