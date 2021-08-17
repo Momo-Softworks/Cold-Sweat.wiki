@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="Cold-Sweat-Rework-Forge/blob/master/wiki-css.css">
+<link rel="stylesheet" href="/Cold-Sweat-Rework-Forge/blob/master/wiki-css.css">
 <body>
 <p>Keeping the ambient conditions check is important, but there are often times in which these conditions are out of the player's control, or going into dangerous territory is required (like the Nether). There are many tools at the player's disposal to face harsh conditions, but preparation is crucial.</p>
 
