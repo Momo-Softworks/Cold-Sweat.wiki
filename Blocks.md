@@ -39,7 +39,9 @@ The Hearth is a technical block that is designed to be a more permanent solution
 
 
 #### Quoted from [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#the-hearth)
-<p><blockquote>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will not be safe, even if it's still within your base. It is possible to use multiple hearths, however, so large bases are not out of the question.</blockquote></p>
+>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks.  
+>
+>Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will not be safe, even if it's still within your base. It is possible to use multiple hearths, however, so large bases are not out of the question.
 
 It can be crafted with 5 cobblestone in a boat-like formation, a furnace in the middle, and an iron ingot in the top-right.
 
