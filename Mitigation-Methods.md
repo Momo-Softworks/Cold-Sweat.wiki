@@ -56,5 +56,5 @@ Fully insulated armor allows the player to stay in a hot or cold biome for about
 
 <h2>Minecart Insulation</h2>
 
-<p>This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of leather armor or insulated armor, making it an effective and inexpensive way to travel between inter-connected bases safely.</p>
+<p><img align="left" src="https://i.imgur.com/XUV8quz.png" width=120 height=120>This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of leather armor or insulated armor, making it an effective and inexpensive way to travel between inter-connected bases safely.</p>
 <p>Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.</p>
