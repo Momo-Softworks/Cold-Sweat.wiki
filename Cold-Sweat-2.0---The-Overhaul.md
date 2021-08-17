@@ -2,8 +2,9 @@ Cold Sweat is currently undergoing a complete back-to-front overhaul to make it 
 
 Aside from backend improvements, there are a number of balancing and quality-of-life improvements that have already been implemented in development.  
 
-#### Here is a complete list of my progress on the overhaul/what has been changed:
 
+<details>
+<summary><b>Here is a complete list of my progress on the overhaul/what has been changed</b></summary>
 <code>
 
 - **Reworked how temperature works in its entirety. You, the player, probably won't see much change, but this new system is completely different under the hood**
@@ -39,3 +40,23 @@ Aside from backend improvements, there are a number of balancing and quality-of-
     - Fine-tuned some of the textures for consistency/clarity
     - Its position on-screen will be able to be changed in the future
 </code>
+</details>
+
+There are also some features that are conceptually planned but have not been fully realized yet:  
+
+<details>
+<summary>Future additions</summary>
+<code>
+
+If you've read the [Blocks] section of the wiki, you've likely seen that the Hearth will be getting an overhaul of its own when Cold Sweat 2.0 comes out. This is to do something about the fact that gaining near-total immunity via the hearth is an early-game venture, and from that point the danger of the mod drops off significantly.
+<br></br>
+The details of this change have not been completely ironed out, but here's a general idea of how it will work on a conceptual level:
+- There will be 3 tiers of "hearth" that progressively give more resistance to the elements (I use "hearth" in quotations because the other tiers will likely be called something different)
+
+- The first tier will likely be a revamped version of the current hearth. It will be significantly less effective against the elements, have a smaller radius, and require both cold and hot items to function properly.
+
+- The second tier will be a marked upgrade from the first, with a much larger radius and more cooling/heating potential. It should also be able to accept more items as fuel be able to process those items more efficiently, like crude oil vs. gasoline. It will again require both hot and hold items to operate properly
+
+- I have big plans for the third tier, which is easily the thing I'm the most excited about making. It will be a rather large multi-block structure that has to be pumped full of various hot and cold fuel items into its deep reservoir to function. It'd be fun if it relied on some kind of unstable ender technology that has to be monitored or else it would malfunction or something, so it's not quite set-and-forget. It would obviously be an end-game item for when the player is already powerful enough that they shouldn't still be bound by the effects of temperature. It will have a much larger radius than the current hearth and provide complete immunity to the elements
+</code>
+</details>
