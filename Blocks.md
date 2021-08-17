@@ -28,10 +28,37 @@ Hearth
 ------
 <img align="left" src="https://i.imgur.com/loXOvsE.png" width=108 height=216>
 
-**The Hearth is covered in much greater detail** [here](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#the-hearth)
-
 The Hearth is a technical block that is designed to be a more permanent solution to uninhabitable temperatures. As long as it is provided fuel, it will fill the 30-block radius around it with temperature-controlled air that keeps the player within the perfect habitable temperature. 
+
+#### Quoted from [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#the-hearth)
+<pre><blockquote>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and
+magma blocks. Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will 
+not be safe, even if it's still within your base. It is possible to use multiple hearths, however, so large bases are not out of 
+the question.
+
+After a short 1-minute setup time, the hearth will begin emitting room-temperature air. Any player that stands inside this air 
+will be completely safe from whatever the ambient temperature is outside, hot or cold. When the player leaves its radius, 
+though, they are once again exposed to the elements.</blockquote></pre>
 
 It can be crafted with 5 cobblestone in a boat-like formation, a furnace in the middle, and an iron ingot in the top-right.
 
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+
+Sewing Table
+------------
+<img align="left" src="https://i.imgur.com/RWMkPxl.png" width=120 height=120>
+
+The Sewing Table is a crafting station that is used to combine any piece of armor with the temperature-resistant effects of [leather armor], giving it the <img src="https://i.imgur.com/sZnK5g3.png" width=72 height=13 /> tag. This process destroys the leather item, so it is advised to be cautious about what pieces of armor you insulate.
+
+The Sewing Table is a relatively early-game item as long as you have access to leather. To craft it, place 6 planks in a sideways-door-like formation with 3 wool at the top.
+
+
+#### Quoted from [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#leather-armor--insulation)
+> Fully insulated armor allows the player to stay in a hot or cold biome for about 3 times as long as regular armor. It should be noted that other types of armor have a small amount of natural insulation based on their defense value, so the best setup for long trips would be a set of highly-protective armor that has been insulated with leather.
+
 [waterskins]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#waterskins
+[leather armor]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#leather-armor--insulation
