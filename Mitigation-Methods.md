@@ -1,8 +1,8 @@
-<link rel="stylesheet" href="Cold-Sweat-Rework-Forge/wiki-css.css">
+<link rel="stylesheet" href="Cold-Sweat-Rework-Forge/blob/master/wiki-css.css">
 <body>
-Keeping the ambient conditions check is important, but there are often times in which these conditions are out of the player's control, or going into dangerous territory is required (like the Nether). There are many tools at the player's disposal to face harsh conditions, but preparation is crucial.
+<p>Keeping the ambient conditions check is important, but there are often times in which these conditions are out of the player's control, or going into dangerous territory is required (like the Nether). There are many tools at the player's disposal to face harsh conditions, but preparation is crucial.</p>
 
-The simplest solution to this problem is to craft:
+<p>The simplest solution to this problem is to craft:</p>
 
 <h2>Waterskins</h2>
 <img class="bottomPadding" align="left" src="https://i.imgur.com/Rx83GSH.png" width=120 height=120>
