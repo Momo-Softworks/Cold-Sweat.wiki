@@ -4,6 +4,7 @@ The simplest solution to this problem is to craft:
 
 <h2>Waterskins</h2>
 <p><img align="left" src="https://i.imgur.com/Rx83GSH.png" width=120 height=120>
+<img align="left" src="https://i.imgur.com/xHhTKco.png" width=120 height=20>
 These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or <a href="https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Blocks#boiler">Boiler</a>. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.</p>
 
 <p>To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.</p>
