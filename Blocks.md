@@ -47,7 +47,6 @@ It can be crafted with 5 cobblestone in a boat-like formation, a furnace in the 
 
 <br></br>
 <br></br>
-<br></br>
 
 
 
