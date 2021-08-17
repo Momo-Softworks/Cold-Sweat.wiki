@@ -22,4 +22,16 @@ While the Ice Box has fuel remaining, it will attempt to decrease the temperatur
 <br></br>
 The Ice Box slowly loses fuel over time, regardless of whether or not it is cooling any items. It is advised to provide it fuel only when necessary to avoid wasting resources. It can be crafted by placing cobblestone in a reverse-piston-like pattern, with 3 cobblestone at the top, planks at the sides and bottom, and a bucket in the middle.
 
+<br></br>
+
+Hearth
+------
+<img align="left" src="https://i.imgur.com/loXOvsE.png" width=108 height=216>
+
+**The Hearth is covered in much greater detail** [here](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#the-hearth)
+
+The Hearth is a technical block that is designed to be a more permanent solution to uninhabitable temperatures. As long as it is provided fuel, it will fill the 30-block radius around it with temperature-controlled air that keeps the player within the perfect habitable temperature. 
+
+It can be crafted with 5 cobblestone in a boat-like formation, a furnace in the middle, and an iron ingot in the top-right.
+
 [waterskins]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#waterskins
