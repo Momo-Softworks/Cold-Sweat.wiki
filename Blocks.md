@@ -1,6 +1,6 @@
 Boiler
 ------
-<img align="left" src="https://i.imgur.com/8wZwIR7.png" width=130 height=130> 
+<img align="left" src="https://i.imgur.com/8wZwIR7.png" width=130 height=135> 
 
 The Boiler is a technical block that is used to heat up [Waterskins]. It accepts **Coal, Charcoal, Coal Blocks, Magma Blocks, and Lava** (ordered least to greatest value) as fuel. The front of the block will appear "lit" when valid fuel has been given.
 
