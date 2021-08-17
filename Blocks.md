@@ -35,7 +35,7 @@ The Hearth is a technical block that is designed to be a more permanent solution
 
 > To remedy this, the hearth is planned to be replaced by a multi-tier system of multiple hearth-like blocks; with the most simple hearth being inexpensive and small, but ineffective, and the most powerful hearth being a relatively end-game multi-block structure that serves as a definitive solution.  
 
-<h5><i>This rework is planned to be implemented in Cold Sweat 2.0<i></h5>
+##### *This rework is planned to be implemented in [Cold Sweat 2.0]*
 
 
 #### Quoted from [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#the-hearth)
@@ -64,3 +64,4 @@ The Sewing Table is a relatively early-game item as long as you have access to l
 
 [waterskins]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#waterskins
 [leather armor]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#leather-armor--insulation
+[cold sweat 2.0]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Cold-Sweat-2.0-(The-Overhaul)
