@@ -5,6 +5,7 @@ The main things that affect the player's temperature are part of the world itsel
 
 **The main things that affect the player's temperature are:**
 * The temperature of biomes around the player
+    * Biome temperature is a default feature of vanilla Minecraft and most mods should support biome temperature as well
 * The time of day
 * Nearby blocks, such as lava or ice
 
