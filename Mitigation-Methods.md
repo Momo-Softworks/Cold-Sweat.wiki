@@ -1,14 +1,14 @@
-<link rel="stylesheet" href="https://raw.githubusercontent.com/MikulGamour/Cold-Sweat-Rework-Forge/master/wiki-css">
-<body>
-<p>Keeping the ambient conditions check is important, but there are often times in which these conditions are out of the player's control, or going into dangerous territory is required (like the Nether). There are many tools at the player's disposal to face harsh conditions, but preparation is crucial.</p>
+Keeping the ambient conditions check is important, but there are often times in which these conditions are out of the player's control, or going into dangerous territory is required (like the Nether). There are many tools at the player's disposal to face harsh conditions, but preparation is crucial.
 
-<p>The simplest solution to this problem is to craft:</p>
+The simplest solution to this problem is to craft:
 
-<h2>Waterskins</h2>
-<img class="bottomPadding" align="left" src="https://i.imgur.com/Rx83GSH.png" width=120 height=120>
-<p>These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or <a href="https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Blocks#boiler">Boiler</a>. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.</p>
+Waterskins
+----------
+<img align="left" src="https://i.imgur.com/Rx83GSH.png" width=120 height=120>
 
-<p>To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.</p>
+These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or [Boiler]. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.
+
+To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.
 
 <br></br>
 <p>The most useful things about waterskins are that they are:</p>
@@ -55,13 +55,15 @@ Fully insulated armor allows the player to stay in a hot or cold biome for about
 
 <br></br>
 
-<h2>Minecart Insulation</h2>
+Minecart Insulation
+-------------------
+<img align="left" src="https://i.imgur.com/XUV8quz.png" width=120 height=120>This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of leather armor or insulated armor, making it an effective and inexpensive way to travel between inter-connected bases safely.
 
-<p><img align="left" src="https://i.imgur.com/XUV8quz.png" width=120 height=120>This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of leather armor or insulated armor, making it an effective and inexpensive way to travel between inter-connected bases safely.</p>
-<p>Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.</p>
-<br></br>
+Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.
 
-<h2>Others</h2>
-<h3>Potions</h3>
-<p>Potions of Fire Resistance and Ice Resistance will completely protect the player against their respective temperatures. Ice Resistance potions can be crafted by brewing packed ice with awkward potions</p>
-</body>
+Others
+------
+### Potions
+Potions of Fire Resistance and Ice Resistance will completely protect the player against their respective temperatures. Ice Resistance potions can be crafted by brewing packed ice with awkward potions.
+
+[boiler]: https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Blocks#boiler
