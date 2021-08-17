@@ -1,7 +1,11 @@
 Cold Sweat is currently undergoing a complete back-to-front overhaul to make it more streamlined, fix hacky programming, introduce inter-mod compatibility, and make future development easier. This does unfortunately mean that development on the current version of Cold Sweat has slowed down substantially, but it will all be worth it when the 2.0 update finally drops.
 
-Aside from backend improvements, there are a number of balancing and quality-of-life improvements that have already been implemented in development.   
-### Here is a complete list of my progress on the overhaul/what has been changed:
+Aside from backend improvements, there are a number of balancing and quality-of-life improvements that have already been implemented in development.  
+
+#### Here is a complete list of my progress on the overhaul/what has been changed:
+
+<code>
+
 - **Reworked how temperature works in its entirety. You, the player, probably won't see much change, but this new system is completely different under the hood**
     - Each thing that can affect your temperature (the biome you're in, the time of day, nearby blocks, etc.) is stored in a list attached to the player. 
     - This is a much more modular approach than the previous hard-coded method, and it also means that it should be easy for other mod developers to add inter- 
@@ -34,3 +38,4 @@ Aside from backend improvements, there are a number of balancing and quality-of-
     - It now has additional animations and stages for more precision
     - Fine-tuned some of the textures for consistency/clarity
     - Its position on-screen will be able to be changed in the future
+</code>
