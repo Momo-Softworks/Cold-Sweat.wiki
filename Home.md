@@ -1,3 +1,5 @@
-<p align="center"><img src="https://i.imgur.com/8MQNLqv.png"></p>
-<h3 align="center">The Official Wiki</h3>
+<p align="center"><img src="https://i.imgur.com/V95nU13.png" width=600 height=600></p>
+
+<br></br>
+### Welcome to the Wiki!
 
