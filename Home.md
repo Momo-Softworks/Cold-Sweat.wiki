@@ -1,11 +1,5 @@
-![Logo](https://i.imgur.com/8MQNLqv.png) 
+<center><img src="https://i.imgur.com/8MQNLqv.png"></center>
+<center>This is an image</center>
+
 ### The Official Wiki
-***
 
-
-### Click a category to get started:
-* [Intro to Temperature](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/intro-to-temperature)
-* [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/mitigation-methods)
-* Mechanics
-* Blocks
-* Items
