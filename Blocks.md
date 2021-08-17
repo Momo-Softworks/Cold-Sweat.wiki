@@ -34,7 +34,7 @@ The Hearth is a technical block that is designed to be a more permanent solution
 > In current versions, the Hearth is essentially an end-game product that Completely defends against the effects of temperature.
 
 > To remedy this, the hearth is planned to be replaced by a multi-tier system of multiple hearth-like blocks; with the most simple hearth being inexpensive and small, but ineffective, and the most powerful hearth being a relatively end-game multi-block structure that serves as a definitive solution.  
-##### ***This rework is planned to be implemented in Cold Sweat 2.0***
+##### ***      This rework is planned to be implemented in Cold Sweat 2.0***
 
 
 #### Quoted from [Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods#the-hearth)
