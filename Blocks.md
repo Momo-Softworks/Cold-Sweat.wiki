@@ -30,7 +30,7 @@ Hearth
 
 The Hearth is a technical block that is designed to be a more permanent solution to uninhabitable temperatures. As long as it is provided fuel, it will fill the 30-block radius around it with temperature-controlled air that keeps the player within the perfect habitable temperature. 
 
-**Future Versions:**
+> #### **Future Versions:**
 > In current versions, the Hearth is essentially an end-game product that Completely defends against the effects of temperature.
 
 > To remedy this, the hearth is planned to be replaced by a multi-tier system of multiple hearth-like blocks; with the most simple hearth being inexpensive and small, but ineffective, and the most powerful hearth being a relatively end-game multi-block structure that serves as a definitive solution.  
