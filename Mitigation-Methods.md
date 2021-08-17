@@ -48,7 +48,7 @@ After a short 1-minute setup time, the hearth will begin emitting room-temperatu
 
 <p>It naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects. </p> 
 
-<p>Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the <img src="https://i.imgur.com/ZJwI1qa.png" width=85 height=28 /> tag.</p>
+<p>Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the <img src="https://i.imgur.com/x6nFeQn.png" width=85 height=23 /> tag.</p>
 
 <br></br>
 Fully insulated armor allows the player to stay in a hot or cold biome for about 3 times as long as regular armor. It should be noted that other types of armor have a small amount of natural insulation based on their defense value, so the best setup for long trips would be a set of highly-protective armor that has been insulated with leather.
