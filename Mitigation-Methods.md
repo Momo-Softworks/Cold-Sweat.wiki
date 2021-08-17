@@ -44,11 +44,9 @@ After a short 1-minute setup time, the hearth will begin emitting room-temperatu
 
 <h2>Leather Armor & Insulation</h2>
 
-<p><img align="left" src="https://i.imgur.com/aOVuRIp.png" width=120 height=120> There are also solutions that do not outright change your body temperature or the ambient temperature, but do slow the rate at which your core temperature changes, allowing you to stay in perilous circumstances for longer. Leather Armor is chief among these. </p> 
+<img align="left" src="https://i.imgur.com/aOVuRIp.png" width=120 height=120> There are also solutions that do not outright change your body temperature or the ambient temperature, but do slow the rate at which your core temperature changes, allowing you to stay in perilous circumstances for longer. Leather Armor is chief among these.
 
-<p>It naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects. </p> 
-
-<p>Additionally, the Sewing Table can be used to combine any piece of armor with the temperature-resistant effects of leather, giving it the <img src="https://i.imgur.com/x6nFeQn.png" width=85 height=23 /> tag.</p>
+It naturally has a bit of resistance to temperature, so wearing it allows the player to harness its effects.
 
 <br></br>
 Fully insulated armor allows the player to stay in a hot or cold biome for about 3 times as long as regular armor. It should be noted that other types of armor have a small amount of natural insulation based on their defense value, so the best setup for long trips would be a set of highly-protective armor that has been insulated with leather.
