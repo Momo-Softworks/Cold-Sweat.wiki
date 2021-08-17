@@ -26,7 +26,7 @@ The Ice Box slowly loses fuel over time, regardless of whether or not it is cool
 
 Hearth
 ------
-<img align="left" src="https://i.imgur.com/6HciAW0.png" width=108 height=260>
+<img align="left" src="https://i.imgur.com/6HciAW0.png" width=108 height=270>
 
 The Hearth is a technical block that is designed to be a more permanent solution to uninhabitable temperatures. As long as it is provided fuel, it will fill the 30-block radius around it with temperature-controlled air that keeps the player within the perfect habitable temperature. 
 
