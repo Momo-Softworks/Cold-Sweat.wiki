@@ -1,4 +1,4 @@
-**Quick Navigation:**
+### Quick Navigation:
 
 [Home] - [Intro to Temperature] - [Mitigation Methods] - [Blocks] - Items
 
