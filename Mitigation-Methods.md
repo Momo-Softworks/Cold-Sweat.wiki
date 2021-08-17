@@ -1,9 +1,11 @@
+<link rel="stylesheet" href="Cold-Sweat-Rework-Forge/wiki-css.css">
+<body>
 Keeping the ambient conditions check is important, but there are often times in which these conditions are out of the player's control, or going into dangerous territory is required (like the Nether). There are many tools at the player's disposal to face harsh conditions, but preparation is crucial.
 
 The simplest solution to this problem is to craft:
 
 <h2>Waterskins</h2>
-<img style="padding: 0px 0px 20px 0px" align="left" src="https://i.imgur.com/Rx83GSH.png" width=120 height=120>
+<img class="bottomPadding" align="left" src="https://i.imgur.com/Rx83GSH.png" width=120 height=120>
 <p>These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an Ice Box or <a href="https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Blocks#boiler">Boiler</a>. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.</p>
 
 <p>To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.</p>
@@ -62,3 +64,4 @@ Fully insulated armor allows the player to stay in a hot or cold biome for about
 <h2>Others</h2>
 <h3>Potions</h3>
 <p>Potions of Fire Resistance and Ice Resistance will completely protect the player against their respective temperatures. Ice Resistance potions can be crafted by brewing packed ice with awkward potions</p>
+</body>
