@@ -31,7 +31,7 @@ Aside from backend improvements, there are a number of balancing and quality-of-
         - These changes will also be applied to the Ice Box when it is finished
 - **Damage done by having a critical body temp now scales with difficulty**
 - **Re-added Waterskins**
-    - When you fill them, their initial temperature is now based on the tempearture of the biome that the water is from
+    - When you fill them, their initial temperature is now based on the temperature of the biome that the water is from
     - Filled Waterskins are in your hotbar will slowly cool/warm you, but they will also slowly lose their potency
         - Filled Waterskins in your main inventory do not do this
     - More smart with how they are placed in the inventory when you fill/empty them (namely, they will try to stay in your hand or stack when possible)
