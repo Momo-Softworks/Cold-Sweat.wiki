@@ -45,7 +45,7 @@ Aside from backend improvements, there are a number of balancing and quality-of-
 There are also some features that are conceptually planned but have not been fully realized yet:  
 
 <details>
-<summary>Future additions</summary>
+<summary><b>Future additions</b></summary>
 <code>
 
 If you've read the [Blocks] section of the wiki, you've likely seen that the Hearth will be getting an overhaul of its own when Cold Sweat 2.0 comes out. This is to do something about the fact that gaining near-total immunity via the hearth is an early-game venture, and from that point the danger of the mod drops off significantly.
