@@ -18,7 +18,7 @@ The ambient temperature is located to the right of the hotbar at all times. The 
 
 
 
-<img align="left" src="https://i.imgur.com/Bj72otL.png">
+<img align="left" src="https://i.imgur.com/sxkaAvH.png">
 
 #### Ambient Temperature
 When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. Hot biomes, like Savannas and Mesas, might require some cold Waterskins to traverse safely.
