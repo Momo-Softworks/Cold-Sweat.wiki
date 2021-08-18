@@ -57,6 +57,8 @@ The details of this change have not been completely ironed out, but here's a gen
 
 - The second tier will be a marked upgrade from the first, with a much larger radius and more cooling/heating potential. It should also be able to accept more items as fuel be able to process those items more efficiently, like crude oil vs. gasoline. It will again require both hot and hold items to operate properly
 
-- I have big plans for the third tier, which is easily the thing I'm the most excited about making. It will be a rather large multi-block structure that has to be pumped full of various hot and cold fuel items into its deep reservoir to function. It'd be fun if it relied on some kind of unstable ender technology that has to be monitored or else it would malfunction or something, so it's not quite set-and-forget. It would obviously be an end-game item for when the player is already powerful enough that they shouldn't still be bound by the effects of temperature. It will have a much larger radius than the current hearth and provide complete immunity to the elements
+- I have big plans for the third tier, which is easily the thing I'm the most excited about making. It will be a rather large multi-block structure that has to be pumped full of various hot and cold fuel items into its deep reservoir to function. 
+
+    It'd be fun if it relied on some kind of unstable ender technology that has to be monitored or else it would malfunction or something, so it's not quite set-and-forget. It would obviously be an end-game item for when the player is already powerful enough that they shouldn't still be bound by the effects of temperature. It will have a much larger radius than the current hearth and provide complete immunity to the elements
 </code>
 </details>
