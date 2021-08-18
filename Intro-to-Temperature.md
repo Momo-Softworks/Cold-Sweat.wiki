@@ -16,13 +16,29 @@ If the player's temperature is not maintained for long enough and it reaches a c
 
 The ambient temperature is located to the right of the hotbar at all times. The frame around the temperature will change depending on the conditions outside to clearly convey what different temperatures mean. 
 
-<img align="left" src="https://i.imgur.com/rRkdx4F.png">
+
+
+<img align="left" src="https://i.imgur.com/Bj72otL.png">
 
 #### Ambient Temperature
-When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical.
+When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. Hot biomes, like Savannas and Mesas, might require some cold Waterskins to traverse safely.
 
 Likewise, when the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical.
 
-<img align="left" src="https://i.imgur.com/E2lg9wG.png">
+The time of day is also responsible for a large portion of what makes up the ambient temperature. It is hottest at noon, adding up to 10 °F (6 °C) to the total. It is coldest at midnight, where it can be up to 10 °F (6 °C) colder. 
+ 
+Deserts are a unique biome in that they are unbearably hot during the day, but are bitingly cold at night. This is by design, as real deserts are very similar because heat does not stay in the loose sand for long.
+
+<br></br>
+
+
+<p align="left"><img src="https://i.imgur.com/odVRM0f.png"></p>
+
+#### Body Temperature
+
+
+
+<br></br>
+
 
 ### Next Topic: ([Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods))
