@@ -19,9 +19,9 @@ The ambient temperature is located to the right of the hotbar at all times. The 
 <img align="left" src="https://i.imgur.com/rRkdx4F.png">
 
 #### Hot Temperatures
-When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. If your body temperature is below 0 when this occurs, then it must first heat up to 0 before it begins increasing, adding a sort of buffer. 
+When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical.
 
 #### Cold Temperatures
-When the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical. If your body temperature is above 0 when this occurs, then it must first cool down to 0 before it begins decreasing, adding a sort of buffer. 
+When the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical.
 
 ### Next Topic: ([Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods))
