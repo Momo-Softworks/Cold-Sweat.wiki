@@ -19,11 +19,12 @@ If the player's temperature is not maintained for long enough and it reaches a c
 ### Monitoring Temperature
 
 
-<img align="left" src="https://i.imgur.com/sxkaAvH.png">
+<img align="left" src="https://i.imgur.com/9ctauik.png">
 
 #### Ambient Temperature
 
-The ambient temperature is located to the right of the hotbar at all times. The frame around the temperature will change depending on the conditions outside to clearly convey what different temperatures mean. 
+The ambient temperature is located to the right of the hotbar at all times. The frame around the temperature will change depending on the conditions outside to clearly convey what different temperatures mean.  
+
 When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. Hot biomes, like Savannas and Mesas, might require some cold Waterskins to traverse safely.
 
 Likewise, when the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical.
