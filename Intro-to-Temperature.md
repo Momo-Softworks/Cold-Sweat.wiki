@@ -9,18 +9,21 @@ The main things that affect the player's temperature are part of the world itsel
 * The time of day
 * Nearby blocks, such as lava or ice
 
+<br></br>
+
 ### Effects of Temperature
 If the player's temperature is not maintained for long enough and it reaches a critical point, they will begin to take unblockable damage. Letting your temperature get to this point should be avoided at all costs, because this will slowly lead to death.
 
+<br></br>
+
 ### Monitoring Temperature
-
-The ambient temperature is located to the right of the hotbar at all times. The frame around the temperature will change depending on the conditions outside to clearly convey what different temperatures mean. 
-
 
 
 <img align="left" src="https://i.imgur.com/sxkaAvH.png">
 
 #### Ambient Temperature
+
+The ambient temperature is located to the right of the hotbar at all times. The frame around the temperature will change depending on the conditions outside to clearly convey what different temperatures mean. 
 When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. Hot biomes, like Savannas and Mesas, might require some cold Waterskins to traverse safely.
 
 Likewise, when the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical.
@@ -30,7 +33,6 @@ The time of day is also responsible for a large portion of what makes up the amb
 Deserts are a unique biome in that they are unbearably hot during the day, but are bitingly cold at night. This is by design, as real deserts are very similar because heat does not stay in the loose sand for long.
 
 <br></br>
-
 
 <img align="left" src="https://i.imgur.com/36qJwjB.png">
 
