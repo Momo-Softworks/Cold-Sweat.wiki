@@ -30,6 +30,7 @@ When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body
 Likewise, when the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical.
 
 The time of day is also responsible for a large portion of what makes up the ambient temperature. It is hottest at noon, adding up to 10 °F (6 °C) to the total. It is coldest at midnight, where it can be up to 10 °F (6 °C) colder.  
+
 Hot, sandy biomes like the Desert unique in that they are unbearably hot during the day, but bitingly cold at night. This is by design, as real deserts are very similar because heat does not stay in the loose sand for long.
 
 <br></br>
