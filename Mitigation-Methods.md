@@ -26,7 +26,7 @@ To use them, right-click with it in your hand to pour its water over yourself. T
 
 ## The Hearth
 
-<p><img align="left" src="https://i.imgur.com/sHtdbHL.png" width=108 height=240>In a more permanent solution, like a base or outpost, a hearth is a more apt solution to stave off the elements. In the long run, is it much less to operate and does not have to be constantly monitored.</p>
+<p><img align="left" src="https://i.imgur.com/6HciAW0.png" width=108 height=240>In a more permanent solution, like a base or outpost, a hearth is a more apt solution to stave off the elements. In the long run, is it much less to operate and does not have to be constantly monitored.</p>
 
 <p>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will not be safe, even if it's still within your base. It is possible to use multiple hearths, however, so large bases are not out of the question. </p>
 
