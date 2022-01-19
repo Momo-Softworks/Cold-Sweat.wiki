@@ -62,6 +62,7 @@ Minecart Insulation
 This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of [leather armor] or [insulated armor], making it an effective and inexpensive way to travel between inter-connected bases safely.
 
 Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.
+<br></br>
 
 Soulfire Lantern
 ----------------
