@@ -14,9 +14,9 @@ To use them, right-click with it in your hand to pour its water over yourself. T
 The most useful things about Waterskins are that they are **portable, inexpensive, and quick to use.**
 <p>However, they are also temporary and must be put back into a Boiler or Icebox once their effect has been depleted.</p>
 
-<br>
 
 ### Recipe:
+<img align="middle" src="https://i.imgur.com/vJA7fgT.png" width=260 height=145>
 
 ## The Hearth
 
@@ -37,6 +37,9 @@ Upon initial placement and fueling, the Hearth will begin to "warm up", graduall
 <li>The Hearth both cools and heats the surrounding area to be perfectly livable if the correct fuel is supplied</li>
 </ul>
 
+### Recipe:
+<img align="middle" src="https://i.imgur.com/s0VJ6My.png" width=260 height=145>
+
 ***
 
 <h2>Leather Armor & Insulation</h2>
@@ -52,12 +55,16 @@ Fully insulated armor allows the player to stay in a hot or cold biome for about
 
 Minecart Insulation
 -------------------
-<img align="left" src="https://i.imgur.com/XUV8quz.png" width=120 height=120>
+<img align="left" src="https://i.imgur.com/jeOCib8.png" width=120 height=120>
 
 This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of [leather armor] or [insulated armor], making it an effective and inexpensive way to travel between inter-connected bases safely.
 
-Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.
+Minecart insulation can be used on a rideable (empty) minecart by right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.
 <br>
+<br>
+
+### Recipe:
+<img align="middle" src="https://i.imgur.com/ovBS6kE.png" width=260 height=145>
 <br>
 
 Soulfire Lamp
