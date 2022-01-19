@@ -70,6 +70,14 @@ Soulfire Lantern
 The Soulfire Lantern is an item that the helps to mitigate the temperature of the Nether; it is crafted using "heart of the sea"
 
 
+
+
+
+
+
+
+
+
 Others
 ------
 ### Potions
