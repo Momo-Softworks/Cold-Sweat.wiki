@@ -4,14 +4,14 @@ The simplest solution to this problem is to craft:
 
 Waterskins
 ----------
-<img align="left" src="https://i.imgur.com/fmOCPVv.png" width=120 height=145>
+<img align="left" src="https://i.imgur.com/Xemd120.png" width=120 height=120>
 
 These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an [Ice Box] or [Boiler]. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.
 
-To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer. Waterskins can also be kept in the hotbar for idle transmission of temperature.
+To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's body temperature depending on the temperature of the Waterskin. Alternatively, the player can keep a Waterskin in their hotbar to allow it to passively diffuse its temperature. This method is much slower, but does not consume its water. Using these efficiently will allow the player to exist in extreme temperatures for much longer.
 
 <br></br>
-<p>The most useful things about waterskins are that they are:</p>
+<p>The most useful things about Waterskins are that they are:</p>
 <ul>
 <li>Portable</li>
 <li>Inexpensive</li>
@@ -26,20 +26,20 @@ To use them, right-click with it in your hand to pour its water over yourself. T
 
 ## The Hearth
 
-<p><img align="left" src="https://i.imgur.com/6HciAW0.png" width=108 height=240>In a more permanent solution, like a base or outpost, a hearth is a more apt solution to stave off the elements. In the long run, is it much less to operate and does not have to be constantly monitored.</p>
+<p><img align="left" src="https://i.imgur.com/PPhcrWl.png" width=108 height=200>In a more permanent solution, like a base or outpost, a hearth is a more apt solution to stave off the elements. In the long run, is it much less to operate and does not have to be constantly monitored.</p>
 
-<p>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will not be safe, even if it's still within your base. It is possible to use multiple hearths, however, so large bases are not out of the question. </p>
+<p>To function properly, it must be under a roof and maintained with burnable fuel, such as coal, coal blocks, lava buckets, and magma blocks. Be aware of its 30-block radius when deciding where to place the hearth, as anything outside of its range will not be safe, even if it's still within your base. It is possible to use multiple Hearths in tandem, however, so regulating large bases is possible. </p>
 
-After a short 1-minute setup time, the hearth will begin emitting room-temperature air. Any player that stands inside this air will be completely safe from whatever the ambient temperature is outside, hot or cold. When the player leaves its radius, though, they are once again exposed to the elements.
+Upon initial placement and fueling, the Hearth will begin to "warm up", gradually giving nearby players higher levels of the Insulated effect before reaching its maximum level (10). Players with the Insulated effect will experience less extreme temperatures depending on the level of the effect. When a player leaves the Hearth's radius, they are once again exposed to the elements after the Insulated effect has expired.
 <br></br>
 <br></br>
 <h3>To summarize:</h3>
 <ul>
-<li>The hearth is best used in bases or outposts</li>
-<li>It has a 30-block radius, but it is possible to use multiple if one hearth is not enough</li>
-<li>It accepts Coal, Charcoal, Coal Blocks, Magma Blocks, and Lava Buckets as fuel</li>
-<li><b>Before the hearth can be used, it has to have completed its 1-minute setup first</b></li>
-<li>The hearth both cools and heats the surrounding area to be perfectly livable</li>
+<li>The hearth is best used in bases or outposts.</li>
+<li>It has a 20-block radius, but it is possible to use multiple hearths if one is not enough.</li>
+<li>It accepts hot items, like Coal, Charcoal, Coal Blocks, Magma Blocks, and Lava Buckets; and cold items, like Ice, Snowballs, Snow, and Water, as fuel.</li>
+<li><b>On initial placement, the Hearth has to "warm up" before reaching maximum effect</b></li>
+<li>The Hearth both cools and heats the surrounding area to be perfectly livable if the correct fuel is supplied</li>
 </ul>
 
 ***
@@ -62,18 +62,22 @@ Minecart Insulation
 This is another item that insulates the player. Though it is not very useful or portable unless it is put on a minecart first, its effect stacks with that of [leather armor] or [insulated armor], making it an effective and inexpensive way to travel between inter-connected bases safely.
 
 Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.
-<br></br>
+<br>
+<br>
 
-Soulfire Lantern
+Soulfire Lamp
 ----------------
 <img align="left" src="https://i.imgur.com/mq4cOwI.png" width=130 height=262>
 
 
-The Soulfire Lantern is an item that the helps to mitigate the temperature of the Nether. The lantern only works and consumes fuel while in the Nether and the player is within deadly heat. a fully fueled lantern can last 20 minutes and is fueled by either "Warped Stems" or "Crimson Stems".
+The Soulfire Lamp is an item that cools down a small area around the player. The lamp only activates when the player is in deadly heat in the Nether. With full fuel, its effects will last for 20 minutes, after which the lamp will disable until more fuel is supplied. 
+
+It is fueled by Warped/Crimson Stems.
 <br></br>
 <br></br>
 
-<img align="middle" src="https://i.imgur.com/FwEIwy5.png" width=242 height=132>
+### Recipe:
+<img align="middle" src="https://i.imgur.com/FwEIwy5.png" width=260 height=145>
 <br></br>
 <br></br>
 <br></br>
