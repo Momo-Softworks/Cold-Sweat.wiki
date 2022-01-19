@@ -77,6 +77,8 @@ The Soulfire Lantern is an item that the helps to mitigate the temperature of th
 <br></br>
 <br></br>
 <br></br>
+<br></br>
+<br></br>
 
 Others
 ------
