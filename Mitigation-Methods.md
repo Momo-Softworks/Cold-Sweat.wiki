@@ -65,7 +65,7 @@ Minecart insulation can be used on a rideable (empty) minecart by sneak-right-cl
 
 Soulfire Lantern
 ----------------
-<img align="left" src="https://imgur.com/a/YqTI86S" width=120 height=120>
+<img align="left" src="https://i.imgur.com/mq4cOwI.png" width=120 height=120>
 
 The Soulfire Lantern is an item that the helps to mitigate the temperature of the Nether; it is crafted using "heart of the sea"
 
