@@ -72,6 +72,7 @@ The Soulfire Lantern is an item that the helps to mitigate the temperature of th
 <br></br>
 <br></br>
 The Soulfire lantern is crafted using "heart of the sea", a "gold nugget", two "iron ingots", and a singular "chain".
+<br></br>
 <img align="middle" src="https://i.imgur.com/FwEIwy5.png" width=121 height=66>
 
 Others
