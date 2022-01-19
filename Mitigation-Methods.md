@@ -63,6 +63,13 @@ This is another item that insulates the player. Though it is not very useful or 
 
 Minecart insulation can be used on a rideable (empty) minecart by sneak-right-clicking it with the item in your hand. The insulation can be retrieved from the minecart by breaking it.
 
+Soulfire Lantern
+----------------
+<img align="left" src="https://imgur.com/a/YqTI86S" width=120 height=120>
+
+The Soulfire Lantern is an item that the helps to mitigate the temperature of the Nether; it is crafted using "heart of the sea"
+
+
 Others
 ------
 ### Potions
