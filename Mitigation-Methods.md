@@ -8,7 +8,7 @@ Waterskins
 
 These are best for quick outings. To prep them, they must first be filled with water at any water source, then put into an [Ice Box] or [Boiler]. Hovering over them in the inventory displays their current temperature. Hot temperatures are best for cold biomes, and vice-versa for hot biomes.
 
-To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer.
+To use them, right-click with it in your hand to pour its water over yourself. This will instantly change the player's core temperature depending on the temperature of the waterskin. Using these efficiently will allow the player to exist in extreme temperatures for much longer. Waterskins can also be kept in the hotbar for idle transmission of temperature.
 
 <br></br>
 <p>The most useful things about waterskins are that they are:</p>
@@ -71,14 +71,7 @@ Soulfire Lantern
 The Soulfire Lantern is an item that the helps to mitigate the temperature of the Nether; it is crafted using "heart of the sea", a "gold nugget", two "iron ingots", and a singular "chain". The lantern is fueled by either "warped stems" or "crimson stems". A fully fueled lantern will last 20 minutes.
 <br></br>
 <br></br>
-<br></br>
-<br></br>
-<br></br>
-<br></br>
-<br></br>
-<br></br>
-<br></br>
-<br></br>
+<img align="middle" src="https://i.imgur.com/FwEIwy5.png" width=130 height=262>
 
 Others
 ------
