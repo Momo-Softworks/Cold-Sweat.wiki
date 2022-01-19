@@ -75,8 +75,7 @@ The Soulfire lantern is crafted using "heart of the sea", a "gold nugget", two "
 <br></br>
 <img align="middle" src="https://i.imgur.com/FwEIwy5.png" width=121 height=66>
 <br></br>
-<br></br>
-<br></br>
+
 Others
 ------
 ### Potions
