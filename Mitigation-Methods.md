@@ -68,7 +68,7 @@ Soulfire Lantern
 <img align="left" src="https://i.imgur.com/mq4cOwI.png" width=130 height=262>
 
 
-The Soulfire Lantern is an item that the helps to mitigate the temperature of the Nether; it is crafted using "heart of the sea", a "
+The Soulfire Lantern is an item that the helps to mitigate the temperature of the Nether; it is crafted using "heart of the sea", a "gold nugget", two "iron ingots", and a singular "chain". The lantern is fueled by either "warped stems" or "crimson stems". A fully fueled lantern will last 20 minutes.
 
 
 Others
