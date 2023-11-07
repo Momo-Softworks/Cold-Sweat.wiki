@@ -1,0 +1,19 @@
+<img align="left" src="https://i.imgur.com/27vR9ZA.png" alt="Thermometer" width="75"/>
+
+<br><br>
+The **soulspring lamp** is an item that reduces the local world temperature to a habitable level in the Nether.<br>
+It is the most important tool when traversing the dimension.
+<br><br><br><br>
+
+### Crafting
+A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
+
+<img src="https://i.imgur.com/GC3QTlY.png" alt="Waterskin crafting recipe" width="300"/>
+
+### Usage
+#### Fuel
+During use, the soulspring lamp gradually runs out of fuel. The rate of fuel consumption depends on how high the world temperature is above the player's maximum threshold. This can be anywhere from **6 fuel per minute** to **18 fuel per minute** 
+
+By default, the soulspring lamp is fueled with soul sprouts, with each one increasing the lamp's fuel by 4. This means 16 soul sprouts can completely fuel an empty soulspring lamp Fuel items are inserted into the soulspring lamp by clicking the fuel item onto the same slot as the lamp when in an inventory.
+
+
