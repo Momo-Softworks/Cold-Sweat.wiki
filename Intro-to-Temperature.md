@@ -30,9 +30,9 @@ Aside from taking damage, there are a number of unique negative effects given to
 
 #### Ambient Temperature
 
-The ambient temperature is located to the right of the hotbar at all times. The frame around the temperature will change depending on the conditions outside to clearly convey what different temperatures mean.  
+The current world temperature is displayed to the right of the hotbar. If the player has a thermometer, a more accurate temperature will be displayed in degrees Fahrenheit/Celsius.
 
-When the ambient temperature exceeds 101 °F or 38 °C (customizable), your body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. Hot biomes, like Savannas and Mesas, might require some cold Waterskins to traverse safely.
+When the local world temperature exceeds 100 °F or 38 °C, the player's body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. Hot biomes, like Savannas and Mesas, might require some cold Waterskins to traverse safely.
 
 Likewise, when the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical.
 
