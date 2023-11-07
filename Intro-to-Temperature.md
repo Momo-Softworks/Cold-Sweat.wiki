@@ -32,15 +32,16 @@ Aside from taking damage, there are a number of unique negative effects given to
 
 The current world temperature is displayed to the right of the hotbar. If the player has a thermometer, a more accurate temperature will be displayed in degrees Fahrenheit/Celsius.
 
-When the local world temperature exceeds 100 °F or 38 °C, the player's body temperature will slowly begin to rise. The number indicating the temperature will turn red and begin shaking if the ambient temperature is critical. Hot biomes, like Savannas and Mesas, might require some cold Waterskins to traverse safely.
+When the local world temperature exceeds 100 °F or 38 °C, the player's body temperature will begin to increase. Hot biomes, like Savannas and Deserts, can often exceed this limit. Lava is also extremely hot, and even a small amount of it can cause the player to start overheating.
 
-Likewise, when the ambient temperature is below 50 °F or 9 °C (customizable), your body temperature will slowly begin to fall. The number indicating the temperature will turn dark-blue and begin shaking if the ambient temperature is critical.
+Likewise, when the local world temperature is below 50 °F or 9 °C, the player's body temperature will begin to decrease. Cold biomes, like Ice Plains or Tundras, often exceed this limit.
 
-The time of day is also responsible for a large portion of what makes up the ambient temperature. It is hottest at noon, adding up to 10 °F (6 °C) to the total. It is coldest at midnight, where it can be up to 10 °F (6 °C) colder.  
+The time of day also affects the world's temperature. It is hottest at noon, and coldest at night. Dimensions with no time, like the Nether and End, do not have this mechanic.
 
-Hot, sandy biomes like the Desert unique in that they are unbearably hot during the day, but bitingly cold at night. This is by design, as real deserts are very similar because heat does not stay in the loose sand for long.
 
-<br></br>
+The humidity of a biome determines how drastic this swing from "high" and "low" will be. In humid biomes, like the Swamp, the high and low temperatures only have a delta of about 10 °F or 6 °C. Arid biomes, however, like the Desert, have a much more drastic delta of up to 80 °F or 44 °C.
+
+<br>
 
 <img align="left" src="https://i.imgur.com/36qJwjB.png">
 
