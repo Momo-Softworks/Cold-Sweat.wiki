@@ -6,4 +6,4 @@ Guides
 
 Items
 * [Waterskin](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin)
-* 
+* [Thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer)
