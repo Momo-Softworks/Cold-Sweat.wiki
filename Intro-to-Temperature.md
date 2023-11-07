@@ -47,7 +47,7 @@ The humidity of a biome determines how drastic this swing from "high" and "low" 
 
 #### Body Temperature
 
-The player's body temperature is displayed above the hotbar, represented by a small "steve-head" icon that changes depending one the player's condition. When the player's temperature is in the critical zone, the icon turns into the head of a skeleton and starts shaking. This is the point where the player begins taking damage. 
+The player's body temperature is displayed above the hotbar, represented by an icon that changes depending one the player's condition. When the player's temperature is in the critical zone, the icon turns into the head of a skeleton and starts shaking. This is the point where the player begins taking damage. 
 
 There is a more accurate temperature gauge in the inventory screen above the player's armor slots. This displays an exact number representing the player's body temperature, rounded to the nearest integer. It works on a scale of -100 to 100, so 0 is normal, 100 is critically hot, and -100 is critically cold.
 
