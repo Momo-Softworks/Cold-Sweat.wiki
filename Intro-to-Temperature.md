@@ -47,11 +47,6 @@ The humidity of a biome determines how drastic this swing from "high" and "low" 
 
 #### Body Temperature
 
-The player's body temperature is displayed above the hotbar, represented by an icon that changes depending one the player's condition. When the player's temperature is in the critical zone, the icon turns into the head of a skeleton and starts shaking. This is the point where the player begins taking damage. 
+The player's body temperature is displayed above the hotbar, represented by an icon that changes color depending on the player's condition, along with a readout that displays the player's temperature. When the player's temperature reaches 100 in either cold or heat, the icon turns into a skeleton head and the player begins taking damage.
 
-There is a more accurate temperature gauge in the inventory screen above the player's armor slots. This displays an exact number representing the player's body temperature, rounded to the nearest integer. It works on a scale of -100 to 100, so 0 is normal, 100 is critically hot, and -100 is critically cold.
-
-<br></br>
-
-
-### Next Topic: ([Mitigation Methods](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Mitigation-Methods))
+If the player's body temperature stays at 100 for an extended period of time, it may take longer for it to begin returning to normal. This is because of a buffer that is reached when the player's temperature exceeds 100, represented by a colored outline around the temperature readout. Technically speaking, the player's temperature can reach up to 150, displayed as the number "100" with a white outline.
