@@ -1,20 +1,27 @@
 ### About Temperature
-Temperature is the prime mechanic of Cold Sweat. Like hunger and health, it is a resource that must be monitored and properly managed. When the player's core temperature reaches a critical point, either too low or too high, death is imminent unless the problem can be quickly resolved.
+Temperature is the main mechanic of Cold Sweat. Like hunger and health, it is a resource that must be monitored and properly managed. When the player's core temperature reaches a critical point, either too low or too high, the player will begin to take damage and eventually die.
 
-The main things that affect the player's temperature are part of the world itself. In ideal conditions, the player's core temperature will gradually stabilize; but harsh temperatures can quickly throw this equilibrium off-balance.
-
-**The main things that affect the player's temperature are:**
-* The temperature of biomes around the player
-    * Biome temperature is a default feature of vanilla Minecraft and most mods should support biome temperature as well
+**Most things that affect the player's temperature are part of the world itself. These things are:**
+* The temperature of biomes bear the player
 * The time of day
 * Nearby blocks, such as lava or ice
 
-<br></br>
+<br>
 
 ### Effects of Temperature
-If the player's temperature is not maintained for long enough and it reaches a critical point, they will begin to take unblockable damage. Letting your temperature get to this point should be avoided at all costs, because this will slowly lead to death.
+Aside from taking damage, there are a number of unique negative effects given to the player as temperature reaches the threshold, depending on whether the player is too hot or too cold.
 
-<br></br>
+**As the player overheats, they will be affected by:**
+* Blurred vision
+* Lower view distance (fog closing in, similar to blindness)
+* Randomly swaying camera
+
+**As the player freezes, they will be affected by:**
+* Hearts freezing over, reducing max health regeneration
+* Slower movement & mining speed
+* Reduced attack knockback
+
+<br>
 
 ### Monitoring Temperature
 
