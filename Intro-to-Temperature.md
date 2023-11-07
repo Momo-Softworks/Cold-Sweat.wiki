@@ -32,7 +32,7 @@ Aside from taking damage, there are a number of unique negative effects given to
 
 The current world temperature is displayed to the right of the hotbar. If the player has a thermometer, a more accurate temperature will be displayed in degrees Fahrenheit/Celsius.
 
-When the local world temperature exceeds 100 °F or 38 °C, the player's body temperature will begin to increase. Hot biomes, like Savannas and Deserts, can often exceed this limit. Lava is also extremely hot, and even a small amount of it can cause the player to start overheating.
+When the local world temperature exceeds 100 °F or 38 °C, the player's body temperature will begin to increase. Hot biomes, like Savannas and Deserts, can exceed this limit. Lava is also extremely hot, and even a small amount of it can cause the player to start overheating.
 
 Likewise, when the local world temperature is below 50 °F or 9 °C, the player's body temperature will begin to decrease. Cold biomes, like Ice Plains or Tundras, often exceed this limit.
 
