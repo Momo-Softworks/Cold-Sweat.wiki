@@ -1,7 +1,9 @@
-<img src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="75"/>
-<img src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/>
+<img align="left" src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="75"/>
+<img align="left" src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/>
 
-The **waterskin** is a consumable item that can change the player's body temperature.
+<br>
+The <b>waterskin</b> is a consumable item that can change the player's body temperature.
+<br><br><br>
 
 ### Crafting
 Waterskins can be crafted in a 3x3 grid with the following recipe, resulting in two waterskins:<br><br>
