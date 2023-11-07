@@ -1,4 +1,4 @@
-![](https://i.imgur.com/KL0J61o.gif)
+<img src="https://i.imgur.com/Wdn4Stn.png" alt="Thermometer" width="75"/>
 
 The **waterskin** is a consumable item that can change the player's body temperature.
 
