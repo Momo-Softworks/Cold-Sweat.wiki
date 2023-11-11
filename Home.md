@@ -1,4 +1,5 @@
-<p align="center"><img src="https://i.imgur.com/V95nU13.png" width=400></p>
+<br>
+<p align="center"><img src="https://i.imgur.com/OCVryaq.png" width=400></p>
 
 ### Welcome to the Wiki!
 
