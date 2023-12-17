@@ -1,4 +1,6 @@
 Armor can be insulated to reduce the effects of extreme temperatures on the player. There is a variety of insulation items that can be mixed to provide optimal protection against the player's environment.
+<br><br>
+***
 
 ### Applying Insulation
 
@@ -18,11 +20,16 @@ Each armor piece (i.e. head, chest, legs, feet) have a specific number of slots 
 
 If an insulation item has more bars of insulation than available slots on the armor item, it cannot be applied. If an insulation item is an armor piece, it may only be applied to the same type of armor piece. Additionally, insulation items cannot be applied to other insulation items, even if the item is an armor piece.
 
-Insulation items are applied at the sewing table. One item can be sewn into the armor at a time. If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
+Insulation items are applied at the **sewing table**. One item can be sewn into the armor at a time. If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
+
+<img src="https://i.imgur.com/odbaUAU.png" alt="Fur cap recipe" width="300"/>
+
+Example insulation recipe using the sewing table
+<br><br>
+***
 
 
-
-<br>
+### Choosing Insulation Items
 
 There are three general categories of insulation items:
 
@@ -30,4 +37,10 @@ There are three general categories of insulation items:
 <br>
 **- Hot:** Slows the rate at which the player overheats in the heat. Represented by an orange bar.
 <br>
-**- Mixed:** Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
+**- Neutral:** Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
+<br><br>
+<img align="left" src="https://i.imgur.com/pTGXHwS.png" alt="Fur cap recipe" width="200"/>
+
+As previously explained, these types of insulation items can be mixed on the same piece of armor, allowing powerful customization of the benefits gained. For example, a player might mix hot and neutral insulation items to gain a large benefit against hot environments, while still having a decent benefit in cold environments. Or the player might choose to use exclusively hot insulation items, foregoing benefits in any other climate but maximizing heat resistance.
+
+Example of multiple types of insulation together
