@@ -11,6 +11,9 @@
 
 ### Usages
 Fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation when applied to armor.
+<br><br>
+<img src="https://i.imgur.com/odbaUAU.png" alt="Fur cap recipe" width="300"/>
+<br>
 
 #### Recipes
 Fur is also used in crafting recipes for fur armor:
