@@ -38,9 +38,9 @@ There are three general categories of insulation items:
 **- Hot:** Slows the rate at which the player overheats in the heat. Represented by an orange bar.
 <br>
 **- Neutral:** Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
-<br><br>
-<img align="left" src="https://i.imgur.com/pTGXHwS.png" alt="Fur cap recipe" width="200"/>
 
 As previously explained, these types of insulation items can be mixed on the same piece of armor, allowing powerful customization of the benefits gained. For example, a player might mix hot and neutral insulation items to gain a large benefit against hot environments, while still having a decent benefit in cold environments. Or the player might choose to use exclusively hot insulation items, foregoing benefits in any other climate but maximizing heat resistance.
+<br><br>
+<img src="https://i.imgur.com/pTGXHwS.png" alt="Fur cap recipe" width="200"/>
 
 Example of multiple types of insulation together
