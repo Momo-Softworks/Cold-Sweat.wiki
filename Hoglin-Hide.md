@@ -11,6 +11,9 @@
 
 ### Usages
 Hoglin hide is primarily an insulation item fit for hot environments. It grants 2 heat insulation when applied to armor.
+<br><br>
+<img src="https://i.imgur.com/3Yt7Rdf.png" alt="Hoglin hide sewing recipe" width="300"/>
+<br>
 
 #### Recipes
 Hoglin hide is also used in crafting recipes for fur armor:
