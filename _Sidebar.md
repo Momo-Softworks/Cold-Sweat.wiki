@@ -9,7 +9,7 @@ Items
 * [Waterskin](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin)
 * [Thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer)
 * [Soulspring Lamp](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soulspring-Lamp)
-Insulation Items
+<br>Insulation Items
     * [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt)
     * [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur)
     * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
