@@ -1,6 +1,6 @@
 [Home](https://github.com/Momo-Softworks/Cold-Sweat/wiki)
 
-Guides<br>
+Guides
 * [Intro to Temperature](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Intro-to-Temperature)
 * [Mitigation Methods](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Mitigation-Methods)
 * [Armor Insulation](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Armor-Insulation)
@@ -9,7 +9,7 @@ Items
 * [Waterskin](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin)
 * [Thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer)
 * [Soulspring Lamp](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soulspring-Lamp)
-* Insulation Items
+Insulation Items
     * [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt)
     * [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur)
     * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
