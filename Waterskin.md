@@ -21,4 +21,5 @@ A waterskin dispensed by a **dispenser** will have the same behavior, applying t
 
 The actual amount of temperature change is determined by the temperature of the waterskin when used. If the waterskin has a neutral temperature neither heater nor cooled), it will have no effect.
 
+A waterskinsl can also be held in the hotbar to give the player a gradual cooling/hearing effect. This drains the temperature of the waterskin, but does not consume the water. This effect can stack with additional waterskins.
 
