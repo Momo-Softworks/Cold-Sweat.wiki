@@ -7,7 +7,7 @@ The **Soulspring Lamp** is an item that reduces the local world temperature to a
 ### Crafting
 A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
 
-<img src="https://i.imgur.com/GC3QTlY.png" alt="Waterskin crafting recipe" width="300"/>
+<img src="https://i.imgur.com/t5mT0iW.png" alt="Soulspring Lamp crafting recipe" width="300"/>
 
 Note that the soulspring lamp starts with full fuel when crafted.
 
