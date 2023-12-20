@@ -21,4 +21,5 @@ Chameleon molt is used in the **thermolith** recipe:
 
 ### Properties
 Stacks to: **64**
+<br>
 **Insulation Item**
