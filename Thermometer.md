@@ -1,5 +1,4 @@
 <img align="left" src="https://i.imgur.com/Wdn4Stn.png" alt="Thermometer" width="75"/>
-<br>
 
 The **Thermometer** is a tool that displays the exact world temperature (in degrees Fahrenheit or Celsius) when held in the player's hotbar or offhand.
 Without a thermometer, world temperature will be displayed using a 7-stage icon beside the hotbar, similar to the player's body temperature icon.
