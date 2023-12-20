@@ -13,7 +13,7 @@ The thermolith is crafted in a 3x3 crafting grid as below. Any color of terracot
 <img src="https://i.imgur.com/2GDX32G.png" alt="Thermolith recipe" width="300"/>
 
 ### Properties
-
+#### Block
 Required Tool: **Pickaxe**
 <br>
 Mining Level: **Wood**
@@ -23,3 +23,5 @@ Requires Tool: **Yes**
 Blast Resistance: **10**
 <br>
 Hardness: **2**
+#### Item
+Stacks to: **64**
