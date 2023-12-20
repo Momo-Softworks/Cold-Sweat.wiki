@@ -13,4 +13,5 @@ A thermometer can be crafted in a 3x3 grid with the following recipe:
 
 <img src="https://i.imgur.com/Ra6fKJI.png" alt="Thermometer crafting recipe" width="300"/>
 
-
+### Properties
+Stacks to: **1**
