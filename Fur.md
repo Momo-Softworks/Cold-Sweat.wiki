@@ -23,3 +23,7 @@ Fur is also used in crafting recipes for fur armor:
 <img src="https://i.imgur.com/8PBh3Tv.png" alt="Fur pants recipe" width="300"/>
 <img src="https://i.imgur.com/Arl9vE0.png" alt="Fur boots recipe" width="300"/>
 
+### Properties
+Stacks to: **64**
+<br>
+**Insulation Item**
