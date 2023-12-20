@@ -24,7 +24,7 @@ The hearth can affect up to 12,000 blocks, with a maximum range of 96 blocks. No
 Debug visualization of a hearth's area of effect.
 <br><br>
 
-#### Fueling
+### Fueling
 The hearth has two fuel pools: one for hot fuel, which warms up players in cold environments; and one for cold fuel, which cools down players in hot environments. 
 
 **Default Fuel Items (with percentage of fuel gauge replenished):**
@@ -48,6 +48,19 @@ Cold:
 * Water (100%)
 * Packed Ice (100%)
 
+#### Automation
+
 Liquid lava and water can also be piped into the side of the block (except the front or top) for automation. Cold Sweat does not provide pipe blocks, but pipes from most automation mods should work, such as BuildCraft, Create, or Integrated Dynamics.
 
 Water and Lava can be drained from the Hearth on certain sides. Only lava can be drained from the bottom, and only water can be drained from the sides (except the front or top). Fuel can be inserted on any valid side.
+
+### Properties
+Required Tool: **Pickaxe**
+<br>
+Mining Level: **Wood**
+<br>
+Requires Tool: **Yes**
+<br>
+Blast Resistance: **10**
+<br>
+Hardness: **2**
