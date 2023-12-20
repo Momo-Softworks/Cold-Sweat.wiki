@@ -30,5 +30,7 @@ _Example soul stalk farm_
 
 ### Properties
 Stacks to: **64**
+<br>
 Consumable: **Yes**
+<br>
 Placeable: **Yes**
