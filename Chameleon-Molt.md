@@ -2,7 +2,7 @@
 
 <br>
 
-**Chameleon molt** is an **insulation item** and crafting ingredient.
+**Chameleon Molt** is an **insulation item** and crafting ingredient.
 
 <br>
 
