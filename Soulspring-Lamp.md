@@ -21,5 +21,5 @@ By default, the soulspring lamp is fueled with [soul sprouts](https://github.com
 
 <img src="https://i.imgur.com/PWyidKj.png" alt="A soul sprout being inserted into the lamp" width="250"/>
 
-_A Soul Sprout being inserted into the soulspring lamp._
+_A Soul Sprout being inserted into the soulspring lamp_
 
