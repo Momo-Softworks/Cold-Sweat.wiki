@@ -1,3 +1,7 @@
+> ### This section is out-of-date. While some of the information is still generally useful, most of the specifics do not apply anymore.
+
+***
+
 Keeping the ambient conditions check is important, but there are often times in which these conditions are out of the player's control, or going into dangerous territory is required (like the Nether). There are many tools at the player's disposal to face harsh conditions, but preparation is crucial.
 
 The simplest solution to this problem is to craft:
