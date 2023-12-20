@@ -19,4 +19,7 @@ During use, the soulspring lamp gradually runs out of fuel. The rate of fuel con
 
 By default, the soulspring lamp is fueled with [soul sprouts](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout/), with each one increasing the lamp's fuel by 4. This means 16 soul sprouts can completely fuel an empty soulspring lamp Fuel items are inserted into the soulspring lamp by clicking the fuel item onto the same slot as the lamp when in an inventory.
 
+<img src="https://i.imgur.com/PWyidKj.png" alt="A soul sprout being inserted into the lamp" width="250"/>
+
+_A Soul Sprout being inserted into the soulspring lamp._
 
