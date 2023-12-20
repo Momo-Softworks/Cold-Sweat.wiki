@@ -23,3 +23,7 @@ Hoglin hide is also used in crafting recipes for fur armor:
 <img src="https://i.imgur.com/tjxsyd7.png" alt="Hoglin trousers" width="300"/>
 <img src="https://i.imgur.com/qabUQF4.png" alt="Hoglin hooves" width="300"/>
 
+### Properties
+Stacks to: **64**
+<br>
+**Insulation Item**
