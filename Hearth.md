@@ -60,6 +60,7 @@ The hearth is crafted in a 3x3 crafting grid as below:
 <img src="https://imgur.com/jEYK5g9.png" alt="Hearth recipe" width="300"/>
 
 ### Properties
+#### Block
 Required Tool: **Pickaxe**
 <br>
 Mining Level: **Wood**
@@ -69,3 +70,5 @@ Requires Tool: **Yes**
 Blast Resistance: **10**
 <br>
 Hardness: **2**
+#### Item
+Stacks to: **1**
