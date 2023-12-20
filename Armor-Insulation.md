@@ -40,6 +40,7 @@ There are three general categories of insulation items:
 **- Neutral:** Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
 
 There is one more special kind of **adaptive** insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
+
 As previously explained, these types of insulation items can be mixed on the same piece of armor, allowing powerful customization of the benefits gained. For example, a player might mix hot and neutral insulation items to gain a large benefit against hot environments, while still having a decent benefit in cold environments. Or the player might choose to use exclusively hot insulation items, foregoing benefits in any other climate but maximizing heat resistance.
 <br><br>
 <img src="https://i.imgur.com/pTGXHwS.png" alt="Fur cap recipe" width="200"/>
