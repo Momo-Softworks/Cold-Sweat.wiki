@@ -7,6 +7,11 @@ The **Soul Sprout** is a food item and fuel source for the [Soulspring Lamp](htt
 
 <img align="right" src="https://i.imgur.com/8k4WZVJ.png" alt="Soul sprout" height="300"/>
 
+### Usage
+When consumed, the soul sprout grants the player an effect that decreases their body temperature base by **20**. This effect lasts **45 seconds** and is indicated by soul particles surrounding the player.
+
+Soul sprouts also replenish **4 fuel** each for the soulspring lamp.
+
 ### Obtaining
 
 Soul sprouts are harvested from soul stalk, which grows natually on soul sand patches in the Nether.
