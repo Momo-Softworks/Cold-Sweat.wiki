@@ -2,7 +2,7 @@
 <img align="left" src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/>
 
 <br>
-The <b>waterskin</b> is a consumable item that can change the player's body temperature.
+The <b>Waterskin</b> is a consumable item that can change the player's body temperature.
 <br><br><br>
 
 ### Crafting
