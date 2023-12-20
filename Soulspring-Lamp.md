@@ -1,7 +1,7 @@
 <img align="left" src="https://i.imgur.com/27vR9ZA.png" alt="Thermometer" width="75"/>
 
 <br><br>
-The **soulspring lamp** is an item that reduces the local world temperature to a habitable level in the Nether.<br>
+The **Soulspring Lamp** is an item that reduces the local world temperature to a habitable level in the Nether.<br>
 It is the most important tool when traversing the dimension.
 <br><br><br><br>
 
