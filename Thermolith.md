@@ -23,4 +23,3 @@ Requires Tool: **Yes**
 Blast Resistance: **10**
 <br>
 Hardness: **2**
-<br>
