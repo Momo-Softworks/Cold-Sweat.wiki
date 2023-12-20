@@ -1,7 +1,7 @@
 <img align="left" src="https://i.imgur.com/kjnT2gX.png" alt="Soul sprout" width="75"/>
 <br>
 
-The **Soul Sprout** is a food item and fuel source for the soulspring lamp.
+The **Soul Sprout** is a food item and fuel source for the [Soulspring Lamp](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soulspring-Lamp/).
 
 <br>
 
@@ -22,6 +22,6 @@ Soul stalk grows most effectively on soul sand in a hot environment. It will gro
 <img align="left" src="https://i.imgur.com/rrkalta.png" alt="Soul sprout farm" width="500"/>
 <br><br><br><br><br><br><br><br><br><br><br><br>
 
-_An optimal soul stalk farm_
+_Example soul stalk farm_
 
 
