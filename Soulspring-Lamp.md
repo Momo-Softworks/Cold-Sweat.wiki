@@ -22,3 +22,6 @@ By default, the soulspring lamp is fueled with [soul sprouts](https://github.com
 
 _A Soul Sprout being inserted into the soulspring lamp_
 
+### Properties
+Stacks to: **1**
+Burns in Lava: **No**
