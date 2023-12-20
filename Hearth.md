@@ -54,6 +54,11 @@ Liquid lava and water can also be piped into the side of the block (except the f
 
 Water and Lava can be drained from the Hearth on certain sides. Only lava can be drained from the bottom, and only water can be drained from the sides (except the front or top). Fuel can be inserted on any valid side.
 
+### Recipe
+The thermolith is crafted in a 3x3 crafting grid as below:
+
+<img src="https://i.imgur.com/7e0IxBY.png" alt="Hearth recipe" width="300"/>
+
 ### Properties
 Required Tool: **Pickaxe**
 <br>
