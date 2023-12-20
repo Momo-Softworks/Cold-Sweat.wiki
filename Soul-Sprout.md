@@ -20,9 +20,6 @@ The bulb at the top of a stalk always yields a soul sprout, and new stalk segmen
 
 Soul stalk grows most effectively on soul sand in a hot environment. It will grow at maximum efficiency when the local temperature at the base of the stalk is at or above the maximum habitable. Most places in the Nether match these criteria, but lava is also effective if farming in the overworld.
 
-
-<p align="right"><i>Natually-generated soul stalk</i></p>
-
 <img align="left" src="https://i.imgur.com/rrkalta.png" alt="Soul sprout farm" width="500"/>
 <br><br><br><br><br><br><br><br><br><br><br><br>
 
