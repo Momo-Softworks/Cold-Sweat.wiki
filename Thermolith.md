@@ -16,3 +16,5 @@ The thermolith is crafted in a 3x3 crafting grid as below. Any color of terracot
 Required Tool: **Pickaxe**
 <br>
 Mining Level: **Wood**
+<br>
+**(Requires tool for drops)**
