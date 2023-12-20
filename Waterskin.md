@@ -7,7 +7,7 @@ The <b>Waterskin</b> is a consumable item that can change the player's body temp
 
 ### Crafting
 Waterskins can be crafted in a 3x3 grid with the following recipe, resulting in two waterskins:<br><br>
-<img src="https://i.imgur.com/33bGJBi.png" alt="Waterskin crafting recipe" width="300"/>
+<img src="https://i.imgur.com/ZoukEJx.png" alt="Waterskin recipe" width="300"/>
 
 ### Preparing
 When used on a water source, the waterskin will become **filled**, changing the item's texture and adding the "Filled" tooltip.<br>
