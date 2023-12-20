@@ -19,7 +19,7 @@ The hearth's area-of-effect spreads from the block's location, passing through a
 Any block that the hearth spreads to must have a solid roof (solid, as defined above) directly overhead.
 
 The hearth can affect up to 12,000 blocks, with a maximum range of 96 blocks. Note that in a wide-open area, the hearth may not be able to extend to its full 96-block radius in every direction due to the 12,000-block limit.
-<br><br><br>
+<br><br>
 
 Debug visualization of a hearth's area of effect.
 <br><br>
