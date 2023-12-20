@@ -11,6 +11,8 @@ When given hot fuel items, the hearth will warm up nearby players if their world
 Note that the hearth **only** affects the player and consumes fuel when they are in either extreme, and only if it has the correct fuel type.
 
 #### Area Management
+
+<img align="left" src="https://i.imgur.com/maOMDUb.png" alt="Hearth" height="180"/>
 The hearth's area-of-effect spreads from the block's location, passing through all non-solid surfaces and filling the room. A solid surface is defined as any face of a block's hitbox that covers the entire 16x16 area. For example, oak planks are a solid surface on all sides, but oak stairs are only solid on some sides, but not others. 
 
 Any block that the hearth spreads to must have a solid roof (solid, as defined above) directly overhead.
