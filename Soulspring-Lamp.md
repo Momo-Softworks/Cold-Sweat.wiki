@@ -24,4 +24,5 @@ _A Soul Sprout being inserted into the soulspring lamp_
 
 ### Properties
 Stacks to: **1**
+<br>
 Burns in Lava: **No**
