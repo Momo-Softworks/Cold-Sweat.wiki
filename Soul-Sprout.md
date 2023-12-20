@@ -1,7 +1,7 @@
 <img align="left" src="https://i.imgur.com/kjnT2gX.png" alt="Soul sprout" width="75"/>
 <br>
 
-**The Soul Sprout** is a food item and fuel source for the soulspring lamp.
+The **Soul Sprout** is a food item and fuel source for the soulspring lamp.
 
 <br>
 
