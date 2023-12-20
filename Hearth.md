@@ -59,7 +59,7 @@ The hearth is crafted in a 3x3 crafting grid as below:
 
 <img align=left src="https://imgur.com/jEYK5g9.png" alt="Hearth recipe" width="300"/>
 <img align=center src="https://imgur.com/2cBCzvm.png" alt="Hearth recipe" width="300"/>
-<p align=center>Recipe in future versions</p>
+<p align=center>Recipe in future versions (post-2.2.3)                       _</p>
 
 ### Properties
 #### Block
