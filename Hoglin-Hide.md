@@ -2,7 +2,7 @@
 
 <br>
 
-**Hoglin hide** is an **insulation item** and crafting ingredient.
+**Hoglin Hide** is an **insulation item** and crafting ingredient.
 
 <br>
 
