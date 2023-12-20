@@ -19,8 +19,4 @@ Soul stalk grows most effectively on soul sand in a hot environment. It will gro
 
 <p align="right">Natually-generated soul stalk</p>
 
-### Usage as Fuel
-
-
-
 
