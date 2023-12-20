@@ -16,4 +16,5 @@
     * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
 
 #### Blocks
+* [Hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth)
 * [Thermolith](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermolith)
