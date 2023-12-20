@@ -19,4 +19,9 @@ Soul stalk grows most effectively on soul sand in a hot environment. It will gro
 
 <p align="right">Natually-generated soul stalk</p>
 
+<img align="left" src="https://i.imgur.com/rrkalta.png" alt="Soul sprout farm" width="500"/>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+
+_An optimal soul stalk farm_
+
 
