@@ -10,6 +10,8 @@ A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
 
 <img src="https://i.imgur.com/GC3QTlY.png" alt="Waterskin crafting recipe" width="300"/>
 
+Note that the soulspring lamp starts with full fuel when crafted.
+
 ### Usage
 When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 aura of cooling, reducing all nearby entities' temperatures to at most **1 degree below the overheating threshold**. This effect does not stack with multiple lamps, and only one soulspring lamp consumes fuel if multiple are present.
 #### Fuel
