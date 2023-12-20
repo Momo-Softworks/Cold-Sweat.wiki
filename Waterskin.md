@@ -23,3 +23,5 @@ The actual amount of temperature change is determined by the temperature of the 
 
 A waterskin can also be held in the hotbar to give the player a gradual cooling/hearing effect. This drains the temperature of the waterskin, but does not consume the water. This effect can stack with additional waterskins.
 
+### Properties
+Stacks to: **16** (empty) **1** (filled)
