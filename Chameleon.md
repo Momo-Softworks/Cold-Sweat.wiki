@@ -14,6 +14,10 @@ Note that chameleons do not spawn in particularly inhospitable biomes, like the 
 
 _A naturally-spawning chameleon in a jungle biome_
 
+<br><br>
+
+<img align=left src="https://imgur.com/X0wUbHH.png" alt="Chameleon on a player's head" width="200"/>
+
 ### Taming
 A chameleon can be tamed by throwing it a valid item (by default, a spider eye or raw fish). There is a 1/3 chance that the taming will succeed, similar to the [wolf](https://minecraft.wiki/w/Wolf)'s taming mechanics.
 
@@ -21,7 +25,7 @@ A chameleon can be tamed to multiple players. It will not follow or teleport to 
 
 When mounted, the chameleon is immune to any sources of damage that their mounted player is also immune to. For example, if a chameleon is mounted on a player with fire resistance, it will not take fire damage. The only exception to this is fall damage, which the chameleon is always immune to when mounted. The chameleon will also not dismount when the player enters water. **Note that these mechanics only applies to players; not other entities.**
 
-<img src="https://imgur.com/X0wUbHH.png" alt="Chameleon on a player's head" width="200"/>
+<br><br><br>
 
 _A tamed chameleon mounted on the player's head_
 
