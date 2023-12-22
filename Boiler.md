@@ -16,6 +16,8 @@ _The GUI of a boiler warming five waterskins_
 
 The front of the block will appear lit when valid fuel has been given, similar to a furnace. The amount of remaining fuel is indicated by the fuel gauge in its GUI.
 
+<br>
+
 ### Fueling
 
 The boiler accepts the following items as fuel by default (% of fuel gauge replenished):
@@ -30,6 +32,8 @@ The boiler accepts the following items as fuel by default (% of fuel gauge reple
 
 #### Automation
 Fuel items can be automatically inserted by hoppers on the top or side faces. Waterskins can also be extracted by hoppers from the boiler from the bottom.
+
+<br>
 
 ### Recipe
 The boiler is crafted in a 3x3 crafting grid as below. Polished, cobbled, and regular deepslate can be interchangeably used:
