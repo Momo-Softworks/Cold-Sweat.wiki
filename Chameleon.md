@@ -47,4 +47,4 @@ When fed one of these items, the chameleon will locate the nearest corresponding
 <img align=left src="https://imgur.com/xaFlKgG.png" alt="Chameleon locating a biome" width="400"/>
 <img src="https://imgur.com/uBHXCqD.png" alt="Chameleon locating a biome" width="400"/>
 
-_A chameleon locating the nearest hot biome_
+_A chameleon locating the nearest hot biome (Note the direction of the tail)_
