@@ -2,7 +2,7 @@
 <img align="left" src="https://imgur.com/lAGOgRc.png" alt="Lit Boiler" width="90"/>
 <br>
 
-The Boiler is a technical block that is used to heat [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
+The **Boiler** is a technical block that is used to heat [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
 It is one of two blocks that serve this function (see [Icebox](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Icebox)).
 <br><br><br>
 
