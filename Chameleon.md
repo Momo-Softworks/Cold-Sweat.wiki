@@ -44,7 +44,7 @@ Chameleons can also be used to locate certain types of biomes when fed specific 
 
 When fed one of these items, the chameleon will locate the nearest corresponding biome and point in that direction with its tail for five minutes. The player can then mount the chameleon to their head, and follow the direction of its tail until they reach the destination. There is a one-minute cooldown for feeding other items of the same type, but an item of a different type can be fed immediately if it is not also on cooldown.
 
-<img align=left src="https://imgur.com/xaFlKgG.png" alt="Chameleon locating a biome" width="500"/>
-<img src="https://imgur.com/uBHXCqD.png" alt="Chameleon locating a biome" width="500"/>
+<img align=left src="https://imgur.com/xaFlKgG.png" alt="Chameleon locating a biome" width="400"/>
+<img src="https://imgur.com/uBHXCqD.png" alt="Chameleon locating a biome" width="400"/>
 
 _A chameleon locating the nearest hot biome_
