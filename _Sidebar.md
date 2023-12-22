@@ -2,7 +2,6 @@
 
 #### Guides
 * [Intro to Temperature](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Intro-to-Temperature)
-* [Mitigation Methods](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Mitigation-Methods)
 * [Armor Insulation](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Armor-Insulation)
 
 #### Items
