@@ -10,11 +10,14 @@ It is one of two blocks that serve this function (see [Icebox](https://github.co
 
 Up to 9 waterskins can be placed into the top slots of its GUI, which will increase in temperature at a rate of **1 °F every 2 seconds** if the boiler has adequate fuel, **up to 120° F or 49° C**. If all waterskins are at their maximum temperature, or the boiler does not contain any waterskins, no fuel will be consumed.
 
-<img src="https://imgur.com/84yUCeJ.png" alt="Boiler GUI" width="400"/>
-
-_The GUI of a boiler warming five waterskins_
-
 The front of the block will appear lit when valid fuel has been given, similar to a furnace. The amount of remaining fuel is indicated by the fuel gauge in its GUI.
+
+<details>
+  <summary>[Expand] <i>The GUI of a boiler warming five waterskins</i></summary>
+  <br>
+  <img src="https://imgur.com/x6tDfjY.png" alt="Boiler GUI" width="600"/>
+</details>
+<br>
 
 <br>
 
