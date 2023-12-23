@@ -12,17 +12,18 @@ Note that the hearth **only** affects the player and consumes fuel when they are
 
 #### Area Management
 
-The hearth's area-of-effect spreads from the block's location, passing through all non-solid surfaces and filling the room. A solid surface is defined as any face of a block's hitbox that covers the entire 16x16 area. For example, oak planks are a solid surface on all sides, but oak stairs are only solid on some sides, but not others. 
+The hearth's area-of-effect spreads from the block's location, passing through all non-solid surfaces and filling the room. A solid surface is defined as any face of a block's hitbox that covers the entire 16x16 area. 
 
-<img align="left" src="https://i.imgur.com/9k6rFIP.png" alt="A hearth with debug mode in a room" height="180"/>
-
-Any block that the hearth spreads to must have a solid roof (solid, as defined above) directly overhead.
+For example, oak planks are a solid surface on all sides, but oak stairs are only solid on some sides, but not others. Any block that the hearth spreads to must have a solid roof (solid, as defined above) directly overhead.
 
 The hearth can affect up to 12,000 blocks, with a maximum range of 96 blocks. Note that in a wide-open area, the hearth may not be able to extend to its full 96-block radius in every direction due to the 12,000-block limit.
-<br><br>
 
-_Debug visualization of a hearth's area of effect._
-<br><br>
+<details>
+  <summary>[Expand] <i>Debug visualization of a hearth's area of effect</i></summary>
+  <br>
+  <img src="https://i.imgur.com/9k6rFIP.png" alt="A hearth with debug mode in a room" width="800"/>
+</details>
+<br>
 
 ### Fueling
 The hearth has two fuel pools: one for hot fuel, which warms up players in cold environments; and one for cold fuel, which cools down players in hot environments. 
@@ -53,6 +54,8 @@ Cold:
 Liquid lava and water can also be piped into the side of the block (except the front or top) for automation. Cold Sweat does not provide pipe blocks, but pipes from most automation mods should work, such as BuildCraft, Create, or Integrated Dynamics.
 
 Water and Lava can be drained from the Hearth on certain sides. Only lava can be drained from the bottom, and only water can be drained from the sides (except the front or top). Fuel can be inserted on any valid side.
+
+<br>
 
 ### Recipe
 The hearth is crafted in a 3x3 crafting grid as below:
