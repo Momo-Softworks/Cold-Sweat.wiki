@@ -1,4 +1,5 @@
-<img align="left" src="https://i.imgur.com/cNqX0yD.png" alt="Thermolith" width="90"/>
+<img align=left src="https://imgur.com/cNqX0yD.png" alt="Thermolith" height="90"/>
+<img align=left src="https://imgur.com/g7SJzYA.png" alt="Thermolith" height="90"/>
 <br>
 
 The **Thermolith** is a **redstone component** that outputs a signal based on the current ambient temperature.
