@@ -11,9 +11,14 @@ Chameleon molt is dropped by a **chameleon** when it sheds. Chameleons typically
 
 ### Usages
 Chameleon molt is primarily a special kind of insulation that adapts to the player's environment, gradually morphing into either hot or cold insulation as needed. This change is visually indicated by the color of the insulation icon when applied to armor.
-<br><br>
-<img src="https://i.imgur.com/UyciGqv.png" alt="chameleon molt sewing recipe" width="300"/>
+
+<details>
+  <summary>[Expand] <i>Chameleon molt being sewn into a diamond chestplate</i></summary>
+  <br>
+  <img src="https://imgur.com/aYAQNWe.png" alt="Sewing GUI" height="500"/>
+</details>
 <br>
+
 #### Recipes
 Chameleon molt is used in the **thermolith** recipe:
 
