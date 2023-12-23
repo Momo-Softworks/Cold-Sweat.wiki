@@ -22,6 +22,8 @@ By default, the soulspring lamp is fueled with [soul sprouts](https://github.com
 
 _A Soul Sprout being inserted into the soulspring lamp_
 
+<br>
+
 ### Crafting
 A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
 
