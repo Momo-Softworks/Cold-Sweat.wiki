@@ -6,11 +6,9 @@ The <b>Waterskin</b> is a consumable item that can change the player's body temp
 <br><br><br>
 
 ### Preparing
-When used on a water source, the waterskin will become **filled**, changing the item's texture and adding the "Filled" tooltip.<br>
+When used on a water source, the waterskin will become **filled**, changing the item's texture and adding the "Filled" tooltip.
+When inserted into the top slots of an [icebox](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Icebox) or [boiler](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler), the waterskin will gradually decrease/increase in temeprature.
 
-When inserted into the top slots of an **icebox** or **boiler**, the waterskin will gradually decrease/increase in temeprature.<br>
-
-<br>
 
 ### Usage
 A filled waterskin can be **used** (right-click) to empty its contents onto the player. A fully-heated waterskin will increase the player's body temperature by at most 50, and a fully-cooled waterskin will decrease the player's body temperature by at most 50. 
@@ -24,10 +22,10 @@ A waterskin can also be held in the hotbar to give the player a gradual cooling/
 <br>
 
 ### Crafting
-Waterskins can be crafted in a 3x3 grid with the following recipe, resulting in two waterskins:<br><br>
+Waterskins can be crafted in a 3x3 grid with the following recipe, resulting in two waterskins:
+
 <img src="https://i.imgur.com/ZoukEJx.png" alt="Waterskin recipe" width="300"/>
 
-<br>
 
 ### Properties
 Stacks to: **16** (empty) **1** (filled)
