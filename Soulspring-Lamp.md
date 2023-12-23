@@ -9,6 +9,7 @@ When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 
 
 <details>
   <summary>[Expand] <i>A soulspring lamp held in the player's offhand</i></summary>
+  <br>
   <img src="https://imgur.com/Q35zb6l.png" alt="Soulspring Lamp crafting recipe" width="800"/>
 </details>
 <br>
@@ -20,6 +21,7 @@ By default, the soulspring lamp is fueled with [soul sprouts](https://github.com
 
 <details>
   <summary>[Expand] <i>A Soul Sprout being inserted into the soulspring lamp</i></summary>
+  <br>
   <img src="https://imgur.com/mb2GFfB.png" alt="A soul sprout being inserted into the lamp" height="200"/>
 </details>
 <br>
