@@ -10,7 +10,7 @@ Chameleons spawn in tropical and arid (desert-like) biomes by default. Some exam
 
 Note that chameleons do not spawn in particularly inhospitable biomes, like the Badlands (Mesa). They also do not spawn in non-tropical forests. Their spawn weight varies depending on the biome, but chameleons generally spawn at a rate of one per 10-15 chunks by default.
 
-<img src="https://imgur.com/r24jpwb.png" alt="Chameleon in a jungle biome" width="500"/>
+<img src="https://imgur.com/nW2zvb3.png" alt="Chameleon in a jungle biome" width="500"/>
 
 _A naturally-spawning chameleon in a jungle biome_
 
@@ -32,7 +32,7 @@ _A tamed chameleon mounted on the player's head_
 ### Usages
 The primary use of chameleons is for their [chameleon molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt), which by default is dropped about once per day when the chameleon naturally sheds. During the last two minutes before a chameleon sheds, its skin will slowly fade to a pale-white color. Nothing is dropped upon killing the chameleon.
 
-<img src="https://imgur.com/PhmyTXB.png" alt="A chameleon about to shed" width="500"/>
+<img src="https://imgur.com/ISWKCYG.png" alt="A chameleon about to shed" width="500"/>
 
 _A chameleon about to shed_
 
