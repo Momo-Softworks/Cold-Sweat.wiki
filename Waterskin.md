@@ -5,14 +5,12 @@
 The <b>Waterskin</b> is a consumable item that can change the player's body temperature.
 <br><br><br>
 
-### Crafting
-Waterskins can be crafted in a 3x3 grid with the following recipe, resulting in two waterskins:<br><br>
-<img src="https://i.imgur.com/ZoukEJx.png" alt="Waterskin recipe" width="300"/>
-
 ### Preparing
 When used on a water source, the waterskin will become **filled**, changing the item's texture and adding the "Filled" tooltip.<br>
 
 When inserted into the top slots of an **icebox** or **boiler**, the waterskin will gradually decrease/increase in temeprature.<br>
+
+<br>
 
 ### Usage
 A filled waterskin can be **used** (right-click) to empty its contents onto the player. A fully-heated waterskin will increase the player's body temperature by at most 50, and a fully-cooled waterskin will decrease the player's body temperature by at most 50. 
@@ -22,6 +20,14 @@ A waterskin dispensed by a **dispenser** will have the same behavior, applying t
 The actual amount of temperature change is determined by the temperature of the waterskin when used. If the waterskin has a neutral temperature neither heater nor cooled), it will have no effect.
 
 A waterskin can also be held in the hotbar to give the player a gradual cooling/hearing effect. This drains the temperature of the waterskin, but does not consume the water. This effect can stack with additional waterskins.
+
+<br>
+
+### Crafting
+Waterskins can be crafted in a 3x3 grid with the following recipe, resulting in two waterskins:<br><br>
+<img src="https://i.imgur.com/ZoukEJx.png" alt="Waterskin recipe" width="300"/>
+
+<br>
 
 ### Properties
 Stacks to: **16** (empty) **1** (filled)
