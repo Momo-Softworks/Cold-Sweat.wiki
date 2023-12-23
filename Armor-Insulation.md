@@ -22,12 +22,14 @@ If an insulation item has more bars of insulation than available slots on the ar
 
 Insulation items are applied at the [sewing table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
 
-<img src="https://i.imgur.com/odbaUAU.png" alt="Fur cap recipe" width="300"/>
+<details>
+  <summary>[Expand] <i>Leather being sewn into a diamond chestplate</i></summary>
+  <br>
+  <img src="https://imgur.com/ZyYTnRF.png" alt="Sewing GUI" height="500"/>
+</details>
+<br>
 
-Example insulation recipe using the sewing table
-<br><br>
 ***
-
 
 ### Choosing Insulation Items
 
