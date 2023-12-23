@@ -8,6 +8,8 @@ When placed in an item frame, the thermometer will display the world's temperatu
 
 <img src="https://i.imgur.com/eRj7Nhp.png" alt="Thermometer in an item frame" width="500">
 
+_A thermometer in an item frame displaying the ambient temperature_
+
 ### Crafting
 A thermometer can be crafted in a 3x3 grid with the following recipe:
 
