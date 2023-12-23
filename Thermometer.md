@@ -6,9 +6,12 @@ Without a thermometer, world temperature will be displayed using a 7-stage icon 
 
 When placed in an item frame, the thermometer will display the world's temperature at the location of the item frame when hovered.
 
-<img src="https://i.imgur.com/eRj7Nhp.png" alt="Thermometer in an item frame" width="500">
-
-_A thermometer in an item frame displaying the ambient temperature_
+<details>
+  <summary>[Expand] <i>A thermometer in an item frame displaying the ambient temperature</i></summary>
+  <br>
+  <img src="https://i.imgur.com/eRj7Nhp.png" alt="Thermometer in an item frame" width="800">
+</details>
+<br>
 
 ### Crafting
 A thermometer can be crafted in a 3x3 grid with the following recipe:
