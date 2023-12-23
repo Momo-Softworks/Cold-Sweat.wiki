@@ -10,7 +10,12 @@ It is one of two blocks that serve this function (see [Boiler](https://github.co
 
 Up to 9 waterskins can be placed into the top slots of its GUI, which will decrease in temperature at a rate of **1 °F every 2 seconds** if the icebox has adequate fuel, **down to 70° F or 21° C**. If all waterskins are at their minimum temperature, or the icebox does not contain any waterskins, no fuel will be consumed.
 
-<img src="https://imgur.com/02Fbxzl.png" alt="Boiler GUI" width="400"/>
+<details>
+  <summary>[Expand] <i>The GUI of an icebox cooling five waterskins</i></summary>
+  <br>
+  <img src="https://imgur.com/GPaPtIz.png" alt="Boiler GUI" width="600"/>
+</details>
+<br>
 
 _The GUI of an icebox cooling five waterskins_
 
