@@ -28,9 +28,11 @@ The hearth can affect up to 12,000 blocks, with a maximum range of 96 blocks. No
 ### Fueling
 The hearth has two fuel pools: one for hot fuel, which warms up players in cold environments; and one for cold fuel, which cools down players in hot environments. 
 
-**Default Fuel Items (with percentage of fuel gauge replenished):**
+<details>
+  <summary>[Expand] <i>Default Fuel Items (percentage of fuel gauge replenished)</i></summary>
+  <br>
 
-Hot:
+  Hot:
 * Coal (3.7%)
 * Charcoal (3.7%)
 * Burnable Planks (3.7%)
@@ -48,6 +50,8 @@ Cold:
 * Powder Snow (33%)
 * Water (100%)
 * Packed Ice (100%)
+
+</details>
 
 #### Automation
 
