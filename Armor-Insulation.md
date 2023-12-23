@@ -46,7 +46,10 @@ There is one more special kind of **adaptive** insulation, which slowly changes 
 ### Mixing Insulation Types
 
 As previously explained, these types of insulation items can be mixed on the same piece of armor, allowing powerful customization of the benefits gained. For example, a player might mix hot and neutral insulation items to gain a large benefit against hot environments, while still having a decent benefit in cold environments. Or the player might choose to use exclusively hot insulation items, foregoing benefits in any other climate but maximizing heat resistance.
-<br><br>
-<img src="https://i.imgur.com/pTGXHwS.png" alt="Fur cap recipe" width="200"/>
 
-Example of multiple types of insulation together
+<details>
+  <summary>[Expand] <i>Example of more than one type of insulation on an item</i></summary>
+  <br>
+  <img src="https://imgur.com/FDYzTqM.png" alt="Cold and neutral insulation" width="400"/>
+</details>
+<br>
