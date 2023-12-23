@@ -19,8 +19,6 @@ The front of the block will appear lit when valid fuel has been given, similar t
 </details>
 <br>
 
-<br>
-
 ### Fueling
 
 The boiler accepts the following items as fuel by default (% of fuel gauge replenished):
