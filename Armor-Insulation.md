@@ -20,7 +20,7 @@ Each armor piece (i.e. head, chest, legs, feet) has a specific number of slots a
 
 If an insulation item has more bars of insulation than available slots on the armor item, it cannot be applied. If an insulation item is an armor piece, it may only be applied to the same type of armor piece. Additionally, insulation items cannot be applied to other insulation items, even if the item is an armor piece.
 
-Insulation items are applied at the **sewing table**. One item can be sewn into the armor at a time. If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
+Insulation items are applied at the [sewing table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). One item can be sewn into the armor at a time. If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
 
 <img src="https://i.imgur.com/odbaUAU.png" alt="Fur cap recipe" width="300"/>
 
