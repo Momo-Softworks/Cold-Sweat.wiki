@@ -4,15 +4,13 @@
 The **Soulspring Lamp** is an item that reduces the local world temperature to a habitable level in the Nether. It is the most important tool when traversing the dimension.
 <br><br><br><br>
 
-### Crafting
-A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
-
-<img src="https://i.imgur.com/4R7R3SP.png" alt="Soulspring Lamp crafting recipe" width="300"/>
-
-Note that the soulspring lamp starts with full fuel when crafted.
-
 ### Usage
 When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 aura of cooling, reducing all nearby entities' temperatures to at most **1 degree below the overheating threshold**. This effect does not stack with multiple lamps, and only one soulspring lamp consumes fuel if multiple are present.
+
+<img src="https://imgur.com/Q35zb6l.png" alt="Soulspring Lamp crafting recipe" width="500"/>
+
+_A soulspring lamp held in the player's offhand_
+
 #### Fuel
 During use, the soulspring lamp gradually runs out of fuel. The rate of fuel consumption depends on how high the world temperature is above the player's maximum threshold. This can be anywhere from **6** to **18** fuel per minute.
 
@@ -21,6 +19,13 @@ By default, the soulspring lamp is fueled with [soul sprouts](https://github.com
 <img src="https://i.imgur.com/PWyidKj.png" alt="A soul sprout being inserted into the lamp" width="250"/>
 
 _A Soul Sprout being inserted into the soulspring lamp_
+
+### Crafting
+A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
+
+<img src="https://i.imgur.com/4R7R3SP.png" alt="Soulspring Lamp crafting recipe" width="300"/>
+
+Note that the soulspring lamp starts with full fuel when crafted.
 
 ### Properties
 Stacks to: **1**
