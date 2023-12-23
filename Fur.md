@@ -22,10 +22,10 @@ Fur is primarily an insulation item fit for cold environments. It grants 2 cold 
 #### Recipes
 Fur is also used in crafting recipes for fur armor:
 
-<img src="https://i.imgur.com/JWvtIeB.png" alt="Fur cap recipe" width="300"/>
-<img src="https://i.imgur.com/VXnzUPV.png" alt="Fur parka recipe" width="300"/>
-<img src="https://i.imgur.com/8PBh3Tv.png" alt="Fur pants recipe" width="300"/>
-<img src="https://i.imgur.com/Arl9vE0.png" alt="Fur boots recipe" width="300"/>
+<img src="https://imgur.com/ukSNYyO.png" alt="Fur cap recipe" width="300"/>
+<img src="https://imgur.com/lOnh1qT.png" alt="Fur parka recipe" width="300"/>
+<img src="https://imgur.com/omHbZUr.png" alt="Fur pants recipe" width="300"/>
+<img src="https://imgur.com/M9tf7ZN.png" alt="Fur boots recipe" width="300"/>
 
 ### Properties
 Stacks to: **64**
