@@ -7,10 +7,10 @@ The **Soulspring Lamp** is an item that reduces the local world temperature to a
 ### Usage
 When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 aura of cooling, reducing all nearby entities' temperatures to at most **1 degree below the overheating threshold**. This effect does not stack with multiple lamps, and only one soulspring lamp consumes fuel if multiple are present.
 
-<img src="https://imgur.com/Q35zb6l.png" alt="Soulspring Lamp crafting recipe" width="500"/>
-
-_A soulspring lamp held in the player's offhand_
-
+<details>
+  <summary>[Expand] <i>A soulspring lamp held in the player's offhand</i></summary>
+  <img src="https://imgur.com/Q35zb6l.png" alt="Soulspring Lamp crafting recipe" width="800"/>
+</details>
 <br>
 
 ### Fueling
@@ -18,10 +18,10 @@ During use, the soulspring lamp gradually runs out of fuel. The rate of fuel con
 
 By default, the soulspring lamp is fueled with [soul sprouts](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout/), with each one increasing the lamp's fuel by 4. This means 16 soul sprouts can completely fuel an empty soulspring lamp Fuel items are inserted into the soulspring lamp by clicking the fuel item onto the same slot as the lamp when in an inventory.
 
-<img src="https://imgur.com/mb2GFfB.png" alt="A soul sprout being inserted into the lamp" height="200"/>
-
-_A Soul Sprout being inserted into the soulspring lamp_
-
+<details>
+  <summary>[Expand] <i>A Soul Sprout being inserted into the soulspring lamp</i></summary>
+  <img src="https://imgur.com/mb2GFfB.png" alt="A soul sprout being inserted into the lamp" height="200"/>
+</details>
 <br>
 
 ### Crafting
