@@ -6,7 +6,7 @@ Armor can be insulated to reduce the effects of extreme temperatures on the play
 
 Insulation is measured in bars, which represent 2 points of insulation. The amount of insulation an item provides is displayed in the item's tooltip. Most insulation items have one bar of insulation, though there are other items, such as fur armor or hoglin hide armor, that provide more.
 
-Each armor piece (i.e. head, chest, legs, feet) have a specific number of slots available for insulation. By default: 
+Each armor piece (i.e. head, chest, legs, feet) has a specific number of slots available for insulation. By default: 
 
 **Helmet has 4**
 <br>
