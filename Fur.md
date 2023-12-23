@@ -11,8 +11,12 @@
 
 ### Usages
 Fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation when applied to armor.
-<br><br>
-<img src="https://i.imgur.com/odbaUAU.png" alt="Fur cap recipe" width="300"/>
+
+<details>
+  <summary>[Expand] <i>Fur being sewn into a diamond chestplate</i></summary>
+  <br>
+  <img src="https://imgur.com/wyEooO3.png" alt="Sewing GUI" height="500"/>
+</details>
 <br>
 
 #### Recipes
