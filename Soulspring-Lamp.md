@@ -11,12 +11,14 @@ When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 
 
 _A soulspring lamp held in the player's offhand_
 
-#### Fuel
+<br>
+
+### Fueling
 During use, the soulspring lamp gradually runs out of fuel. The rate of fuel consumption depends on how high the world temperature is above the player's maximum threshold. This can be anywhere from **6** to **18** fuel per minute.
 
 By default, the soulspring lamp is fueled with [soul sprouts](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout/), with each one increasing the lamp's fuel by 4. This means 16 soul sprouts can completely fuel an empty soulspring lamp Fuel items are inserted into the soulspring lamp by clicking the fuel item onto the same slot as the lamp when in an inventory.
 
-<img src="https://i.imgur.com/PWyidKj.png" alt="A soul sprout being inserted into the lamp" width="250"/>
+<img src="https://imgur.com/mb2GFfB.png" alt="A soul sprout being inserted into the lamp" height="200"/>
 
 _A Soul Sprout being inserted into the soulspring lamp_
 
