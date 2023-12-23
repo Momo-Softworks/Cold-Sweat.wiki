@@ -20,7 +20,7 @@ Chameleon molt is primarily a special kind of insulation that adapts to the play
 <br>
 
 #### Recipes
-Chameleon molt is used in the **thermolith** recipe:
+Chameleon molt is used in the [thermolith](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermolith) recipe:
 
 <img src="https://i.imgur.com/2GDX32G.png" alt="Thermolith recipe" width="300"/>
 
