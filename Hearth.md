@@ -64,11 +64,7 @@ Water and Lava can be drained from the Hearth on certain sides. Only lava can be
 ### Recipe
 The hearth is crafted in a 3x3 crafting grid as below:
 
-<img align=left src="https://imgur.com/jEYK5g9.png" alt="Hearth recipe" width="300"/>
-<img align=center src="https://imgur.com/2cBCzvm.png" alt="Hearth recipe" width="300"/>
-<br><br>
-
-_Recipe in current versions (left), recipe in future (post-2.2.3) versions (right)_
+<img src="https://imgur.com/2cBCzvm.png" alt="Hearth recipe" width="300"/>
 
 ### Properties
 #### Block
