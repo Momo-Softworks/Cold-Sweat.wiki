@@ -6,7 +6,7 @@
 <br><br><br>
 
 ### Usage
-When used on a minecart via **sneak-right-click**, the minecart will become insulated, gaining a fur lining and padded interior. The insulation is removed and dropped when the minecart is destroyed. 
+When used on a rideable minecart via **sneak-right-click**, the minecart will become insulated, gaining a fur lining and padded interior. The insulation is removed and dropped when the minecart is destroyed. 
 
 An entity inside an insulated minecart will not experience any detrimental change in temperature. This item's intended use is for railways that span uninhabitable biomes, to prevent the passenger having to worry about their temperature.
 
