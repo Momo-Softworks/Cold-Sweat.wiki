@@ -1,0 +1,30 @@
+<img align="left" src="https://imgur.com/pAejeWT.png" alt="Waterskin" width="75"/>
+<img align="left" src="https://imgur.com/jbpJ4Tz.png" alt="Filled waterskin" width="75"/>
+
+<br>
+<b>Minecart Insulation</b> is an item used to insulate rideable minecarts from temperature effects.
+<br><br><br>
+
+### Usage
+When used on a minecart via **sneak-right-click**, the minecart will become insulated, gaining a fur lining and padded interior. The insulation is removed and dropped when the minecart is destroyed. 
+
+An entity inside an insulated minecart will not experience any detrimental change in temperature. This item's intended use is for railways that span uninhabitable biomes, to prevent the passenger having to worry about their temperature.
+
+<details>
+  <summary>[Expand] <i>A minecart with insulation applied</i></summary>
+  <br>
+  <img src="https://imgur.com/IbTem2X.png" alt="Insulated minecart" height="400"/>
+</details>
+<br>
+
+### Crafting
+Minecart insulation can be crafted in a 3x3 grid with the following recipe. Any color of wool can be interchangeably used:
+
+<img src="https://imgur.com/IsB1VVP.png" alt="Minecart insulation recipe" width="300"/>
+
+A Minecart with Insulation can also be crafted using the following recipe. This recipe is shaped, meaning the minecart insulation must be in the slot above the minecart:
+
+<img src="https://imgur.com/dSPGH7N.png" alt="Minecart insulation recipe" width="300"/>
+
+### Properties
+Stacks to: **1**
