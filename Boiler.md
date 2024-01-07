@@ -39,7 +39,7 @@ Fuel items can be automatically inserted by hoppers on the top or side faces. Wa
 ### Recipe
 The boiler is crafted in a 3x3 crafting grid as below. Polished, cobbled, and regular deepslate can be interchangeably used:
 
-<img src="https://imgur.com/nYkl9iw.png" alt="Boiler recipe" width="300"/>
+<img src="https://imgur.com/oijpBAZ.png" alt="Boiler recipe" width="300"/>
 
 ### Properties
 #### Block
