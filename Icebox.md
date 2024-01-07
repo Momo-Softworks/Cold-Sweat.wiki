@@ -16,9 +16,6 @@ Up to 9 waterskins can be placed into the top slots of its GUI, which will decre
   <img src="https://imgur.com/GPaPtIz.png" alt="Boiler GUI" width="600"/>
 </details>
 <br>
-
-_The GUI of an icebox cooling five waterskins_
-
 Ice and mist will appear to form on the sides of the block when valid fuel has been given. The amount of remaining fuel is indicated by the fuel gauge in its GUI.
 
 <br>
