@@ -11,13 +11,13 @@ Insulation items fit for cold environments:
   ( <img src="https://imgur.com/yhHNytG.png" alt="1.5 insulation points" width="20"> )
 <br>
 
-* [Fur Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
+* [Fur Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-cap)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Parka](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
+* [Fur Parka](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-parka)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
+* [Fur Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-pants)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
+* [Fur Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-boots)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
 <br>
