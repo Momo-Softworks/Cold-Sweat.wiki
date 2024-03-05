@@ -67,9 +67,14 @@ The hearth is crafted in a 3x3 crafting grid as below:
 <img src="https://imgur.com/2KTR3RT.png" alt="Hearth recipe" width="300"/>
 
 **Ingredients:**
+<br>
 Smokestack (1)
+<br>
 Nether Bricks (5)
+<br>
 Basalt (1)
+
+<br>
 
 ### Properties
 #### Block
