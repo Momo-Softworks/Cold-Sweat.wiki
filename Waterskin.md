@@ -32,6 +32,7 @@ Leather (2)
 <br>
 String (1)
 
+<br>
 
 ### Properties
 Stacks to: **16** (empty) **1** (filled)
