@@ -1,4 +1,4 @@
-Insulation items are configurable items that give insulating properties to armor when applied to it via the [Sewing Table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). This is a list of items that provide insulation items by default:
+Insulation items give insulating properties to armor when applied to it via the [Sewing Table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). What items provide insulation is determined by the user's configuration settings. This is a list of items that provide insulation items by default:
 
 <br>
 
