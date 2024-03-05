@@ -1,58 +1,58 @@
 Fur armor is a low-protection armor set crafted from [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
-#### Hoglin Headpiece
+#### Fur Cap
 
-<img src="https://imgur.com/03flqvi.png" alt="Hoglin headpiece" width="122.6"/>
-
-Defense: **3** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/AN6CIuB.png" width="20"/>)
-<br>
-Durability: **154**
-<br>
-Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-
-<img src="https://imgur.com/o3oX8vb.png" alt="Hoglin headpiece recipe" width="300"/>
-
-<br>
-
-#### Hoglin Tunic
-
-<img src="https://imgur.com/1Jfhf0W.png" alt="Hoglin tunic" width="122.6"/>
-
-Defense: **6** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/>)
-<br>
-Durability: **224**
-<br>
-Insulation: **12** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-
-<img src="https://imgur.com/5oTkYzK.png" alt="Hoglin tunic recipe" width="300"/>
-
-<br>
-
-#### Hoglin Trousers
-
-<img src="https://imgur.com/OSPWxmi.png" alt="Hoglin trousers" width="122.6"/>
-
-Defense: **5** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/AN6CIuB.png" width="20"/>)
-<br>
-Durability: **210**
-<br>
-Insulation: **10** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-
-<img src="https://imgur.com/AlpUW84.png" alt="Hoglin trousers recipe" width="300"/>
-
-<br>
-
-#### Hoglin Hooves
-
-<img src="https://imgur.com/zMGGwog.png" alt="Hoglin hooves" width="122.6"/>
+<img src="https://imgur.com/6m8WXJ4.png" alt="Fur cap" width="122.6"/>
 
 Defense: **2** (<img src="https://imgur.com/dLySX9T.png" width="20"/>)
 <br>
-Durability: **182**
+Durability: **110**
 <br>
-Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
+Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
-<img src="https://imgur.com/rKsKNvr.png" alt="Hoglin hooves recipe" width="300"/>
+<img src="https://imgur.com/ukSNYyO.png" alt="Fur cap recipe" width="300"/>
+
+<br>
+
+#### Fur Parka
+
+<img src="https://imgur.com/7uxP6u3.png" alt="Fur parka" width="122.6"/>
+
+Defense: **5** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/AN6CIuB.png" width="20"/>)
+<br>
+Durability: **160**
+<br>
+Insulation: **12** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+
+<img src="https://imgur.com/lOnh1qT.png" alt="Fur parka recipe" width="300"/>
+
+<br>
+
+#### Fur Pants
+
+<img src="https://imgur.com/OuM1T69.png" alt="Fur pants" width="122.6"/>
+
+Defense: **4** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/>)
+<br>
+Durability: **150**
+<br>
+Insulation: **10** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+
+<img src="https://imgur.com/omHbZUr.png" alt="Fur pants recipe" width="300"/>
+
+<br>
+
+#### Fur Boots
+
+<img src="https://imgur.com/vUjg9H0.png" alt="Fur Boots" width="122.6"/>
+
+Defense: **1** (<img src="https://imgur.com/AN6CIuB.png" width="20"/>)
+<br>
+Durability: **130**
+<br>
+Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+
+<img src="https://imgur.com/M9tf7ZN.png" alt="Fur boots recipe" width="300"/>
 
 <br><br>
 
