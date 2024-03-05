@@ -7,7 +7,7 @@
 <br>
 
 ### Obtaining
-1 hoglin hide is dropped when a [Hoglin](https://minecraft.wiki/w/Hoglin) dies.
+1-3 hoglin hide is dropped when a [Hoglin](https://minecraft.wiki/w/Hoglin) dies.
 
 ### Usages
 Hoglin hide is primarily an insulation item fit for hot environments. It grants 2 heat insulation ( <img src="https://imgur.com/96VDNsS.png" alt="2 insulation points" width="20"> ) when applied to armor.
