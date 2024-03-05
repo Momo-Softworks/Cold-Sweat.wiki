@@ -30,13 +30,13 @@ Insulation items fit for hot environments:
   ( <img src="https://imgur.com/NFOSCcq.png" alt="1.5 insulation points" width="20"> )
 <br>
 
-* [Hoglin Headpiece](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor) &nbsp; **8**
+* [Hoglin Headpiece](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin_headpiece) &nbsp; **8**
   ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-* [Hoglin Tunic](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor) &nbsp; **12**
+* [Hoglin Tunic](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin_tunic) &nbsp; **12**
   ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-* [Hoglin Trousers](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor) &nbsp; **10**
+* [Hoglin Trousers](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin_trousers) &nbsp; **10**
   ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-* [Hoglin Hooves](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor) &nbsp; **8**
+* [Hoglin Hooves](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin_hooves) &nbsp; **8**
   ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
 <br>
