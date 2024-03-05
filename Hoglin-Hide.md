@@ -20,7 +20,9 @@ Hoglin hide is primarily an insulation item fit for hot environments. It grants 
 <br>
 
 #### Recipes
-Hoglin hide is also used in crafting recipes for [Hoglin Hide Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor):
+Hoglin hide is also used in crafting recipes for [Hoglin Hide Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor).
+
+<br>
 
 ### Properties
 Stacks to: **64**
