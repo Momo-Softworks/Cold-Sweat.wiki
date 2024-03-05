@@ -26,6 +26,12 @@ Waterskins can be crafted in a 3x3 grid with the following recipe, resulting in 
 
 <img src="https://i.imgur.com/ZoukEJx.png" alt="Waterskin recipe" width="300"/>
 
+**Ingredients:**
+<br>
+Leather (2)
+<br>
+String (1)
+
 
 ### Properties
 Stacks to: **16** (empty) **1** (filled)
