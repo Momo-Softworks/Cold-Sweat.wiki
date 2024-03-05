@@ -60,5 +60,5 @@ Insulation items fit for both hot and cold environments. This type of insulation
 
 ### Adaptive Insulation Items
 Insulation items fit for both hot and cold environments. This type of insulation is 75% as powerful as heat or cold insulation, but takes time to adapt to the wearer's environment and reach its full effect:
-* [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt) &nbsp; **1.5**
+* [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt) &nbsp; **2**
   ( <img src="https://imgur.com/eQ4DJPe.png" width="20"> )
