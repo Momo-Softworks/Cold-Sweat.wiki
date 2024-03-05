@@ -14,6 +14,7 @@
     * [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt)
     * [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur)
     * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
+
 * [Minecart Insulation](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Minecart-Insulation)
 
 #### Blocks
