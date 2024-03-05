@@ -10,7 +10,7 @@
 * [Soulspring Lamp](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soulspring-Lamp)
 * [Soul Sprout](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout)
 
-Insulation Items
+* Insulation Items
     * [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt)
     * [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur)
     * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
