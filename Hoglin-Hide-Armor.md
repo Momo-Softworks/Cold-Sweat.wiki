@@ -1,5 +1,12 @@
 Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
+<details>
+  <summary>[Expand] <i>A full set of hoglin hide armor equipped on the player</i></summary>
+  <br>
+  <img src="https://imgur.com/YZ9HoQq.png" alt="Sewing GUI" height="700"/>
+</details>
+<br>
+
 #### Hoglin Headpiece
 
 <img src="https://imgur.com/03flqvi.png" alt="Hoglin headpiece" width="122.6"/>
