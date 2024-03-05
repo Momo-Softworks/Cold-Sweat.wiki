@@ -1,5 +1,12 @@
 Fur armor is a low-protection armor set crafted from [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
+<details>
+  <summary>[Expand] <i>A full set of fur armor equipped on the player</i></summary>
+  <br>
+  <img src="https://imgur.com/0wRljEO.png" alt="Sewing GUI" height="700"/>
+</details>
+<br>
+
 #### Fur Cap
 
 <img src="https://imgur.com/6m8WXJ4.png" alt="Fur cap" width="122.6"/>
