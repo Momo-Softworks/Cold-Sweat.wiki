@@ -18,7 +18,7 @@
 
 #### Armor
 * [Hoglin Hide Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
-* [Goat Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur-Armor)
+* [Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur-Armor)
 
 #### Blocks
 * [Hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth)
