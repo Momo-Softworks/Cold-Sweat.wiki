@@ -43,17 +43,17 @@ Insulation items fit for hot environments:
 
 ### Neutral Insulation Items
 Insulation items fit for both hot and cold environments. This type of insulation is 50% as powerful as heat or cold insulation:
-* [Leather](https://minecraft.wiki/w/Leather) &nbsp; **1+1**
+* [Leather](https://minecraft.wiki/w/Leather) &nbsp; **1/1**
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"> )
 <br>
 
-* [Leather Cap](https://minecraft.wiki/w/Helmet)  &nbsp; **4+4**
+* [Leather Cap](https://minecraft.wiki/w/Helmet)  &nbsp; **4/4**
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Tunic](https://minecraft.wiki/w/Chestplate)  &nbsp; **6+6**
+* [Leather Tunic](https://minecraft.wiki/w/Chestplate)  &nbsp; **6/6**
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Pants](https://minecraft.wiki/w/Leggings)  &nbsp; **5+5**
+* [Leather Pants](https://minecraft.wiki/w/Leggings)  &nbsp; **5/5**
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Boots](https://minecraft.wiki/w/Boots)  &nbsp; **4+4**
+* [Leather Boots](https://minecraft.wiki/w/Boots)  &nbsp; **4/4**
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
 
 <br>
