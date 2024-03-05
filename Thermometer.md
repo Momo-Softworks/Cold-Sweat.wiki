@@ -24,5 +24,7 @@ Gold Ingot (2)
 <br>
 Redstone (3)
 
+<br>
+
 ### Properties
 Stacks to: **1**
