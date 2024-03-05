@@ -1,4 +1,4 @@
-<br>
+Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](). It provides insulation when worn or can be [Sewn]() into another armor of the same slot type.
 
 #### Hoglin Headpiece
 
