@@ -11,13 +11,13 @@ Insulation items fit for cold environments:
   ( <img src="https://imgur.com/yhHNytG.png" alt="1.5 insulation points" width="20"> )
 <br>
 
-* [Fur Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Fur Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Parka](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Fur Parka](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Fur Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Fur Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
 <br>
@@ -47,13 +47,13 @@ Insulation items fit for both hot and cold environments. This type of insulation
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"> )
 <br>
 
-* [Leather Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Leather Cap](https://minecraft.wiki/w/Helmet)
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Tunic](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Leather Tunic](https://minecraft.wiki/w/Chestplate)
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Leather Pants](https://minecraft.wiki/w/Leggings)
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Leather Boots](https://minecraft.wiki/w/Boots)
   ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
 
 <br>
