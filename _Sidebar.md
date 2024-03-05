@@ -16,6 +16,10 @@
     * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
 * [Minecart Insulation](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Minecart-Insulation)
 
+#### Armor
+* [Hoglin Hide Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
+* [Goat Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur-Armor)
+
 #### Blocks
 * [Hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth)
 * [Boiler](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler)
