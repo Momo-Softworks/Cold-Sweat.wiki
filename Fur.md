@@ -20,7 +20,7 @@ Fur is primarily an insulation item fit for cold environments. It grants 2 cold 
 <br>
 
 #### Recipes
-Fur is also used in crafting recipes for [Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
+Fur is also used in crafting recipes for [Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor).
 
 <br><br>
 
