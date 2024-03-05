@@ -12,7 +12,7 @@ Insulation items fit for cold environments:
 
 <br>
 
-### Hot Insulation Items
+### Heat Insulation Items
 Insulation items fit for hot environments:
 * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
   ( <img src="https://imgur.com/96VDNsS.png" alt="2 insulation points" width="20"> )
