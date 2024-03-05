@@ -1,4 +1,4 @@
-Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](). It provides insulation when worn or can be [Sewn]() into another armor of the same slot type.
+Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
 #### Hoglin Headpiece
 
@@ -12,7 +12,7 @@ Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src
 
 <img src="https://imgur.com/o3oX8vb.png" alt="Hoglin headpiece recipe" width="300"/>
 
-<br><br>
+<br>
 
 #### Hoglin Tunic
 
@@ -26,7 +26,7 @@ Insulation: **12** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img sr
 
 <img src="https://imgur.com/5oTkYzK.png" alt="Hoglin tunic recipe" width="300"/>
 
-<br><br>
+<br>
 
 #### Hoglin Trousers
 
@@ -40,7 +40,7 @@ Insulation: **10** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img sr
 
 <img src="https://imgur.com/AlpUW84.png" alt="Hoglin trousers recipe" width="300"/>
 
-<br><br>
+<br>
 
 #### Hoglin Hooves
 
