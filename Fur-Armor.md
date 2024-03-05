@@ -1,4 +1,4 @@
-Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
+Fur armor is a low-protection armor set crafted from [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
 #### Hoglin Headpiece
 
