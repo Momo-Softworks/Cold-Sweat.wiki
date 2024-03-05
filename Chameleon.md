@@ -1,7 +1,7 @@
 <img align="left" src="https://imgur.com/lzv1GrI.png" alt="Chameleon" height="90"/>
 <br>
 
-The **Chameleon** is a passive, tameable mob that changes color depending on the ambient temperature. It is also a renewable source of [chameleon molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt).
+The **Chameleon** is a passive, tameable mob that changes color depending on the ambient temperature. It is also a renewable source of [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt).
 
 <br><br>
 
@@ -18,7 +18,7 @@ Note that chameleons do not spawn in particularly inhospitable biomes, like the 
 <br>
 
 ### Taming
-A chameleon can be tamed by throwing it a valid item (by default, a spider eye or raw fish). There is a 1/3 chance that the taming will succeed, similar to the [wolf](https://minecraft.wiki/w/Wolf)'s taming mechanics. Taming items are defined by the `#cold_sweat:chameleon/taming` item tag.
+A chameleon can be tamed by throwing it a valid item (by default, a spider eye or raw fish). There is a 1/3 chance that the taming will succeed, similar to the [Wolf](https://minecraft.wiki/w/Wolf)'s taming mechanics. Taming items are defined by the `#cold_sweat:chameleon/taming` item tag.
 
 A chameleon can be tamed to multiple players. It will not follow or teleport to trusted players, but the player can right-click the chameleon to mount it on their head. The chameleon can be dismounted by **double-pressing the sneak button**.
 
@@ -32,7 +32,7 @@ When mounted, the chameleon is immune to any sources of damage that their mounte
 <br>
 
 ### Usages
-The primary use of chameleons is for their [chameleon molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt), which by default is dropped about once per day when the chameleon naturally sheds. During the last two minutes before a chameleon sheds, its skin will slowly fade to a pale-white color. Nothing is dropped upon killing the chameleon.
+The primary use of chameleons is for their [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt), which by default is dropped about once per day when the chameleon naturally sheds. During the last two minutes before a chameleon sheds, its skin will slowly fade to a pale-white color. Nothing is dropped upon killing the chameleon.
 
 <details>
   <summary>[Expand] <i>A chameleon about to shed</i></summary>
