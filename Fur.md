@@ -10,7 +10,7 @@
 **1-3 fur** is dropped when shearing a [Goat](https://minecraft.wiki/w/Goat) (1.18+) or [Llama](https://minecraft.wiki/w/Llama) (1.16). **1 fur** is always dropped when killing the animal, even when shorn. Note that llamas do not yield fur in 1.18+.
 
 ### Usages
-Fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation when applied to armor.
+Fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation ( <img src="https://imgur.com/goab80E.png" alt="2 insulation points" width="20"> ) when applied to armor.
 
 <details>
   <summary>[Expand] <i>Fur being sewn into a diamond chestplate</i></summary>
