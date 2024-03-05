@@ -41,7 +41,7 @@ The primary use of chameleons is for their [Chameleon Molt](https://github.com/M
 </details>
 <br>
 
-#### Biome Locating
+#### Locating Biomes
 Chameleons can also be used to locate certain types of biomes when fed specific items. There are three types of biomes the chameleon can find:
 * **Hot Biomes**, when fed dead bush, nether wart, or cactus (`#cold_sweat:chameleon/find_hot_biomes`)
 * **Cold Biomes**, when fed snowball, beetroot, or sweet berries (`#cold_sweat:chameleon/find_cold_biomes`)
