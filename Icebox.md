@@ -43,6 +43,12 @@ The icebox is crafted in a 3x3 crafting grid as below. All variants of planks ca
 
 <img src="https://imgur.com/FpYNh2s.png" alt="Boiler recipe" width="300"/>
 
+**Ingredients:**
+<br>
+Cobblestone Slab (3)
+<br>
+Any Planks (5)
+
 ### Properties
 #### Block
 Required Tool: **Axe**
