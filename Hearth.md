@@ -1,4 +1,4 @@
-<img align="left" src="https://imgur.com/Cn5b6h5.png" alt="Hearth" width="90"/>
+<img align="left" src="https://imgur.com/3Xle3xK.png" alt="Hearth" width="90"/>
 <br><br>
 
 The **Hearth** is a functional block that heats up or cools down nearby blocks. It is the most important block in base-building and long-term temperature management.
@@ -73,6 +73,12 @@ Smokestack (1)
 Nether Bricks (5)
 <br>
 Basalt (1)
+
+<br>
+
+Old Recipe (pre-2.3):
+
+<img src="https://imgur.com/2cBCzvm.png" alt="Old hearth recipe" width="300"/>
 
 <br>
 
