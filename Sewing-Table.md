@@ -21,6 +21,12 @@ The boiler is crafted in a 3x3 crafting grid as below. Any color of wool and any
 
 <img src="https://imgur.com/ORUSu21.png" alt="Sewing table recipe" width="300"/>
 
+**Ingredients:**
+<br>
+Any Wool (3)
+<br>
+Any Wooden Planks (6)
+
 ### Properties
 #### Block
 Preferred Tool: **Axe**
