@@ -31,6 +31,7 @@ A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
 
 <img src="https://i.imgur.com/4R7R3SP.png" alt="Soulspring Lamp crafting recipe" width="300"/>
 
+
 Note that the soulspring lamp starts with full fuel when crafted.
 
 ### Properties
