@@ -18,9 +18,9 @@ Durability: **154**
 Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
 **Recipe:**
-
+<br>
 <img src="https://imgur.com/o3oX8vb.png" alt="Hoglin headpiece recipe" width="300"/>
-
+<br>
 **Ingredients:**
 <br>
 Hoglin Hide (5)
@@ -38,9 +38,9 @@ Durability: **224**
 Insulation: **12** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
 **Recipe:**
-
+<br>
 <img src="https://imgur.com/5oTkYzK.png" alt="Hoglin tunic recipe" width="300"/>
-
+<br>
 **Ingredients:**
 <br>
 Hoglin Hide (8)
@@ -58,9 +58,9 @@ Durability: **210**
 Insulation: **10** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
 **Recipe:**
-
+<br>
 <img src="https://imgur.com/AlpUW84.png" alt="Hoglin trousers recipe" width="300"/>
-
+<br>
 **Ingredients:**
 <br>
 Hoglin Hide (7)
@@ -78,9 +78,9 @@ Durability: **182**
 Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
 **Recipe:**
-
+<br>
 <img src="https://imgur.com/rKsKNvr.png" alt="Hoglin hooves recipe" width="300"/>
-
+<br>
 **Ingredients:**
 <br>
 Hoglin Hide (4)
