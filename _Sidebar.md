@@ -24,6 +24,7 @@
 * [Hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth)
 * [Boiler](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler)
 * [Icebox](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Icebox)
+* [Smokestack](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Smokestack)
 * [Sewing Table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table)
 * [Thermolith](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermolith)
 
