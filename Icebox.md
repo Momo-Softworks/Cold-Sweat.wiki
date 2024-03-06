@@ -49,6 +49,8 @@ Cobblestone Slab (3)
 <br>
 Any Wooden Planks (5)
 
+<br>
+
 ### Properties
 #### Block
 Required Tool: **Axe**
