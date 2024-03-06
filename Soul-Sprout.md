@@ -34,6 +34,6 @@ Soul stalk grows most effectively on soul sand in a hot environment. It will gro
 ### Properties
 Stacks to: **64**
 <br>
-Consumable: **Yes**
+Consumable
 <br>
-Placeable: **Yes**
+Placeable
