@@ -47,7 +47,7 @@ The icebox is crafted in a 3x3 crafting grid as below. All variants of planks ca
 <br>
 Cobblestone Slab (3)
 <br>
-Any Planks (5)
+Any Wooden Planks (5)
 
 ### Properties
 #### Block
