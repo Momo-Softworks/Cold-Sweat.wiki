@@ -7,7 +7,7 @@ Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](
 </details>
 <br>
 
-#### Hoglin Headpiece
+### Hoglin Headpiece
 
 <img src="https://imgur.com/03flqvi.png" alt="Hoglin headpiece" width="122.6"/>
 
@@ -17,11 +17,17 @@ Durability: **154**
 <br>
 Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
+**Recipe:**
+
 <img src="https://imgur.com/o3oX8vb.png" alt="Hoglin headpiece recipe" width="300"/>
+
+**Ingredients:**
+<br>
+Hoglin Hide (5)
 
 <br>
 
-#### Hoglin Tunic
+### Hoglin Tunic
 
 <img src="https://imgur.com/1Jfhf0W.png" alt="Hoglin tunic" width="122.6"/>
 
@@ -31,11 +37,17 @@ Durability: **224**
 <br>
 Insulation: **12** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
+**Recipe:**
+
 <img src="https://imgur.com/5oTkYzK.png" alt="Hoglin tunic recipe" width="300"/>
+
+**Ingredients:**
+<br>
+Hoglin Hide (8)
 
 <br>
 
-#### Hoglin Trousers
+### Hoglin Trousers
 
 <img src="https://imgur.com/OSPWxmi.png" alt="Hoglin trousers" width="122.6"/>
 
@@ -45,11 +57,17 @@ Durability: **210**
 <br>
 Insulation: **10** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
+**Recipe:**
+
 <img src="https://imgur.com/AlpUW84.png" alt="Hoglin trousers recipe" width="300"/>
+
+**Ingredients:**
+<br>
+Hoglin Hide (7)
 
 <br>
 
-#### Hoglin Hooves
+### Hoglin Hooves
 
 <img src="https://imgur.com/zMGGwog.png" alt="Hoglin hooves" width="122.6"/>
 
@@ -59,7 +77,13 @@ Durability: **182**
 <br>
 Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
+**Recipe:**
+
 <img src="https://imgur.com/rKsKNvr.png" alt="Hoglin hooves recipe" width="300"/>
+
+**Ingredients:**
+<br>
+Hoglin Hide (4)
 
 <br><br>
 
