@@ -22,9 +22,21 @@ Minecart insulation can be crafted in a 3x3 grid with the following recipe. Any 
 
 <img src="https://imgur.com/IsB1VVP.png" alt="Minecart insulation recipe" width="300"/>
 
+**Ingredients:**
+<br>
+Leather (3)
+<br>
+Wool (2)
+
 A Minecart with Insulation can also be crafted using the following recipe. This recipe is shaped, meaning the minecart insulation must be in the slot above the minecart:
 
 <img src="https://imgur.com/dSPGH7N.png" alt="Minecart insulation recipe" width="300"/>
+
+**Ingredients:**
+<br>
+Minecart (1)
+<br>
+Minecart Insulation (1)
 
 ### Properties
 Stacks to: **1**
