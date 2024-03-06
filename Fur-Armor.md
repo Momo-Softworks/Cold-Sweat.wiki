@@ -77,6 +77,8 @@ Durability: **130**
 <br>
 Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
+Wearing this item will prevent the player from sinking in [Powder Snow](https://minecraft.wiki/w/Powder_Snow).
+
 **Recipe:**
 <br>
 <img src="https://imgur.com/M9tf7ZN.png" alt="Fur boots recipe" width="300"/>
