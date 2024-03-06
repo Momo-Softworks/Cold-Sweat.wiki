@@ -31,6 +31,8 @@ A soulspring lamp can be crafted in a 3x3 grid with the following recipe:
 
 <img src="https://i.imgur.com/4R7R3SP.png" alt="Soulspring Lamp crafting recipe" width="300"/>
 
+Note that the soulspring lamp starts with full fuel when crafted.
+
 **Ingredients:**
 <br>
 Heart of the Sea (1)
@@ -41,7 +43,7 @@ Iron Ingot (2)
 <br>
 Chain (1)
 
-Note that the soulspring lamp starts with full fuel when crafted.
+<br>
 
 ### Properties
 Stacks to: **1**
