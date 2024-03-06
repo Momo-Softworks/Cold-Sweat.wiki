@@ -47,6 +47,8 @@ Cobblestone (5)
 <br>
 Normal/Polished/Cobbled Deepslate (3)
 
+<br>
+
 ### Properties
 #### Block
 Required Tool: **Pickaxe**
