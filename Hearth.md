@@ -80,7 +80,7 @@ Old Recipe (pre-2.3):
 
 <img src="https://imgur.com/2cBCzvm.png" alt="Old hearth recipe" width="300"/>
 
-<br>
+<br><br>
 
 ### Properties
 #### Block
