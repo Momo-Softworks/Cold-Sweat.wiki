@@ -7,4 +7,4 @@ The **Smokestack** is a utility block used to enable the temperature-controlling
 
 When placed on top of an icebox or boiler, it will insulate a small (16x16x16 blocks) area, up to a maximum volume of 1500 blocks. 
 
-<WIP>
+### ! WIP !
