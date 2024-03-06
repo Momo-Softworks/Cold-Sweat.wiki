@@ -38,5 +38,7 @@ Minecart (1)
 <br>
 Minecart Insulation (1)
 
+<br>
+
 ### Properties
 Stacks to: **1**
