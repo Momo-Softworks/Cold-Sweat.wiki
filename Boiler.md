@@ -41,6 +41,12 @@ The boiler is crafted in a 3x3 crafting grid as below. Polished, cobbled, and re
 
 <img src="https://imgur.com/oijpBAZ.png" alt="Boiler recipe" width="300"/>
 
+**Ingredients:**
+<br>
+Cobblestone (5)
+<br>
+Normal/Polished/Cobbled Deepslate (3)
+
 ### Properties
 #### Block
 Required Tool: **Pickaxe**
