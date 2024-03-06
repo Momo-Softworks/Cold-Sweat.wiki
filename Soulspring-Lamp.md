@@ -46,4 +46,4 @@ Note that the soulspring lamp starts with full fuel when crafted.
 ### Properties
 Stacks to: **1**
 <br>
-Burns in Lava: **No**
+Fire Immune
