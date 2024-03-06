@@ -27,6 +27,8 @@ Any Wool (3)
 <br>
 Any Wooden Planks (6)
 
+<br>
+
 ### Properties
 #### Block
 Preferred Tool: **Axe**
