@@ -17,6 +17,8 @@ Durability: **154**
 <br>
 Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
 
+Wearing this item will make [Piglins](https://minecraft.wiki/w/Piglin) neutral.
+
 **Recipe:**
 <br>
 <img src="https://imgur.com/o3oX8vb.png" alt="Hoglin headpiece recipe" width="300"/>
@@ -76,6 +78,8 @@ Defense: **2** (<img src="https://imgur.com/dLySX9T.png" width="20"/>)
 Durability: **182**
 <br>
 Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
+
+Wearing this item will protect the player from [Magma Blocks](https://minecraft.wiki/w/Magma_Block).
 
 **Recipe:**
 <br>
