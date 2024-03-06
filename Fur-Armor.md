@@ -7,7 +7,7 @@ Fur armor is a low-protection armor set crafted from [Fur](https://github.com/Mo
 </details>
 <br>
 
-#### Fur Cap
+### Fur Cap
 
 <img src="https://imgur.com/6m8WXJ4.png" alt="Fur cap" width="122.6"/>
 
@@ -17,11 +17,17 @@ Durability: **110**
 <br>
 Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
+**Recipe:**
+<br>
 <img src="https://imgur.com/ukSNYyO.png" alt="Fur cap recipe" width="300"/>
+<br>
+**Ingredients:**
+<br>
+Fur (5)
 
 <br>
 
-#### Fur Parka
+### Fur Parka
 
 <img src="https://imgur.com/7uxP6u3.png" alt="Fur parka" width="122.6"/>
 
@@ -31,11 +37,17 @@ Durability: **160**
 <br>
 Insulation: **12** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
+**Recipe:**
+<br>
 <img src="https://imgur.com/lOnh1qT.png" alt="Fur parka recipe" width="300"/>
+<br>
+**Ingredients:**
+<br>
+Fur (8)
 
 <br>
 
-#### Fur Pants
+### Fur Pants
 
 <img src="https://imgur.com/OuM1T69.png" alt="Fur pants" width="122.6"/>
 
@@ -45,11 +57,17 @@ Durability: **150**
 <br>
 Insulation: **10** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
+**Recipe:**
+<br>
 <img src="https://imgur.com/omHbZUr.png" alt="Fur pants recipe" width="300"/>
+<br>
+**Ingredients:**
+<br>
+Fur (7)
 
 <br>
 
-#### Fur Boots
+### Fur Boots
 
 <img src="https://imgur.com/vUjg9H0.png" alt="Fur Boots" width="122.6"/>
 
@@ -59,7 +77,13 @@ Durability: **130**
 <br>
 Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
+**Recipe:**
+<br>
 <img src="https://imgur.com/M9tf7ZN.png" alt="Fur boots recipe" width="300"/>
+<br>
+**Ingredients:**
+<br>
+Fur (4)
 
 <br><br>
 
