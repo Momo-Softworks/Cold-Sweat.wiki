@@ -11,6 +11,61 @@ Chameleons spawn in tropical and arid (desert-like) biomes by default. Some exam
 Note that chameleons do not spawn in particularly inhospitable biomes, like the Badlands (Mesa). They also do not spawn in non-tropical forests. Their spawn weight varies depending on the biome, but chameleons generally spawn at a rate of one per 10-15 chunks by default.
 
 <details>
+   <summary>[Expand] <i>List of default spawn biomes (and spawn weights)</i></summary>
+
+- Jungle (80)
+- Bamboo Jungle (80)
+- Sparse Jungle (35)
+- Desert (1)
+
+    _**If [Biomes o' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) is installed:**_
+
+- Lush Desert (3)
+- Rainforest (40)
+- Rocky Rainforest (15)
+- Fungal Jungle (10)
+- Tropics (8)
+- Outback (2)
+
+    _**If [Oh the Biomes You'll Go](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-youll-go) is installed:**_
+
+- Tropical Rainforest (60)
+- Jacaranda Forest (3)
+- Guiana Shield (3)
+- Crag Gardens (4)
+- Atacama Desert (1)
+- Cypress Swamplands (3)
+- Mojave Desert (1)
+- Windswept Desert (2)
+
+    _**If [Atmospheric](https://www.curseforge.com/minecraft/mc-mods/atmospheric) is installed:**_
+
+- Dunes (0.75)
+- Flourishing Dunes (1.5)
+- Rocky Dunes (0.75)
+- Petrified Dunes (0.5)
+- Rainforest (70)
+- Sparse Rainforest (40)
+- Rainforest Basin (50)
+- Sparse Rainforest Basin (30)
+
+    _**If [Terralith](https://www.curseforge.com/minecraft/mc-mods/terralith) is installed:**_
+
+- Red Oasis (3)
+- Desert Oasis (3)
+- Tropical Jungle (80)
+- Arid Highlands (1.5)
+- Rocky Jungle (80)
+- Brushland (1.5)
+
+    _**If [William Wythers' Expanded Ecosphere](https://www.curseforge.com/minecraft/mc-mods/expanded-ecosphere) is installed:**_
+
+- Cactus Desert (1)
+- Tropical Forest (10)
+- Tropical Rainforest (80)
+</details>
+
+<details>
   <summary>[Expand] <i>A naturally-spawning chameleon in a jungle biome</i></summary>
   <br>
   <img src="https://imgur.com/nW2zvb3.png" alt="Chameleon in a jungle biome" width="500"/>
