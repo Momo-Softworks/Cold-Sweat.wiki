@@ -73,7 +73,7 @@ Note that chameleons do not spawn in particularly inhospitable biomes, like the 
 <br>
 
 ### Taming
-A chameleon can be tamed by throwing it a valid item (by default, a spider eye or raw fish). There is a 1/3 chance that the taming will succeed, similar to the [Wolf](https://minecraft.wiki/w/Wolf)'s taming mechanics. Taming items are defined by the `#cold_sweat:chameleon/taming` item tag.
+A chameleon can be tamed by throwing it a valid item (by default, a spider eye or raw fish). There is a 1/3 chance that the taming will succeed, similar to the [Wolf](https://minecraft.wiki/w/Wolf)'s taming mechanics.
 
 A chameleon can be tamed to multiple players. It will not follow or teleport to trusted players, but the player can right-click the chameleon to mount it on their head. The chameleon can be dismounted by **double-pressing the sneak button**.
 
