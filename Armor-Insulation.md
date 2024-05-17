@@ -35,11 +35,14 @@ Insulation items are applied at the [sewing table](https://github.com/Momo-Softw
 
 There are three general categories of insulation items:
 
-**- Cold:** Slows the rate at which the player freezes in the cold. Represented by a blue bar.
-<br>
-**- Hot:** Slows the rate at which the player overheats in the heat. Represented by an orange bar.
-<br>
-**- Neutral:** Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
+- **Cold ( <img src="https://imgur.com/goab80E.png" width="20"> )**  
+Slows the rate at which the player freezes in the cold. Represented by a blue bar.
+
+- **Hot ( <img src="https://imgur.com/96VDNsS.png" width="20"> )**  
+Slows the rate at which the player overheats in the heat. Represented by an orange bar.
+
+- **Neutral ( <img src="https://imgur.com/R3WEPQL.png" width="20"> )**  
+Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
 
 There is one more special kind of **adaptive** insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
 
