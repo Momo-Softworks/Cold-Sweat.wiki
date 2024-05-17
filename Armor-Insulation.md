@@ -44,7 +44,7 @@ Slows the rate at which the player overheats in the heat. Represented by an oran
 - **Neutral ( <img src="https://imgur.com/R3WEPQL.png" width="20"> )**  
 Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
 
-There is one more special kind of **adaptive** insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
+There is one more special kind of **adaptive** ( <img src="https://imgur.com/eQ4DJPe.png" width="20"> ) insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
 
 ### Mixing Insulation Types
 
