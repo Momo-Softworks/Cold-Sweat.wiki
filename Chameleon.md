@@ -94,7 +94,7 @@ The primary use of chameleons is for their [Chameleon Molt](https://github.com/M
   <br>
   <img src="https://imgur.com/ISWKCYG.png" alt="A chameleon about to shed" width="500"/>
 </details>
-<br>
+
 
 #### Locating Biomes
 Chameleons can also be used to locate certain types of biomes when fed specific items. There are three types of biomes the chameleon can find:
@@ -110,4 +110,11 @@ When fed one of these items, the chameleon will locate the nearest corresponding
   <img align=left src="https://imgur.com/xaFlKgG.png" alt="Chameleon locating a biome" width="400"/>
   <img src="https://imgur.com/uBHXCqD.png" alt="Chameleon locating a biome" width="400"/>
 </details>
+<br>
+
+### Breeding
+Tamed chameleons can be bred using their taming items (spider eyes, fish, etc) produce a baby chameleon. Unlike other passive mobs, however, chameleons can only be bred once.
+
+Baby chameleons do not shed at regular intervals like adults, instead shedding 1-3 chameleon molt when they grow into an adult. Baby chameleons also do not drop anything when killed.
+
 <br>
