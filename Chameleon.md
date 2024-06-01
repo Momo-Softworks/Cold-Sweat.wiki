@@ -1,4 +1,4 @@
-<img align="left" src="https://imgur.com/lzv1GrI.png" alt="Chameleon" height="90"/>
+<img align="left" src="https://imgur.com/RMx8rav.png" alt="Chameleon" height="90"/>
 <img align="left" src="https://imgur.com/T0x3f0t.png" alt="Baby Chameleon" height="90"/>
 <br>
 
