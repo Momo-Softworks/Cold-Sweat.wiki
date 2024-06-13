@@ -8,6 +8,8 @@
 <br>
 
 ### Crafting
-Ice Resistance is crafted in the brewing stand with a [soul sprout](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout) and up to three awkward potions. Its duration can be lengthened with redstone. 
+Ice Resistance is crafted in the brewing stand with a [soul sprout](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout) and up to three awkward potions:
 
-### WIP
+<img src="https://imgur.com/1tKSOFW.png" alt="Waterskin recipe" width="600"/>
+
+Its duration can be lengthened with redstone. 
