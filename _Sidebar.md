@@ -30,3 +30,6 @@
 
 #### Mobs
 * [Chameleon](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon)
+
+#### Potion Effects
+* [Ice Resistance](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Ice-Resistance)
