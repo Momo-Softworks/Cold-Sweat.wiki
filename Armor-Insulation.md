@@ -4,7 +4,7 @@ Armor can be insulated to reduce the effects of extreme temperatures on the play
 
 ### Applying Insulation
 
-Insulation items are applied at the [sewing table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
+Insulation items are applied at the [sewing table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). If the player wishes to remove insulation, [shears](https://minecraft.wiki/w/Shears) can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
 
 <details>
   <summary>[Expand] <i>Leather being sewn into a diamond chestplate</i></summary>
