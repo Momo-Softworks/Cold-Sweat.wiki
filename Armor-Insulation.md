@@ -27,9 +27,9 @@ Each armor piece (i.e. head, chest, legs, feet) has a specific number of slots a
 
 <br>
 
-Because armor items have a fixed capacity, insulation items that would exceed it cannot be applied. If an insulation item is an armor piece (i.e. a leather chestplate), it may only be applied to an armor piece of the same type (another chestplate). 
+Because armor items have a fixed insulation capacity, insulation items that would exceed it cannot be applied. Additionally, if an insulation item is an armor piece (i.e. a leather chestplate), it may only be applied to an armor piece of the same type (another chestplate). 
 
-Additionally, insulation items cannot be applied to other insulation items, even if the item is an armor piece (i.e. insulation cannot be applied to a leather chestplate, as it already has insulating properties).
+Finally, insulation items cannot be applied to other insulation items, even if the item is an armor piece (i.e. insulation cannot be applied to a leather chestplate, as it already has insulating properties).
 
 ***
 
