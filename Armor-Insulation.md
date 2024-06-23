@@ -13,7 +13,7 @@ Insulation items are applied at the [sewing table](https://github.com/Momo-Softw
 </details>
 <br>
 
-Insulation is measured in bars, which represent 2 points of insulation. The amount of insulation an item provides is displayed in the item's tooltip. Most insulation items have one bar of insulation, though there are other items, such as fur armor or hoglin hide armor, that provide more.
+Insulation is measured in bars, which represent 2 points of insulation. The amount of insulation an item provides is displayed in the item's tooltip. Most insulation items give one bar of insulation, though there are other items, such as fur armor or hoglin hide armor, that provide more.
 
 Each armor piece (i.e. head, chest, legs, feet) has a specific number of slots available for insulation. By default: 
 
