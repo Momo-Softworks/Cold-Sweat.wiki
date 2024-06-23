@@ -4,6 +4,15 @@ Armor can be insulated to reduce the effects of extreme temperatures on the play
 
 ### Applying Insulation
 
+Insulation items are applied at the [sewing table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
+
+<details>
+  <summary>[Expand] <i>Leather being sewn into a diamond chestplate</i></summary>
+  <br>
+  <img src="https://imgur.com/ZyYTnRF.png" alt="Sewing GUI" height="500"/>
+</details>
+<br>
+
 Insulation is measured in bars, which represent 2 points of insulation. The amount of insulation an item provides is displayed in the item's tooltip. Most insulation items have one bar of insulation, though there are other items, such as fur armor or hoglin hide armor, that provide more.
 
 Each armor piece (i.e. head, chest, legs, feet) has a specific number of slots available for insulation. By default: 
@@ -21,15 +30,6 @@ Each armor piece (i.e. head, chest, legs, feet) has a specific number of slots a
 Because armor items have a fixed capacity, insulation items that would exceed it cannot be applied. If an insulation item is an armor piece (i.e. a leather chestplate), it may only be applied to an armor piece of the same type (another chestplate). 
 
 Additionally, insulation items cannot be applied to other insulation items, even if the item is an armor piece (i.e. insulation cannot be applied to a leather chestplate, as it already has insulating properties).
-
-Insulation items are applied at the [sewing table](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table). If the player wishes to remove insulation, shears can be placed in the insulation slot, removing one insulation item at a time starting from the most recently added item and working backwards.
-
-<details>
-  <summary>[Expand] <i>Leather being sewn into a diamond chestplate</i></summary>
-  <br>
-  <img src="https://imgur.com/ZyYTnRF.png" alt="Sewing GUI" height="500"/>
-</details>
-<br>
 
 ***
 
