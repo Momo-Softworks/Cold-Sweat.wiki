@@ -12,4 +12,4 @@ Ice Resistance is crafted in the brewing stand with a [soul sprout](https://gith
 
 <img src="https://imgur.com/1tKSOFW.png" alt="Waterskin recipe" width="600"/>
 
-Its duration can be lengthened with redstone. 
+Usual potion modifiers work on this potion, such as redstone, gunpowder, and dragon's breath; with the exception of glowstone dust, as this potion has no additional effects at higher strengths.
