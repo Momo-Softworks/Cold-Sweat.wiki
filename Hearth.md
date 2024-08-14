@@ -1,4 +1,4 @@
-<img align="left" src="https://imgur.com/3Xle3xK.png" alt="Hearth" width="90"/>
+<img align="left" src="https://imgur.com/Cn5b6h5.png" alt="Hearth" width="90"/>
 <br><br>
 
 The **Hearth** is a functional block that heats up or cools down nearby blocks. It is the most important block in base-building and long-term temperature management.
@@ -64,15 +64,17 @@ Water and Lava can be drained from the Hearth on certain sides. Only lava can be
 ### Recipe
 The hearth is crafted in a 3x3 crafting grid as below:
 
-<img src="https://imgur.com/2KTR3RT.png" alt="Hearth recipe" width="300"/>
+<img src="https://imgur.com/MJFceF3.png" alt="Hearth recipe" width="300"/>
 
 **Ingredients:**
 <br>
 Smokestack (1)
 <br>
-Nether Bricks (5)
+Nether Brick (3)
 <br>
-Basalt (1)
+Iron Ingot (1)
+<br>
+Soul Sand (2)
 
 <br>
 
