@@ -18,7 +18,7 @@ The thermolith outputs a redstone signal from the front based on the world's amb
 ### Recipe
 The thermolith is crafted in a 3x3 crafting grid as below. Any color of terracotta can be interchangeably used:
 
-<img src="https://i.imgur.com/2GDX32G.png" alt="Thermolith recipe" width="300"/>
+<img src="https://imgur.com/acXOik6.png" alt="Thermolith recipe" width="300"/>
 
 ### Properties
 #### Block
