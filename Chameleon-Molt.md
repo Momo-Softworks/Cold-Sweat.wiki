@@ -24,7 +24,7 @@ Adaptive insulation is a special kind of insulation that adapts to the player's 
 #### Recipes
 Chameleon molt is used in the [thermolith](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermolith) recipe:
 
-<img src="https://i.imgur.com/2GDX32G.png" alt="Thermolith recipe" width="300"/>
+<img src="https://imgur.com/acXOik6.png" alt="Thermolith recipe" width="300"/>
 
 ### Properties
 Stacks to: **64**
