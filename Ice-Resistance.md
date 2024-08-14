@@ -3,7 +3,7 @@
 <img align="left" src="https://imgur.com/iBNrrH7.png" alt="Ice Resistance Particle" width="90"/>
 <br>
 
-**Ice Resistance** is a beneficial effect that grants the entity immunity to freezing damage, from both hypothermia and powder snow. It is the only obtainable potion in the mod.
+**Ice Resistance** is a beneficial effect that grants the entity immunity to freezing damage, from both hypothermia and powder snow
 
 <br>
 
