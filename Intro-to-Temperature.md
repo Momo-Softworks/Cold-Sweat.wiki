@@ -1,52 +1,71 @@
 ### About Temperature
-Temperature is the main mechanic of Cold Sweat. Like hunger and health, it is a resource that must be monitored and properly managed. When the player's core temperature reaches a critical point, either too low or too high, the player will begin to take damage and eventually die.
+Temperature is the main mechanic of Cold Sweat. Like hunger and health, it must be monitored and properly managed. When the player's core temperature reaches a critical point, either too low or too high, the player will begin to take damage and eventually die.
+
+The player's body temperature ranges from between -150 and 150. This is represented by an icon in the middle of the player's hotbar:
+
+<details>
+  <summary>[Expand] <i>The player's body temperature icon as they are heating up</i></summary>
+  <br>
+  <img src="https://github.com/user-attachments/assets/41ca926d-8e5a-4cc2-87c7-198e4fea9bba" alt="Temp indicator" height="200"/>
+</details>
+<br>
+
 
 **Most things that affect the player's temperature are part of the world itself. These things are:**
 * The temperature of biomes bear the player
 * The time of day
 * Nearby blocks, such as lava or ice
+* The current season (if a seasons mod is installed)
+* The player's depth underground
 
 <br>
+
+The current world temperature is represented by a graphic that surrounds the player's body temperature. This will appear as icicles in cold environments, or fire in hot environments.
+
+<details open>
+  <summary>[Expand] <i>The world's temperature, as represented in the UI icon</i></summary>
+  <br>
+  <img src="https://github.com/user-attachments/assets/82711ecf-3c40-4c6c-97fe-3e4dbbb67ec3" alt="Temp indicator" height="100"/>
+  <img src="https://github.com/user-attachments/assets/1e4a21ce-9aa3-4569-8c48-aeed54e16c20" alt="Temp indicator" height="100"/>
+</details>
+<br>
+
+If a [thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer) is equipped in the player's hotbar, or as a [curio](https://www.curseforge.com/minecraft/mc-mods/curios), a more advanced temperature readout will be displayed:
+
+<details open>
+  <summary>[Expand] <i>The expanded temperature readout provided by the thermometer</i></summary>
+  <br>
+  <img src="https://github.com/user-attachments/assets/2a5e9484-0d59-4457-ba35-845b82e0d174" alt="Temp indicator" height="200"/>
+</details>
+<br>
+
 
 ### Effects of Temperature
-Aside from taking damage, there are a number of unique negative effects given to the player as temperature reaches the threshold, depending on whether the player is too hot or too cold.
+Aside from taking damage, there are a number of unique negative effects given to the player as their temperature reaches unsafe levels, depending on whether the player is too hot or too cold.
 
-**As the player overheats, they will be affected by:**
-* Blurred vision
-* Lower view distance (fog closing in, similar to blindness)
-* Randomly swaying camera
+**As the player overheats, they will be afflicted with:**
+* Blurred vision *(increases as the player heats up above 50)*
+* Heat fog *(closes in as the player heats up above 50)*
+* Randomly swaying camera *(amplified as the player heats up above 50)*
 
-**As the player freezes, they will be affected by:**
-* Hearts freezing over, reducing max health regeneration
-* Slower movement & mining speed
-* Reduced attack knockback
-
+<details>
+  <summary>[Expand] <i>The player's vision fading as their temperature increases</i></summary>
+  <br>
+  <img src="https://github.com/user-attachments/assets/d9e0f588-7cfa-40aa-a62d-aa436a0e6269" alt="Temp indicator" height="600"/>
+</details>
 <br>
 
-### Monitoring Temperature
 
+**As the player freezes, they will be afflicted with:**
+* Hearts freezing over, reducing max health regeneration *(up to 50% of the player's max health, as the player freezes below -50)*
+* Slower movement & mining speed *(amplified as the player freezes below -50)*
+* Reduced attack knockback *(amplified as the player freezes below -50)*
 
-<img align="left" src="https://i.imgur.com/OCZ0BOM.png">
-
-#### Ambient Temperature
-
-The current world temperature is displayed to the right of the hotbar. If the player has a thermometer, a more accurate temperature will be displayed in degrees Fahrenheit/Celsius.
-
-When the local world temperature exceeds 100 °F or 38 °C, the player's body temperature will begin to increase. Hot biomes, like Savannas and Deserts, can exceed this limit. Lava is also extremely hot, and even a small amount of it can cause the player to start overheating.
-
-Likewise, when the local world temperature is below 50 °F or 9 °C, the player's body temperature will begin to decrease. Cold biomes, like Ice Plains or Tundras, often exceed this limit.
-
-The time of day also affects the world's temperature. It is hottest at noon, and coldest at night. Dimensions with no time, like the Nether and End, do not have this mechanic.
-
-
-The humidity of a biome determines how drastic this swing from "high" and "low" will be. In humid biomes, like the Swamp, the high and low temperatures only have a delta of about 10 °F or 6 °C. Arid biomes, however, like the Desert, have a much more drastic delta of up to 80 °F or 44 °C.
-
+<details open>
+  <summary>[Expand] <i>The player's health bar, partially frozen over</i></summary>
+  <br>
+  <img src="https://github.com/user-attachments/assets/3f59d3ac-2209-4b5b-b688-d495517641e4" alt="Temp indicator" height="200"/>
+</details>
 <br>
 
-<img align="left" src="https://i.imgur.com/36qJwjB.png">
-
-#### Body Temperature
-
-The player's body temperature is displayed above the hotbar, represented by an icon that changes color depending on the player's condition, along with a readout that displays the player's temperature. When the player's temperature reaches 100 in either cold or heat, the icon turns into a skeleton head and the player begins taking damage.
-
-If the player's body temperature stays at 100 for an extended period of time, it may take longer for it to begin returning to normal. This is because of a buffer that is reached when the player's temperature exceeds 100, represented by a colored outline around the temperature readout. Technically speaking, the player's temperature can reach up to 150, displayed as the number "100" with a white outline.
+<br>
