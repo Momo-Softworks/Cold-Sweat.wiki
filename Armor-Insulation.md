@@ -31,6 +31,8 @@ Because armor items have a fixed insulation capacity, insulation items that woul
 
 Finally, insulation items cannot be applied to other insulation items, even if the item is an armor piece (i.e. insulation cannot be applied to a leather chestplate, as it already has insulating properties).
 
+For a list of options for insulating armor, see [List Insulation Items](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items).
+
 ***
 
 ### Choosing Insulation Items
