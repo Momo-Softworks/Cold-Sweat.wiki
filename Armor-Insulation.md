@@ -31,8 +31,6 @@ Because armor items have a fixed insulation capacity, insulation items that woul
 
 Finally, insulation items cannot be applied to other insulation items, even if the item is an armor piece (i.e. insulation cannot be applied to a leather chestplate, as it already has insulating properties).
 
-For a list of options for insulating armor, see [List Insulation Items](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items).
-
 ***
 
 ### Choosing Insulation Items
@@ -49,6 +47,8 @@ Slows the rate at which the player overheats in the heat. Represented by an oran
 Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
 
 There is one more special kind of **adaptive** ( <img src="https://imgur.com/eQ4DJPe.png" width="20"> ) insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
+
+For a list of options for insulating armor, see [List Insulation Items](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items).
 
 ### Mixing Insulation Types
 
