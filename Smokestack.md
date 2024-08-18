@@ -5,6 +5,14 @@ The **Smokestack** is a utility block used to enable the temperature-controlling
 
 <br>
 
-When placed on top of an icebox or boiler, it will insulate a small (16x16x16 blocks) area, up to a maximum volume of 1500 blocks. 
+When placed on top of a powered icebox or boiler, it will insulate a small (16x16x16 blocks) area with up to Chill V or Warmth V, respectively.
 
-### ! WIP !
+### Crafting
+
+The smokestack can be crafted in a 3x3 grid with the following recipe:
+
+<img src="https://imgur.com/5isKkPx.png" alt="Waterskin recipe" width="300"/>
+
+**Ingredients:**
+<br>
+Cobblestone (6)
