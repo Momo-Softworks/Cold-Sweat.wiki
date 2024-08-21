@@ -12,6 +12,8 @@ Up to 9 waterskins can be placed into the top slots of its GUI, which will incre
 
 The front of the block will appear lit when valid fuel has been given, similar to a furnace. The amount of remaining fuel is indicated by the fuel gauge in its GUI.
 
+When equipped with a [smokestack](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Smokestack), the boiler has the ability to grant nearby players the Warmth effect, up to level V (5), in a similar style to the [hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth). It can be powered from any side but the top or front to activate this behavior.
+
 <details>
   <summary>[Expand] <i>The GUI of a boiler warming five waterskins</i></summary>
   <br>
