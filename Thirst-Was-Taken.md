@@ -18,5 +18,5 @@ Cold Sweat adds the following features and mechanics for support with [Thirst Wa
 ### Boiler
 
 
-* Items that have a "Purity" stat (drinkable items) can be purified in the [boiler](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler) by putting them in the top 9 slots.
+* Drinkable items can be purified in the [boiler](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler) by putting them in the top 9 slots.
   * The items will be gradually purified by one stage every 10 seconds.
