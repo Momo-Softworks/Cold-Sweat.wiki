@@ -16,3 +16,19 @@ The smokestack can be crafted in a 3x3 grid with the following recipe:
 **Ingredients:**
 <br>
 Cobblestone (6)
+
+<br>
+
+### Properties
+#### Block
+Required Tool: **Pickaxe**
+<br>
+Mining Level: **Wood**
+<br>
+Requires Tool: **Yes**
+<br>
+Blast Resistance: **10**
+<br>
+Hardness: **2**
+#### Item
+Stacks to: **64**
