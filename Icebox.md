@@ -25,13 +25,12 @@ Ice and mist will appear to form on the sides of the block when valid fuel has b
 
 The icebox accepts the following items as fuel by default (% of fuel gauge replenished):
 
-* Snowball (3.7%)
+* Snowball (1%)
 * Clay Ball (3.7%)
-* Snow Block (33%)
-* Ice (33%)
+* Snow Block (10%)
+* Ice (25%)
 * Clay Block (33%)
-* Powder Snow (33%)
-* Water (100%)
+* Powder Snow (10%)
 * Packed Ice (100%)
 
 #### Automation
