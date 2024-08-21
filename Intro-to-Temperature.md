@@ -10,13 +10,19 @@ The player's body temperature ranges from between -150 and 150. This is represen
 </details>
 <br>
 
+### World Temperature
 
-**Most things that affect the player's temperature are part of the world itself. These things are:**
+World temperature measures how the player experiences the temperature of a given region in the world. While this measurement is generally consistent for players in the same space, it is calculated individually per-player, and affects them uniquely.
+
+If the world temperature for a player exceeds a specific critical value (normally a lower bound of **50 °F / 10 °C**, and upper bound of **100 °F / 38 °C**), the player's body temperature will begin to decrease or increase respectively. This process is accelerated for more extreme world temperatures. 
+
+**Most things that affect the ambient temperature are part of the world itself. These things are:**
 * The temperature of biomes bear the player
 * The time of day
 * Nearby blocks, such as lava or ice
 * The current season (if a seasons mod is installed)
 * The player's depth underground
+* Wetness, caused by water or rain
 
 <br>
 
