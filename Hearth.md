@@ -6,17 +6,25 @@ The **Hearth** is a functional block that heats up or cools down nearby blocks. 
 <br><br>
 
 ### Usage
-When given hot fuel items, the hearth will warm up nearby players if their world temperature is below the freezing threshold. Likewise, when given cold fuel items, it will cool down nearby players that are above the overheating threshold. 
+When fueled, the hearth is capable of applying a cooling effect, warming effect, or both.
+ 
+When powered with redstone from the sides, the hearth will emit steam and grant players the Chill effect, consuming cold fuel in the process. 
+<br>
+When powered with redstone from the bottom or back, it will emit smoke and grant players the Warmth effect, which consumes hot fuel.
 
-Note that the hearth **only** affects the player and consumes fuel when they are in either extreme, and only if it has the correct fuel type.
+After being placed, the hearth takes up to one minute to reach full effectiveness. This is represented by gradually increasing levels of the Warmth or Chill effect, starting at level I (1) and building to level X (10) over the duration.
 
-#### Area Management
+#### Area of Influence
 
-The hearth's area-of-effect spreads from the block's location, passing through all non-solid surfaces and filling the room. A solid surface is defined as any face of a block's hitbox that covers the entire 16x16 area. 
+The hearth's area-of-effect spreads outward from the block's location, passing through all non-solid surfaces and filling the room it occupies. 
 
+> **Note:** 
+A solid surface is defined as any face of a block's hitbox that covers the entire 16x16-pixel area. 
 For example, oak planks are a solid surface on all sides, but oak stairs are only solid on some sides, but not others. Any block that the hearth spreads to must have a solid roof (solid, as defined above) directly overhead.
 
-The hearth can affect up to 12,000 blocks, with a maximum range of 96 blocks. Note that in a wide-open area, the hearth may not be able to extend to its full 96-block radius in every direction due to the 12,000-block limit.
+The hearth can affect up to a total volume of 12,000 blocks, with a maximum range of 96 blocks. Note that in a wide-open area, the hearth may not be able to extend to its full 96-block radius in every direction due to the 12,000-block limit.
+
+The hearth is only operational in a closed room, which is defined as any area that has a roof. It will not regulate the temperature of areas that have direct sky access.
 
 <details>
   <summary>[Expand] <i>Debug visualization of a hearth's area of effect</i></summary>
@@ -29,7 +37,7 @@ The hearth can affect up to 12,000 blocks, with a maximum range of 96 blocks. No
 The hearth has two fuel pools: one for hot fuel, which warms up players in cold environments; and one for cold fuel, which cools down players in hot environments. 
 
 <details>
-  <summary>[Expand] <i>Default Fuel Items (percentage of fuel gauge replenished)</i></summary>
+  <summary>[Expand] <i>Default fuel items (percentage of fuel gauge replenished)</i></summary>
   <br>
 
   Hot:
@@ -44,11 +52,10 @@ The hearth has two fuel pools: one for hot fuel, which warms up players in cold 
 Cold:
 * Snowball (3.7%)
 * Clay Ball (3.7%)
-* Snow Block (33%)
-* Ice (33%)
+* Snow Block (10%)
+* Ice (25%)
 * Clay Block (33%)
-* Powder Snow (33%)
-* Water (100%)
+* Powder Snow (10%)
 * Packed Ice (100%)
 
 </details>
@@ -60,6 +67,10 @@ Liquid lava and water can also be piped into the side of the block (except the f
 Water and Lava can be drained from the Hearth on certain sides. Only lava can be drained from the bottom, and only water can be drained from the sides (except the front or top). Fuel can be inserted on any valid side.
 
 <br>
+
+### Tips
+* Taking advantage of the thermolith's ability to detect the local temperature, the hearth is able to be controlled automatically via redstone signal. 
+* Multiple hearths' areas can overlap, but will not stack in effectiveness. It is most economical to 
 
 ### Recipe
 The hearth is crafted in a 3x3 crafting grid as below:
