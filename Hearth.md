@@ -107,4 +107,4 @@ Blast Resistance: **10**
 <br>
 Hardness: **2**
 #### Item
-Stacks to: **1**
+Stacks to: **64**
