@@ -50,7 +50,7 @@ The hearth has two fuel pools: one for hot fuel, which warms up players in cold 
 * Lava (100%)
 
 Cold:
-* Snowball (3.7%)
+* Snowball (1%)
 * Clay Ball (3.7%)
 * Snow Block (10%)
 * Ice (25%)
