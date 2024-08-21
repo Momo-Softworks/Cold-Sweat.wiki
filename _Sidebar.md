@@ -36,3 +36,6 @@
 
 #### Potion Effects
 * [Ice Resistance](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Ice-Resistance)
+
+#### Mod Compatibility
+* [Thirst Was Taken](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thirst-Was-Taken)
