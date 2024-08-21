@@ -1,4 +1,4 @@
-Cold Sweat adds two mechanics for support with [Thirst Was Taken](https://www.curseforge.com/minecraft/mc-mods/thirst-was-taken):
+Cold Sweat adds the following features and mechanics for support with [Thirst Was Taken](https://www.curseforge.com/minecraft/mc-mods/thirst-was-taken):
 <br><br>
 
 <img src="https://imgur.com/I9Mm0BH.png" width="40" align="left"/> 
