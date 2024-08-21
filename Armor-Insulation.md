@@ -48,7 +48,7 @@ Provides an equal, but less powerful, amount of both hot and cold insulation. Re
 
 There is one more special kind of **adaptive** ( <img src="https://imgur.com/eQ4DJPe.png" width="20"> ) insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
 
-For a list of options for insulating armor, see [List Insulation Items](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items).
+For a list of options for insulating armor, see [List of Insulation Items](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items).
 
 ### Mixing Insulation Types
 
