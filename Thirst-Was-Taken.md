@@ -4,7 +4,7 @@ Cold Sweat adds two mechanics for support with [Thirst Was Taken](https://www.cu
 <img src="https://imgur.com/I9Mm0BH.png" width="40" align="left"/> 
 
 
-### Waterskins
+### Waterskin
 
 
 * The ability to drink waterskins, which restores 6 thirst ( <img src="https://imgur.com/1BqHTYY.png" width="20"/><img src="https://imgur.com/1BqHTYY.png" width="20"/><img src="https://imgur.com/1BqHTYY.png" width="20"/> )
