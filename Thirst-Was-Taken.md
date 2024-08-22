@@ -7,7 +7,7 @@ Cold Sweat adds the following features and mechanics for support with [Thirst Wa
 ### Waterskin
 
 
-* The ability to drink [waterskins](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin), which restores 6 thirst ( <img src="https://imgur.com/1BqHTYY.png" width="20"/><img src="https://imgur.com/1BqHTYY.png" width="20"/><img src="https://imgur.com/1BqHTYY.png" width="20"/> )
+* The ability to drink [waterskins](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin), which restores 6 thirst ( <img src="https://imgur.com/1BqHTYY.png" width="15"/><img src="https://imgur.com/1BqHTYY.png" width="15"/><img src="https://imgur.com/1BqHTYY.png" width="15"/> )
 
   * Drinking waterskins was added to base Cold Sweat, which also imparts the item's temperature onto the player, similar to pouring.
 
