@@ -11,9 +11,11 @@ When inserted into the top slots of an [icebox](https://github.com/Momo-Softwork
 
 
 ### Usage
-A filled waterskin can be **used** (right-click) to empty its contents onto the player. A fully-heated waterskin will increase the player's body temperature by at most 50, and a fully-cooled waterskin will decrease the player's body temperature by at most 50. 
+A filled waterskin can be **used** (right-click) to empty its contents onto the player. The player can also drink a waterskin by sneaking. 
 
-A waterskin dispensed by a **dispenser** will have the same behavior, applying the temperature change to all players below.
+A fully-heated waterskin will increase the player's body temperature by at most 50, and a fully-cooled waterskin will decrease the player's body temperature by at most 50. 
+
+A waterskin dispensed by a **dispenser** will pour the contents of the waterskin, applying the temperature change to all players below.
 
 The actual amount of temperature change is determined by the temperature of the waterskin when used. If the waterskin has a neutral temperature neither heater nor cooled), it will have no effect.
 
