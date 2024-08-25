@@ -8,4 +8,5 @@ Cold Sweat adds the following features and mechanics for support with [Spoiled](
 
 
 * Perishable food items can be kept safe in the [icebox](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Icebox) by putting them in the top 9 slots.
+
   * This will gradually drain fuel, depending on the configured spoilage rate.
