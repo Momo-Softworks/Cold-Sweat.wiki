@@ -6,6 +6,7 @@
 
 #### Mechanic Explanations
 * [Depth & Altitude](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Depth-&-Altitude)
+* [Block Temperature](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Block-Temperature)
 
 #### Items
 * [Waterskin](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin)
