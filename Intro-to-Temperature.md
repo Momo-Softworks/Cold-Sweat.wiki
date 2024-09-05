@@ -8,7 +8,8 @@ The player's body temperature ranges from between -150 and 150. This is represen
   <br>
   <img src="https://github.com/user-attachments/assets/41ca926d-8e5a-4cc2-87c7-198e4fea9bba" alt="Temp indicator" height="200"/>
 </details>
-<br>
+
+---
 
 ### World Temperature
 
@@ -43,8 +44,8 @@ If a [thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer
   <br>
   <img src="https://github.com/user-attachments/assets/2a5e9484-0d59-4457-ba35-845b82e0d174" alt="Temp indicator" height="200"/>
 </details>
-<br>
 
+----
 
 ### Effects of Temperature
 Aside from taking damage, there are a number of unique negative effects given to the player as their temperature reaches unsafe levels, depending on whether the player is too hot or too cold.
