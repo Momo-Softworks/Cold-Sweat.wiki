@@ -3,7 +3,7 @@ Cold Sweat adds the following features and mechanics for support with [Serene Se
 
 <img src="https://imgur.com/Wdn4Stn.png" width="40" align="left"/> 
 
-### Temperature:
+### Temperature
 
 * The current (sub)season effects the world's temperature. Below is a graph of each season's effect on temperature:
 
