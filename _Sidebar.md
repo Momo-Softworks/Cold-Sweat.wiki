@@ -16,13 +16,13 @@
 * **Insulation Items**
     * [List of Insulation Items](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items)
     * [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt)
-    * [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur)
+    * [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur)
     * [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide)
 * [Minecart Insulation](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Minecart-Insulation)
 
 #### Armor
 * [Hoglin Hide Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
-* [Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor)
+* [Goat Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur-Armor)
 
 #### Blocks
 * [Hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth)
