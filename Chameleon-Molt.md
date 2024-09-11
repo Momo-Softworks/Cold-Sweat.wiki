@@ -1,4 +1,5 @@
-<img align="left" src="https://i.imgur.com/DSeYkJm.png" alt="Thermometer" width="75"/>
+[adapt]: https://imgur.com/Acj7whq.png
+<img align="left" src="https://i.imgur.com/DSeYkJm.png" alt="Chameleon Molt" width="75"/>
 
 <br>
 
@@ -10,7 +11,7 @@
 Chameleon molt is dropped by a **chameleon** when it sheds. Chameleons typically shed about once per day, producing **1-3 chameleon molt**. It is not dropped when the mob is killed.
 
 ### Usages
-Chameleon molt grants 2 adaptive insulation ( <img src="https://imgur.com/eQ4DJPe.png" width="20"> ) when applied to armor. 
+Chameleon molt grants 2 adaptive insulation ( ![adapt] ) when applied to armor. 
 
 Adaptive insulation is a special kind of insulation that adapts to the player's environment, gradually morphing into either hot or cold insulation as needed. This change is visually indicated by the color of the insulation icon when applied to armor.
 
