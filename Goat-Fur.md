@@ -1,3 +1,4 @@
+[cold]: https://imgur.com/rZLm3tX.png
 <img align="left" src="https://i.imgur.com/erhfXC5.png" alt="Thermometer" width="75"/>
 
 <br>
@@ -12,7 +13,7 @@
 > Note: In 1.16, Cold Sweat adds a goat entity that mirrors the one present in 1.18.
 
 ### Usages
-Fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation ( <img src="https://imgur.com/goab80E.png" width="20"> ) when applied to armor.
+Fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation ( ![cold] ) when applied to armor.
 
 <details>
   <summary>[Expand] <i>Fur being sewn into a diamond chestplate</i></summary>
