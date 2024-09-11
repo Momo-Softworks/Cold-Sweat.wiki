@@ -2,7 +2,7 @@
 
 <br>
 
-**Fur** is an **insulation item** and crafting ingredient.
+**Goat Fur** is an **insulation item** and crafting ingredient.
 
 <br>
 
