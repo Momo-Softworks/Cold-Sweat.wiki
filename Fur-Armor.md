@@ -7,7 +7,7 @@ Fur armor is a low-protection armor set crafted from [Fur](https://github.com/Mo
 </details>
 <br>
 
-### Fur Cap
+### Goat Fur Cap
 
 <img src="https://imgur.com/6m8WXJ4.png" alt="Fur cap" width="122.6"/>
 
@@ -23,11 +23,11 @@ Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src
 <br>
 **Ingredients:**
 <br>
-Fur (5)
+Goat Fur (5)
 
 <br>
 
-### Fur Parka
+### Goat Fur Parka
 
 <img src="https://imgur.com/7uxP6u3.png" alt="Fur parka" width="122.6"/>
 
@@ -43,11 +43,11 @@ Insulation: **12** ( <img src="https://imgur.com/goab80E.png" width="20"><img sr
 <br>
 **Ingredients:**
 <br>
-Fur (8)
+Goat Fur (8)
 
 <br>
 
-### Fur Pants
+### Goat Fur Pants
 
 <img src="https://imgur.com/OuM1T69.png" alt="Fur pants" width="122.6"/>
 
@@ -63,11 +63,11 @@ Insulation: **10** ( <img src="https://imgur.com/goab80E.png" width="20"><img sr
 <br>
 **Ingredients:**
 <br>
-Fur (7)
+Goat Fur (7)
 
 <br>
 
-### Fur Boots
+### Goat Fur Boots
 
 <img src="https://imgur.com/vUjg9H0.png" alt="Fur Boots" width="122.6"/>
 
@@ -85,7 +85,7 @@ Wearing this item will prevent the player from sinking in [Powder Snow](https://
 <br>
 **Ingredients:**
 <br>
-Fur (4)
+Goat Fur (4)
 
 <br><br>
 
