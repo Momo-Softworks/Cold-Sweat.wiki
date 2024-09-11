@@ -3,62 +3,63 @@ Insulation items give insulating properties to armor when applied to it via the 
 <br>
 
 ### Cold Insulation Items
+
+[goat_armor]: https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur-Armor
+[hoglin_armor]: https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor
+[leather_armor]: https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor
+
+[cold]: https://imgur.com/rZLm3tX.png
+[cold_half]: https://imgur.com/FIcDSeY.png
+[heat]: https://imgur.com/rqZJZ8M.png
+[heat_half]: https://imgur.com/oxENJGb.png
+[adapt]: https://imgur.com/Acj7whq.png
+[adapt_half]: https://imgur.com/diXz0bz.png
+[neutral]: https://imgur.com/FsiHcSX.png
+[neutral_half]: https://imgur.com/L4poLt8.png
+
 Insulation items fit for cold environments:
 
-* [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur) &nbsp; **2**
-  ( <img src="https://imgur.com/goab80E.png" width="20"> )
-* Any [Wool](https://minecraft.wiki/w/Wool) &nbsp; **1.5**
-  ( <img src="https://imgur.com/yhHNytG.png" alt="1.5 insulation points" width="20"> )
-<br>
-
-* [Goat Fur Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-cap) &nbsp; **8**
-  ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Goat Fur Parka](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-parka) &nbsp; **12**
-  ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Goat Fur Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-pants) &nbsp; **10**
-  ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Goat Fur Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-boots) &nbsp; **8**
-  ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+| Item | Insulation |
+|------|----------------- |
+| [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur) | **2** ( ![cold] ) |
+| Any [Wool](https://minecraft.wiki/w/Wool) | **1.5** ( ![cold_half] ) |
+| [Goat Fur Cap][goat_armor] | **8** ( ![cold]![cold]![cold]![cold] ) |
+| [Goat Fur Parka][goat_armor] | **12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )|
+| [Goat Fur Pants][goat_armor] | **10** ( ![cold]![cold]![cold]![cold]![cold] )|
+| [Goat Fur Boots][goat_armor] | **8** ( ![cold]![cold]![cold]![cold] ) |
 
 <br>
 
 ### Heat Insulation Items
 Insulation items fit for hot environments:
-* [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide) &nbsp; **2**
-  ( <img src="https://imgur.com/96VDNsS.png" width="20"> )
-* [Rabbit Hide](https://minecraft.wiki/w/Rabbit_Hide) &nbsp; **1.5**
-  ( <img src="https://imgur.com/NFOSCcq.png" alt="1.5 insulation points" width="20"> )
-<br>
 
-* [Hoglin Headpiece](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin-headpiece) &nbsp; **8**
-  ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-* [Hoglin Tunic](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin-tunic) &nbsp; **12**
-  ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-* [Hoglin Trousers](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin-trousers) &nbsp; **10**
-  ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
-* [Hoglin Hooves](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor#hoglin-hooves) &nbsp; **8**
-  ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
+| Item | Insulation |
+|------|----------------- |
+| [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide) | **2** ( ![heat] ) |
+| [Rabbit Hide](https://minecraft.wiki/w/Rabbit_Hide) | **1.5** ( ![heat_half] ) |
+| [Hoglin Headpiece][hoglin_armor] | **8** ( ![heat]![heat]![heat]![heat] ) |
+| [Hoglin Tunic][hoglin_armor] | **12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )|
+| [Hoglin Trousers][hoglin_armor] | **10** ( ![heat]![heat]![heat]![heat]![heat] )|
+| [Hoglin Hooves][hoglin_armor] | **8** ( ![heat]![heat]![heat]![heat] ) |
 
 <br>
 
 ### Neutral Insulation Items
 Insulation items fit for both hot and cold environments. This type of insulation is 50% as powerful as heat or cold insulation:
-* [Leather](https://minecraft.wiki/w/Leather) &nbsp; **1/1**
-  ( <img src="https://imgur.com/R3WEPQL.png" width="20"> )
-<br>
 
-* [Leather Cap](https://minecraft.wiki/w/Helmet)  &nbsp; **4/4**
-  ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Tunic](https://minecraft.wiki/w/Chestplate)  &nbsp; **6/6**
-  ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Pants](https://minecraft.wiki/w/Leggings)  &nbsp; **5/5**
-  ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
-* [Leather Boots](https://minecraft.wiki/w/Boots)  &nbsp; **4/4**
-  ( <img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"><img src="https://imgur.com/R3WEPQL.png" width="20"> )
+| Item | Insulation |
+|------|----------------- |
+| [Leather](https://minecraft.wiki/w/Leather) | **1/1** ( ![neutral] ) |
+| [Leather Cap](https://minecraft.wiki/w/Leather_Cap) | **4/4** ( ![neutral]![neutral]![neutral]![neutral] ) |
+| [Leather Tunic](https://minecraft.wiki/w/Leather_Tunic) | **6/6** ( ![neutral]![neutral]![neutral]![neutral]![neutral]![neutral] )|
+| [Leather Pants](https://minecraft.wiki/w/Leather_Pants) | **5/5** ( ![neutral]![neutral]![neutral]![neutral]![neutral] )|
+| [Leather Boots](https://minecraft.wiki/w/Leather_Boots) | **4/4** ( ![neutral]![neutral]![neutral]![neutral] ) |
 
 <br>
 
 ### Adaptive Insulation Items
 Insulation items fit for both hot and cold environments. This type of insulation is 75% as effective as heat or cold insulation, but takes time to adapt to the wearer's environment and reach its full effect:
-* [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt) &nbsp; **2**
-  ( <img src="https://imgur.com/eQ4DJPe.png" width="20"> )
+
+| Item | Insulation |
+|------|----------------- |
+| [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt) | **2** ( ![adapt] ) |
