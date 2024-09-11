@@ -3,7 +3,7 @@
 
 <br>
 
-**Hoglin Hide** is an **insulation item** and crafting ingredient.
+**Hoglin Hide** is an [insulation item](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items) and crafting ingredient.
 
 <br>
 
