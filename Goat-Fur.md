@@ -1,5 +1,5 @@
 [cold]: https://imgur.com/rZLm3tX.png
-<img align="left" src="https://i.imgur.com/erhfXC5.png" alt="Thermometer" width="75"/>
+<img align="left" src="https://i.imgur.com/erhfXC5.png" alt="Goat Fur" width="75"/>
 
 <br>
 
