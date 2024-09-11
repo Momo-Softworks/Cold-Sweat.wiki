@@ -5,19 +5,19 @@ Insulation items give insulating properties to armor when applied to it via the 
 ### Cold Insulation Items
 Insulation items fit for cold environments:
 
-* [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur) &nbsp; **2**
+* [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur) &nbsp; **2**
   ( <img src="https://imgur.com/goab80E.png" width="20"> )
 * Any [Wool](https://minecraft.wiki/w/Wool) &nbsp; **1.5**
   ( <img src="https://imgur.com/yhHNytG.png" alt="1.5 insulation points" width="20"> )
 <br>
 
-* [Fur Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-cap) &nbsp; **8**
+* [Goat Fur Cap](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-cap) &nbsp; **8**
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Parka](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-parka) &nbsp; **12**
+* [Goat Fur Parka](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-parka) &nbsp; **12**
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-pants) &nbsp; **10**
+* [Goat Fur Pants](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-pants) &nbsp; **10**
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
-* [Fur Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-boots) &nbsp; **8**
+* [Goat Fur Boots](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor#fur-boots) &nbsp; **8**
   ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
 
 <br>
