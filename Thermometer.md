@@ -16,6 +16,7 @@ When placed in an item frame, the thermometer will display the world's temperatu
   <summary>[Expand] <i>A thermometer in an item frame displaying the ambient temperature</i></summary>
   <br>
   <img src="https://i.imgur.com/eRj7Nhp.png" alt="Thermometer in an item frame" width="800">
+  <br>
 </details>
 <br>
 
@@ -29,8 +30,7 @@ A thermometer can be crafted in a 3x3 grid with the following recipe:
 Gold Ingot (2)
 <br>
 Redstone (3)
-
-<br>
+<br><br>
 
 ### Properties
 Stacks to: **1**
