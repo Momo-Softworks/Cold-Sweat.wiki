@@ -1,9 +1,14 @@
-<img align="left" src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="75"/>
-<img align="left" src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/>
+<table>
+<tr>
+    <td><img align="left" src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="75"/>
+        <img align="left" src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/></td>
+    <td>
 
+The **Waterskin** is a consumable item that can change the player's body temperature.
+    </td>
+</tr>
+</table>
 <br>
-The <b>Waterskin</b> is a consumable item that can change the player's body temperature.
-<br><br><br>
 
 ### Preparing
 When used on a water source, the waterskin will become **filled**, changing the item's texture and adding the "Filled" tooltip.
