@@ -1,8 +1,13 @@
-<img align="left" src="https://i.imgur.com/27vR9ZA.png" alt="Thermometer" width="75"/>
+<table>
+<tr>
+    <td><img align="left" src="https://i.imgur.com/27vR9ZA.png" alt="Soulspring Lamp" width="60"/></td>
+    <td>
 
-<br><br>
 The **Soulspring Lamp** is an item that reduces the local world temperature to a habitable level in the Nether. It is the most important tool when traversing the dimension.
-<br><br><br><br>
+    </td>
+</tr>
+</table>
+
 
 ### Usage
 When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 aura of cooling, reducing all nearby entities' temperatures to at most **1 degree below the overheating threshold**. This effect does not stack with multiple lamps, and only one soulspring lamp consumes fuel if multiple are present.
