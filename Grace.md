@@ -1,3 +1,15 @@
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/3JewAWb.png" alt="Grace" width="60"/></td>
+    <td><br>
+
+**Grace** is a beneficial effect given to the player upon (re)spawning. It grants full immunity to temperature damage and afflictions. 
+        <br><br>
+    </td>
+</tr>
+</table>
+<br>
+
 <img align="left" src="https://imgur.com/3JewAWb.png" alt="Ice Resistance" width="80"/>
 
 **Grace** is a beneficial effect given to the player upon (re)spawning. It grants full immunity to temperature damage and afflictions. 
