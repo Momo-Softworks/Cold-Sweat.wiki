@@ -1,9 +1,15 @@
-<img align="left" src="https://imgur.com/pAejeWT.png" alt="Waterskin" width="75"/>
-<img align="left" src="https://imgur.com/jbpJ4Tz.png" alt="Filled waterskin" width="75"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/pAejeWT.png" alt="Waterskin" width="60"/></td>
+    <td><img align="center" src="https://imgur.com/jbpJ4Tz.png" alt="Waterskin" width="60"/></td>
+    <td> <br> 
 
+**Minecart Insulation** is an item used to insulate rideable minecarts from temperature effects.
+<br><br>
+    </td>
+</tr>
+</table>
 <br>
-<b>Minecart Insulation</b> is an item used to insulate rideable minecarts from temperature effects.
-<br><br><br>
 
 ### Usage
 When used on a rideable minecart via **sneak-right-click**, the minecart will become insulated, gaining a fur lining and padded interior. The insulation is removed and dropped when the minecart is destroyed. 
