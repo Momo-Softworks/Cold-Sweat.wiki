@@ -8,7 +8,6 @@ The **Waterskin** is a consumable item that can change the player's body tempera
     </td>
 </tr>
 </table>
-<br>
 
 ### Preparing
 When used on a water source, the waterskin will become **filled**, changing the item's texture and adding the "Filled" tooltip.
