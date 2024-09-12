@@ -1,6 +1,6 @@
 <table>
 <tr>
-    <td><img align="left" src="https://i.imgur.com/27vR9ZA.png" alt="Soulspring Lamp" width="60"/></td>
+    <td><img src="https://imgur.com/fpFap03.png" alt="Soulspring Lamp" width="100"/></td>
     <td>
 
 The **Soulspring Lamp** is an item that reduces the local world temperature to a habitable level in the Nether. It is the most important tool when traversing the dimension.
