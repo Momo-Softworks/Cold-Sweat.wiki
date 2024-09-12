@@ -1,3 +1,5 @@
+[heat]: https://imgur.com/rqZJZ8M.png
+[heat_half]: https://imgur.com/oxENJGb.png
 Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
 <details>
@@ -15,7 +17,7 @@ Defense: **3** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="h
 <br>
 Durability: **154**
 <br>
-Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
+Insulation: **8** ( ![heat]![heat]![heat]![heat] )
 
 Wearing this item will make [Piglins](https://minecraft.wiki/w/Piglin) neutral.
 
@@ -37,7 +39,7 @@ Defense: **6** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="h
 <br>
 Durability: **224**
 <br>
-Insulation: **12** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
+Insulation: **12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )
 
 **Recipe:**
 <br>
@@ -57,7 +59,7 @@ Defense: **5** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="h
 <br>
 Durability: **210**
 <br>
-Insulation: **10** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
+Insulation: **10** ( ![heat]![heat]![heat]![heat]![heat] )
 
 **Recipe:**
 <br>
@@ -77,7 +79,7 @@ Defense: **2** (<img src="https://imgur.com/dLySX9T.png" width="20"/>)
 <br>
 Durability: **182**
 <br>
-Insulation: **8** ( <img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"><img src="https://imgur.com/96VDNsS.png" width="20"> )
+Insulation: **8** ( ![heat]![heat]![heat]![heat] )
 
 Wearing this item will protect the player from [Magma Blocks](https://minecraft.wiki/w/Magma_Block).
 
