@@ -1,10 +1,14 @@
 [cold]: https://imgur.com/rZLm3tX.png
-<img align="left" src="https://i.imgur.com/erhfXC5.png" alt="Goat Fur" width="75"/>
-
-<br>
+<table>
+<tr>
+    <td><img align="center" src="https://i.imgur.com/erhfXC5.png" alt="Goat Fur" width="60"/></td>
+    <td> <br> 
 
 **Goat Fur** is an [insulation item](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items) and crafting ingredient.
-
+<br><br>
+    </td>
+</tr>
+</table>
 <br>
 
 ### Obtaining
