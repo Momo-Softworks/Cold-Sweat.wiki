@@ -1,6 +1,6 @@
 <table>
 <tr>
-    <td><img align="center" src="https://imgur.com/SxqCoND.png" alt="Ice Resistance" width="90"/></td>
+    <td><img align="center" src="https://imgur.com/SxqCoND.png" alt="Ice Resistance" width="100"/></td>
     <td><img align="center" src="https://imgur.com/rdRUNLs.png" alt="Ice Resistance Potion" width="50"/></td>
     <td><img align="center" src="https://imgur.com/iBNrrH7.png" alt="Ice Resistance Particle" width="70"/></td>
     <td><br>
