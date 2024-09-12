@@ -8,12 +8,12 @@
 <br>
 
 ### Obtaining
-**1-3 fur** are dropped when shearing a [Goat](https://minecraft.wiki/w/Goat). **1 fur** is always dropped when killing the animal, even when shorn.
+**1-3 goat fur** are dropped when shearing a [Goat](https://minecraft.wiki/w/Goat). **1 goat fur** is always dropped when killing the animal, even when shorn.
 
 > Note: In 1.16, Cold Sweat adds a goat entity that mirrors the one present in 1.18.
 
 ### Usages
-Fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation ( ![cold] ) when applied to armor.
+Goat fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation ( ![cold] ) when applied to armor.
 
 <details>
   <summary>[Expand] <i>Fur being sewn into a diamond chestplate</i></summary>
@@ -22,7 +22,7 @@ Fur is primarily an insulation item fit for cold environments. It grants 2 cold 
 </details>
 
 #### Recipes
-Fur is used in crafting recipes for [Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor).
+Goat fur is used in crafting recipes for [Goat Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor).
 
 <br>
 
