@@ -1,7 +1,11 @@
-Fur armor is a low-protection armor set crafted from [Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
+[cold]: https://imgur.com/rZLm3tX.png
+[cold_half]: https://imgur.com/FIcDSeY.png
+[armor]: https://imgur.com/J4THwDG.png
+[armor_half]: https://imgur.com/l4tMOe2.png
+Goat fur armor is a low-protection armor set crafted from [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
 <details>
-  <summary>[Expand] <i>A full set of fur armor equipped on the player</i></summary>
+  <summary>[Expand] <i>A full set of goat fur armor equipped on the player</i></summary>
   <br>
   <img src="https://imgur.com/0wRljEO.png" alt="Sewing GUI" height="700"/>
 </details>
@@ -11,11 +15,11 @@ Fur armor is a low-protection armor set crafted from [Fur](https://github.com/Mo
 
 <img src="https://imgur.com/6m8WXJ4.png" alt="Fur cap" width="122.6"/>
 
-Defense: **2** (<img src="https://imgur.com/dLySX9T.png" width="20"/>)
+Defense: **2** ( ![armor] )
 <br>
 Durability: **110**
 <br>
-Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+Insulation: **8** ( ![cold]![cold]![cold]![cold] )
 
 **Recipe:**
 <br>
@@ -31,11 +35,11 @@ Goat Fur (5)
 
 <img src="https://imgur.com/7uxP6u3.png" alt="Fur parka" width="122.6"/>
 
-Defense: **5** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/AN6CIuB.png" width="20"/>)
+Defense: **5** ( ![armor]![armor]![armor_half] )
 <br>
 Durability: **160**
 <br>
-Insulation: **12** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+Insulation: **12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )
 
 **Recipe:**
 <br>
@@ -51,11 +55,11 @@ Goat Fur (8)
 
 <img src="https://imgur.com/OuM1T69.png" alt="Fur pants" width="122.6"/>
 
-Defense: **4** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/>)
+Defense: **4** ( ![armor]![armor] )
 <br>
 Durability: **150**
 <br>
-Insulation: **10** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+Insulation: **10** ( ![cold]![cold]![cold]![cold]![cold] )
 
 **Recipe:**
 <br>
@@ -71,11 +75,11 @@ Goat Fur (7)
 
 <img src="https://imgur.com/vUjg9H0.png" alt="Fur Boots" width="122.6"/>
 
-Defense: **1** (<img src="https://imgur.com/AN6CIuB.png" width="20"/>)
+Defense: **1** ( ![armor_half] )
 <br>
 Durability: **130**
 <br>
-Insulation: **8** ( <img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"><img src="https://imgur.com/goab80E.png" width="20"> )
+Insulation: **8** ( ![cold]![cold]![cold]![cold] )
 
 Wearing this item will prevent the player from sinking in [Powder Snow](https://minecraft.wiki/w/Powder_Snow).
 
