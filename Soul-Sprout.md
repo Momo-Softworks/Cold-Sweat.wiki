@@ -1,6 +1,6 @@
 <table>
 <tr>
-    <td><img src="https://i.imgur.com/kjnT2gX.png" alt="Soul sprout" width="75"/></td>
+    <td><img align="center" src="https://i.imgur.com/kjnT2gX.png" alt="Soul sprout" width="75"/></td>
     <td>
 
 The **Soul Sprout** is a food item and fuel source for the [Soulspring Lamp](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soulspring-Lamp/).
