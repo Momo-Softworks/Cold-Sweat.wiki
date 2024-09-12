@@ -6,6 +6,7 @@
     <td><br>
 
 **Ice Resistance** is a beneficial effect that grants the entity immunity to freezing damage, from both hypothermia and powder snow.
+<br><br>
     </td>
 </tr>
 </table>
