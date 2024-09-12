@@ -1,6 +1,6 @@
 <table>
 <tr>
-    <td><img src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="75"/>
+    <td><img align="left" src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="75"/>
         <img align="left" src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/></td>
     <td>
 
