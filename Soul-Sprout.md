@@ -8,6 +8,7 @@ The **Soul Sprout** is a food item and fuel source for the [Soulspring Lamp](htt
     </td>
 </tr>
 </table>
+<br>
 
 ### Usage
 When consumed, the soul sprout grants the player an effect that decreases their body temperature base by **20**. This effect lasts **45 seconds** and is indicated by soul particles surrounding the player.
@@ -34,6 +35,7 @@ Soul stalk grows most effectively on soul sand in a hot environment. It will gro
   <img src="https://i.imgur.com/rrkalta.png" alt="Soul sprout farm" width="800"/>
   <br>
 </details>
+<br>
 
 ### Properties
 Stacks to: **64**
