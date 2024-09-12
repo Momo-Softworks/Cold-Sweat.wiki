@@ -21,8 +21,8 @@ The bulb at the top of a stalk always yields a soul sprout, and new stalk segmen
   <summary>[Expand] <i>Naturally-occurring soul stalk patch</i></summary>
   <br>
   <img src="https://imgur.com/T8UOlWP.png" alt="Soulspring Lamp crafting recipe" width="800"/>
+  <br>
 </details>
-<br>
 
 ### Farming
 Soul stalk grows most effectively on soul sand in a hot environment. It will grow at maximum efficiency when the local temperature at the base of the stalk is at or above the maximum habitable. Most places in the Nether match these criteria, but lava is also effective if farming in the overworld.
@@ -31,8 +31,8 @@ Soul stalk grows most effectively on soul sand in a hot environment. It will gro
   <summary>[Expand] <i>Example soul stalk farm</i></summary>
   <br>
   <img src="https://i.imgur.com/rrkalta.png" alt="Soul sprout farm" width="800"/>
+  <br>
 </details>
-<br>
 
 ### Properties
 Stacks to: **64**
