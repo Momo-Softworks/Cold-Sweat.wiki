@@ -39,7 +39,7 @@
 * [Ice Resistance](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Ice-Resistance)
 
 #### Mod Compatibility
-* [Thirst Was Taken](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thirst-Was-Taken)
-* [Spoiled](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Spoiled)
 * [Curios](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Curios)
 * [Serene Seasons](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Serene-Seasons)
+* [Spoiled](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Spoiled)
+* [Thirst Was Taken](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thirst-Was-Taken)
