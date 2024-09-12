@@ -25,6 +25,8 @@ Goat fur is primarily an insulation item fit for cold environments. It grants 2 
   <img src="https://imgur.com/wyEooO3.png" alt="Sewing GUI" height="500"/>
 </details>
 
+<br>
+
 #### Recipes
 Goat fur is used in crafting recipes for [Goat Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur-Armor).
 
