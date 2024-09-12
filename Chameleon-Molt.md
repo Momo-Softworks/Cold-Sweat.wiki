@@ -1,10 +1,11 @@
 [adapt]: https://imgur.com/Acj7whq.png
 <table>
 <tr>
-    <td><img align="center" src="https://i.imgur.com/DSeYkJm.png" alt="Chameleon Molt" width="75"/></td>
-    <td>
+    <td><img align="center" src="https://i.imgur.com/DSeYkJm.png" alt="Chameleon Molt" width="60"/></td>
+    <td> <br> 
 
 **Chameleon Molt** is an [insulation item](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items) and crafting ingredient.
+<br><br>
     </td>
 </tr>
 </table>
