@@ -1,10 +1,14 @@
-<img align="left" src="https://i.imgur.com/HIqVnyh.png" alt="Boiler" width="90"/>
-<img align="left" src="https://imgur.com/lAGOgRc.png" alt="Lit Boiler" width="90"/>
-<br>
+<table>
+<tr>
+    <td><img src="https://i.imgur.com/HIqVnyh.png" alt="Boiler" width="90"/></td>
+    <td><img src="https://imgur.com/lAGOgRc.png" alt="Lit Boiler" width="90"/></td>
+    <td>
 
 The **Boiler** is a technical block that is used to heat [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
 It is one of two blocks that serve this function (see [Icebox](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Icebox)).
-<br><br><br>
+    </td>
+</tr>
+</table>
 
 ### Usage
 
