@@ -8,12 +8,12 @@ The **Waterskin** is a consumable item that changes the player's body temperatur
     </td>
 </tr>
 </table>
+<br>
 
 ### Preparing
 When used on a water source, the waterskin will become **filled**, changing the item's texture and adding the "Filled" tooltip.
 When inserted into the top slots of an [icebox](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Icebox) or [boiler](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler), the waterskin will gradually decrease/increase in temeprature.
 
-<br>
 
 ### Usage
 A filled waterskin can be **used** (right-click) to empty its contents onto the player. <br>
