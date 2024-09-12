@@ -1,10 +1,11 @@
 <table>
 <tr>
-    <td><img src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="75"/></td>
-    <td><img src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/></td>
-    <td>
+    <td><img align="center" src="https://i.imgur.com/7GIS4pZ.png" alt="Waterskin" width="60"/></td>
+    <td><img align="center" src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="60"/></td>
+    <td> <br> 
 
 The **Waterskin** is a consumable item that changes the player's body temperature when used.
+<br><br>
     </td>
 </tr>
 </table>
