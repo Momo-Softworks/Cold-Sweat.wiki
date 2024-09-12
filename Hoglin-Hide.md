@@ -1,10 +1,14 @@
 [heat]: https://imgur.com/rqZJZ8M.png
-<img align="left" src="https://i.imgur.com/Hw5mM7y.png" alt="Hoglin hide" width="75"/>
-
-<br>
+<table>
+<tr>
+    <td><img align="center" src="https://i.imgur.com/Hw5mM7y.png" alt="Hoglin hide" width="60"/></td>
+    <td> <br> 
 
 **Hoglin Hide** is an [insulation item](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items) and crafting ingredient.
-
+<br><br>
+    </td>
+</tr>
+</table>
 <br>
 
 ### Obtaining
