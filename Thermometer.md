@@ -2,8 +2,10 @@
 <tr>
     <td><img src="https://i.imgur.com/Wdn4Stn.png" alt="Thermometer" width="90"/></td>
     <td>
+<br>
 
 The **Thermometer** is a tool that displays the exact world temperature (in degrees Fahrenheit or Celsius) when held in the player's hotbar or offhand.
+<br><br>
     </td>
 </tr>
 </table>
