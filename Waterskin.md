@@ -4,7 +4,7 @@
         <img src="https://i.imgur.com/I9Mm0BH.png" alt="Filled waterskin" width="75"/></td>
     <td>
 
-The **Waterskin** is a consumable item that can change the player's body temperature.
+The **Waterskin** is a consumable item that changes the player's body temperature when used.
     </td>
 </tr>
 </table>
@@ -16,7 +16,8 @@ When inserted into the top slots of an [icebox](https://github.com/Momo-Softwork
 <br>
 
 ### Usage
-A filled waterskin can be **used** (right-click) to empty its contents onto the player. The player can also drink a waterskin by sneaking. 
+A filled waterskin can be **used** (right-click) to empty its contents onto the player. <br>
+The player can also drink a waterskin by sneaking while using the item. This will apply the effect over a short duration instead of instantly.
 
 A fully-heated waterskin will increase the player's body temperature by at most 50, and a fully-cooled waterskin will decrease the player's body temperature by at most 50. 
 
