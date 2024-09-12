@@ -1,6 +1,6 @@
 <table>
 <tr>
-    <td><img align="center" src="https://i.imgur.com/Wdn4Stn.png" alt="Thermometer" height="60"/></td>
+    <td><img align="center" src="https://i.imgur.com/Wdn4Stn.png" alt="Thermometer" width="70"/></td>
     <td>
 <br>
 
