@@ -1,9 +1,14 @@
-<img align="left" src="https://imgur.com/6o4xZzu.png" alt="Boiler" width="90"/>
-<br>
 
-The **Sewing Table** is a functional block used to sew insulation items into armor.<br>
+<table>
+<tr>
+    <td><img src="https://imgur.com/6o4xZzu.png" alt="Sewing Table" width="90"/></td>
+    <td>
+
+The **Sewing Table** is a functional block used to sew insulation items into armor. <br>
 For more information on the insulation process, see [Armor Insulation](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Armor-Insulation).
-<br><br><br>
+    </td>
+</tr>
+</table>
 
 ### Usage
 
