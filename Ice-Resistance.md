@@ -1,7 +1,7 @@
 <table>
 <tr>
-    <td><img align="center" src="https://imgur.com/SxqCoND.png" alt="Ice Resistance" width="80"/></td>
-    <td><img align="center" src="https://imgur.com/rdRUNLs.png" alt="Ice Resistance Potion" width="60"/></td>
+    <td><img align="center" src="https://imgur.com/SxqCoND.png" alt="Ice Resistance" width="90"/></td>
+    <td><img align="center" src="https://imgur.com/rdRUNLs.png" alt="Ice Resistance Potion" width="40"/></td>
     <td><img align="center" src="https://imgur.com/iBNrrH7.png" alt="Ice Resistance Particle" width="40"/></td>
     <td> <br> 
 
