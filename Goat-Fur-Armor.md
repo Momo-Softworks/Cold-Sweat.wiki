@@ -2,7 +2,7 @@
 [cold_half]: https://imgur.com/FIcDSeY.png
 [armor]: https://imgur.com/J4THwDG.png
 [armor_half]: https://imgur.com/l4tMOe2.png
-Goat fur armor is a low-protection armor set crafted from [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
+Goat fur armor is a low-protection armor set crafted from [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
 <details>
   <summary>[Expand] <i>A full set of goat fur armor equipped on the player</i></summary>
