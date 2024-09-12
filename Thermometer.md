@@ -8,8 +8,6 @@ The **Thermometer** is a tool that displays the exact world temperature (in degr
 </tr>
 </table>
 
-<img align="left" src="https://i.imgur.com/Wdn4Stn.png" alt="Thermometer" width="75"/>
-
 ### Other Functions
 
 When placed in an item frame, the thermometer will display the world's temperature at the location of the item frame when hovered.
