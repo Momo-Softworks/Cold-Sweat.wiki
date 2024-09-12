@@ -7,7 +7,6 @@ The **Soul Sprout** is a food item and fuel source for the [Soulspring Lamp](htt
     </td>
 </tr>
 </table>
-<br>
 
 ### Usage
 When consumed, the soul sprout grants the player an effect that decreases their body temperature base by **20**. This effect lasts **45 seconds** and is indicated by soul particles surrounding the player.
