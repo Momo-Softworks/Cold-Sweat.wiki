@@ -1,8 +1,12 @@
-<img align="left" src="https://i.imgur.com/kjnT2gX.png" alt="Soul sprout" width="75"/>
-<br>
+<table>
+<tr>
+    <td><img src="https://i.imgur.com/kjnT2gX.png" alt="Soul sprout" width="90"/></td>
+    <td>
 
 The **Soul Sprout** is a food item and fuel source for the [Soulspring Lamp](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soulspring-Lamp/).
-
+    </td>
+</tr>
+</table>
 <br>
 
 ### Usage
