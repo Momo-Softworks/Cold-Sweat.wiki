@@ -1,5 +1,7 @@
 [heat]: https://imgur.com/rqZJZ8M.png
 [heat_half]: https://imgur.com/oxENJGb.png
+[armor]: https://imgur.com/J4THwDG.png
+[armor_half]: https://imgur.com/l4tMOe2.png
 Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide). It provides insulation when worn or can be [Sewn](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Sewing-Table) into another armor of the same slot type.
 
 <details>
@@ -13,7 +15,7 @@ Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](
 
 <img src="https://imgur.com/03flqvi.png" alt="Hoglin headpiece" width="122.6"/>
 
-Defense: **3** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/AN6CIuB.png" width="20"/>)
+Defense: **3** (![armor]![armor_half])
 <br>
 Durability: **154**
 <br>
@@ -35,7 +37,7 @@ Hoglin Hide (5)
 
 <img src="https://imgur.com/1Jfhf0W.png" alt="Hoglin tunic" width="122.6"/>
 
-Defense: **6** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/>)
+Defense: **6** (![armor]![armor]![armor])
 <br>
 Durability: **224**
 <br>
@@ -55,7 +57,7 @@ Hoglin Hide (8)
 
 <img src="https://imgur.com/OSPWxmi.png" alt="Hoglin trousers" width="122.6"/>
 
-Defense: **5** (<img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/dLySX9T.png" width="20"/><img src="https://imgur.com/AN6CIuB.png" width="20"/>)
+Defense: **5** (![armor]![armor]![armor_half])
 <br>
 Durability: **210**
 <br>
@@ -75,7 +77,7 @@ Hoglin Hide (7)
 
 <img src="https://imgur.com/zMGGwog.png" alt="Hoglin hooves" width="122.6"/>
 
-Defense: **2** (<img src="https://imgur.com/dLySX9T.png" width="20"/>)
+Defense: **2** (![armor])
 <br>
 Durability: **182**
 <br>
