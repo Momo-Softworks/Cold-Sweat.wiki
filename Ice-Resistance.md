@@ -1,6 +1,6 @@
-<img align="left" src="https://imgur.com/SxqCoND.png" alt="Ice Resistance" width="90"/>
-<img align="left" src="https://imgur.com/rdRUNLs.png" alt="Ice Resistance Potion" height="85"/>
-<img align="left" src="https://imgur.com/iBNrrH7.png" alt="Ice Resistance Particle" width="90"/>
+<img align="left" src="https://imgur.com/SxqCoND.png" alt="Ice Resistance" width="80"/>
+<img align="left" src="https://imgur.com/rdRUNLs.png" alt="Ice Resistance Potion" height="75"/>
+<img align="left" src="https://imgur.com/iBNrrH7.png" alt="Ice Resistance Particle" width="60"/>
 <br>
 
 **Ice Resistance** is a beneficial effect that grants the entity immunity to freezing damage, from both hypothermia and powder snow
