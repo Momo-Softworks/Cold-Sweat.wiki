@@ -7,6 +7,7 @@
 #### Mechanic Explanations
 * [Depth & Altitude](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Depth-&-Altitude)
 * [Block Temperature](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Block-Temperature)
+* [Ice Changes](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Ice-Changes)
 
 #### Items
 * [Waterskin](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin)
@@ -37,6 +38,7 @@
 
 #### Potion Effects
 * [Ice Resistance](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Ice-Resistance)
+* [Grace](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Grace)
 
 #### Mod Compatibility
 * [Curios](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Curios)
