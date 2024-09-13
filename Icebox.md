@@ -1,10 +1,14 @@
-<img align="left" src="https://imgur.com/bkWBBcM.png" alt="Boiler" width="90"/>
-<img align="left" src="https://imgur.com/7RlApyA.png" alt="Lit Boiler" width="90"/>
-<br>
+<table>
+<tr>
+    <td><img src="https://imgur.com/bkWBBcM.png" alt="Icebox" width="90"/></td>
+    <td><img src="https://imgur.com/7RlApyA.png" alt="Frosted Icebox" width="90"/></td>
+    <td>
 
 The **Icebox** is a technical block that is used to cool [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
 It is one of two blocks that serve this function (see [Boiler](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Boiler)).
-<br><br><br>
+    </td>
+</tr>
+</table>
 
 ### Usage
 
