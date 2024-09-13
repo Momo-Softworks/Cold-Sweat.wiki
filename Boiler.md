@@ -5,7 +5,7 @@
     <td>
 
 The **Boiler** is a technical block that is used to heat [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
-It is one of two blocks that serve this function (see [Icebox](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Icebox)).
+It can also warm up nearby players when equipped with a [Smokestack](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Smokestack).
     </td>
 </tr>
 </table>
