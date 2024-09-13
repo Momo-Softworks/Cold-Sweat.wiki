@@ -5,7 +5,7 @@
     <td>
 
 The **Icebox** is a technical block that is used to cool [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
-It is one of two blocks that serve this function (see [Boiler](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Boiler)).
+It can also cool down nearby players when equipped with a [Smokestack](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Smokestack).
     </td>
 </tr>
 </table>
