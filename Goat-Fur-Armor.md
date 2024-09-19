@@ -13,17 +13,39 @@ Goat fur armor is a low-protection armor set crafted from [Goat Fur](https://git
 
 ### Goat Fur Cap
 
-<img src="https://imgur.com/6m8WXJ4.png" alt="Fur cap" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/KMe0rLx.png" alt="Goat fur cap" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **2** ( ![armor] )
-<br>
-Durability: **110**
-<br>
-Insulation: **8** ( ![cold]![cold]![cold]![cold] )
+<table>
+<tr>
+    <td>Defense</td>
+    <td>
+
+**2** ( ![armor] )
+</td>
+</tr>
+<tr>
+    <td>Durability</td>
+    <td>
+
+**110**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td>
+
+**8** ( ![cold]![cold]![cold]![cold] )
+</td>
+</tr>
+</table>
 
 **Recipe:**
 <br>
-<img src="https://imgur.com/ukSNYyO.png" alt="Fur cap recipe" width="300"/>
+<img src="https://imgur.com/ukSNYyO.png" alt="Goat fur cap recipe" width="300"/>
 <br>
 **Ingredients:**
 <br>
@@ -33,17 +55,39 @@ Goat Fur (5)
 
 ### Goat Fur Parka
 
-<img src="https://imgur.com/7uxP6u3.png" alt="Fur parka" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/g1YCsxV.png" alt="Goat fur parka" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **5** ( ![armor]![armor]![armor_half] )
-<br>
-Durability: **160**
-<br>
-Insulation: **12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )
+<table>
+<tr>
+    <td>Defense</td>
+    <td>
+
+**5** ( ![armor]![armor]![armor_half] )
+</td>
+</tr>
+<tr>
+    <td>Durability</td>
+    <td>
+
+**160**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td>
+
+**12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )
+</td>
+</tr>
+</table>
 
 **Recipe:**
 <br>
-<img src="https://imgur.com/lOnh1qT.png" alt="Fur parka recipe" width="300"/>
+<img src="https://imgur.com/lOnh1qT.png" alt="Goat fur parka recipe" width="300"/>
 <br>
 **Ingredients:**
 <br>
@@ -53,17 +97,39 @@ Goat Fur (8)
 
 ### Goat Fur Pants
 
-<img src="https://imgur.com/OuM1T69.png" alt="Fur pants" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/ByHHff8.png" alt="Goat fur pants" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **4** ( ![armor]![armor] )
-<br>
-Durability: **150**
-<br>
-Insulation: **10** ( ![cold]![cold]![cold]![cold]![cold] )
+<table>
+<tr>
+    <td>Defense</td>
+    <td>
+
+**4** ( ![armor]![armor] )
+</td>
+</tr>
+<tr>
+    <td>Durability</td>
+    <td>
+
+**150**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td>
+
+**10** ( ![cold]![cold]![cold]![cold]![cold] )
+</td>
+</tr>
+</table>
 
 **Recipe:**
 <br>
-<img src="https://imgur.com/omHbZUr.png" alt="Fur pants recipe" width="300"/>
+<img src="https://imgur.com/omHbZUr.png" alt="Goat fur pants recipe" width="300"/>
 <br>
 **Ingredients:**
 <br>
@@ -73,19 +139,41 @@ Goat Fur (7)
 
 ### Goat Fur Boots
 
-<img src="https://imgur.com/vUjg9H0.png" alt="Fur Boots" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/xZhZYL3.png" alt="Goat fur Boots" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **1** ( ![armor_half] )
-<br>
-Durability: **130**
-<br>
-Insulation: **8** ( ![cold]![cold]![cold]![cold] )
+<table>
+<tr>
+    <td>Defense</td>
+    <td>
+
+**1** ( ![armor_half] )
+</td>
+</tr>
+<tr>
+    <td>Durability</td>
+    <td>
+
+**130**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td>
+
+**8** ( ![cold]![cold]![cold]![cold] )
+</td>
+</tr>
+</table>
 
 Wearing this item will prevent the player from sinking in [Powder Snow](https://minecraft.wiki/w/Powder_Snow).
 
 **Recipe:**
 <br>
-<img src="https://imgur.com/M9tf7ZN.png" alt="Fur boots recipe" width="300"/>
+<img src="https://imgur.com/M9tf7ZN.png" alt="Goat fur boots recipe" width="300"/>
 <br>
 **Ingredients:**
 <br>
