@@ -13,13 +13,35 @@ Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](
 
 ### Hoglin Headpiece
 
-<img src="https://imgur.com/03flqvi.png" alt="Hoglin headpiece" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/jDSmywo.png" alt="Hoglin headpiece" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **3** (![armor]![armor_half])
-<br>
-Durability: **154**
-<br>
-Insulation: **8** ( ![heat]![heat]![heat]![heat] )
+<table>
+<tr>
+    <td>Durability</td>
+    <td> 
+
+**3** (![armor]![armor_half])
+</td>
+</tr>
+<tr>
+    <td>Defense</td>
+    <td> 
+
+**154**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td> 
+
+**8** ( ![heat]![heat]![heat]![heat] )
+</td>
+</tr>
+</table>
 
 Wearing this item will make [Piglins](https://minecraft.wiki/w/Piglin) neutral.
 
@@ -35,13 +57,35 @@ Hoglin Hide (5)
 
 ### Hoglin Tunic
 
-<img src="https://imgur.com/1Jfhf0W.png" alt="Hoglin tunic" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/ckibP0D.png" alt="Hoglin tunic" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **6** (![armor]![armor]![armor])
-<br>
-Durability: **224**
-<br>
-Insulation: **12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )
+<table>
+<tr>
+    <td>Defense</td>
+    <td>
+
+**6** (![armor]![armor]![armor])
+</td>
+</tr>
+<tr>
+    <td>Durability</td>
+    <td>
+
+**224**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td>
+
+**12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )
+</td>
+</tr>
+</table>
 
 **Recipe:**
 <br>
@@ -55,13 +99,35 @@ Hoglin Hide (8)
 
 ### Hoglin Trousers
 
-<img src="https://imgur.com/OSPWxmi.png" alt="Hoglin trousers" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/Ms7jEkW.png" alt="Hoglin trousers" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **5** (![armor]![armor]![armor_half])
-<br>
-Durability: **210**
-<br>
-Insulation: **10** ( ![heat]![heat]![heat]![heat]![heat] )
+<table>
+<tr>
+    <td>Defense</td>
+    <td>
+
+**5** (![armor]![armor]![armor_half])
+</td>
+</tr>
+<tr>
+    <td>Durability</td>
+    <td>
+
+**210**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td>
+
+**10** ( ![heat]![heat]![heat]![heat]![heat] )
+</td>
+</tr>
+</table>
 
 **Recipe:**
 <br>
@@ -75,13 +141,35 @@ Hoglin Hide (7)
 
 ### Hoglin Hooves
 
-<img src="https://imgur.com/zMGGwog.png" alt="Hoglin hooves" width="122.6"/>
+<table>
+<tr>
+    <td><img align="center" src="https://imgur.com/TwBtPzO.png" alt="Hoglin hooves" width="122.6"/></td>
+</tr>
+</table>
 
-Defense: **2** (![armor])
-<br>
-Durability: **182**
-<br>
-Insulation: **8** ( ![heat]![heat]![heat]![heat] )
+<table>
+<tr>
+    <td>Defense</td>
+    <td>
+
+**2** (![armor])
+</td>
+</tr>
+<tr>
+    <td>Durability</td>
+    <td>
+
+**182**
+</td>
+</tr>
+<tr>
+    <td>Insulation</td>
+    <td>
+
+**8** ( ![heat]![heat]![heat]![heat] )
+</td>
+</tr>
+</table>
 
 Wearing this item will protect the player from [Magma Blocks](https://minecraft.wiki/w/Magma_Block).
 
