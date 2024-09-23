@@ -1,7 +1,7 @@
 <table>
 <tr>
     <td><img src="https://imgur.com/Hl8f1Uc.png" alt="Boiler" width="90"/></td>
-    <td><img src="https://imgur.com/60spQqB.png" alt="Lit Boiler" width="102"/></td>
+    <td><img src="https://imgur.com/zH5Kfgu.png" alt="Lit Boiler" width="90"/></td>
     <td>
 
 The **Boiler** is a technical block that is used to heat [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
