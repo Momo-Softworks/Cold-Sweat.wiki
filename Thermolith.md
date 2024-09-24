@@ -1,9 +1,13 @@
-<img align=left src="https://imgur.com/cNqX0yD.png" alt="Thermolith" height="110"/>
-<img align=left src="https://imgur.com/g7SJzYA.png" alt="Thermolith" height="110"/>
-<br>
+<table>
+<tr>
+    <td><img src="https://imgur.com/cNqX0yD.png" alt="Thermolith" width="90"/></td>
+    <td><img src="https://imgur.com/gdrMWtY.png" alt="Thermolith" width="90"/></td>
+    <td>
 
 The **Thermolith** is a **redstone component** that outputs a signal based on the current ambient temperature.
-<br><br><br>
+    </td>
+</tr>
+</table>
 
 ### Usage
 The thermolith outputs a redstone signal from the front based on the world's ambient temperature at that position. Every 10 ticks (0.5 seconds), the thermolith will update its signal strength. The signal can range from **0** (when the world temperature is at the freezing point) to **15** (when the world temperature is at the burning point). 
