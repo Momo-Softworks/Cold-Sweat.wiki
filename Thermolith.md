@@ -4,7 +4,7 @@
     <td><img src="https://imgur.com/gdrMWtY.png" alt="Thermolith" width="120"/></td>
     <td>
 
-The **Thermolith** is a **redstone component** that outputs a signal based on the current ambient temperature.
+The **Thermolith** is a [redstone component](https://minecraft.wiki/w/Redstone_components) that outputs a signal based on the current ambient temperature.
     </td>
 </tr>
 </table>
