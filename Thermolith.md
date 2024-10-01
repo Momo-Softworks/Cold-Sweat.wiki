@@ -1,7 +1,7 @@
 <table>
 <tr>
-    <td><img src="https://imgur.com/cNqX0yD.png" alt="Thermolith" width="90"/></td>
-    <td><img src="https://imgur.com/gdrMWtY.png" alt="Thermolith" width="90"/></td>
+    <td><img src="https://imgur.com/cNqX0yD.png" alt="Thermolith" width="120"/></td>
+    <td><img src="https://imgur.com/gdrMWtY.png" alt="Thermolith" width="120"/></td>
     <td>
 
 The **Thermolith** is a **redstone component** that outputs a signal based on the current ambient temperature.
