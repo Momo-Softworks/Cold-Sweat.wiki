@@ -1,9 +1,12 @@
-<img align="left" src="https://imgur.com/Cn5b6h5.png" alt="Hearth" width="90"/>
-<br><br>
+<table>
+<tr>
+    <td><img src="https://imgur.com/Cn5b6h5.png" alt="Hearth" width="110"/></td>
+    <td>
 
 The **Hearth** is a functional block that heats up or cools down nearby blocks. It is the most important block in base-building and long-term temperature management.
-
-<br><br>
+    </td>
+</tr>
+</table>
 
 ### Usage
 When fueled, the hearth is capable of applying a cooling effect, warming effect, or both.
