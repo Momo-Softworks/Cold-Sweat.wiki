@@ -1,6 +1,6 @@
 <table>
 <tr>
-    <td><img src="https://imgur.com/Cn5b6h5.png" alt="Hearth" width="110"/></td>
+    <td><img src="https://imgur.com/Cn5b6h5.png" alt="Hearth" width="130"/></td>
     <td>
 
 The **Hearth** is a functional block that heats up or cools down nearby blocks. It is the most important block in base-building and long-term temperature management.
