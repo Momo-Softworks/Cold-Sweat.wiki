@@ -37,16 +37,16 @@ Finally, insulation items cannot be applied to other insulation items, even if t
 
 There are three general categories of insulation items:
 
-- **Cold ( <img src="https://imgur.com/goab80E.png" width="20"> )**  
+- **Cold ( <img src="https://imgur.com/rZLm3tX.png" width="20"> )**  
 Slows the rate at which the player freezes in the cold. Represented by a blue bar.
 
-- **Hot ( <img src="https://imgur.com/96VDNsS.png" width="20"> )**  
+- **Hot ( <img src="https://imgur.com/rqZJZ8M.png" width="20"> )**  
 Slows the rate at which the player overheats in the heat. Represented by an orange bar.
 
-- **Neutral ( <img src="https://imgur.com/R3WEPQL.png" width="20"> )**  
+- **Neutral ( <img src="https://imgur.com/FsiHcSX.png" width="20"> )**  
 Provides an equal, but less powerful, amount of both hot and cold insulation. Represented by a purple bar.
 
-There is one more special kind of **adaptive** ( <img src="https://imgur.com/eQ4DJPe.png" width="20"> ) insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
+There is one more special kind of **adaptive** ( <img src="https://imgur.com/Acj7whq.png" width="20"> ) insulation, which slowly changes its properties to become either hot or cold depending on the player's environment. Adaptive insulation is slightly less effective than normal hot/cold insulation.
 
 For a list of options for insulating armor, see [List of Insulation Items](https://github.com/Momo-Softworks/Cold-Sweat/wiki/List-of-Insulation-Items).
 
