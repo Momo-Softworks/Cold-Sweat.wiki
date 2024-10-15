@@ -91,7 +91,7 @@ When mounted, the chameleon is immune to any sources of damage that their mounte
 <br>
 
 ### Usages
-The primary use of chameleons is for their [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt), which by default is dropped about once per day when the chameleon naturally sheds. During the last two minutes before a chameleon sheds, its skin will slowly fade to a pale-white color. Nothing is dropped upon killing the chameleon.
+The primary use of chameleons is for their [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt), which by default is dropped about once per day when the chameleon naturally sheds. During the last two minutes before a chameleon sheds, its skin will slowly fade to a pale-white color.
 
 <details>
   <summary>[Expand] <i>A chameleon about to shed</i></summary>
