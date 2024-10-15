@@ -12,7 +12,7 @@
 <br>
 
 ### Obtaining
-Chameleon molt is dropped by a **chameleon** when it sheds. Chameleons typically shed about once per day, producing **1-3 chameleon molt**. It is not dropped when the mob is killed.
+Chameleon molt is dropped by a **chameleon** when it sheds. Chameleons typically shed about once per day, producing **1-3 chameleon molt**. It is also dropped when the mob is killed.
 
 ### Usages
 Chameleon molt grants 2 adaptive insulation ( ![adapt] ) when applied to armor. 
