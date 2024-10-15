@@ -1,10 +1,13 @@
-<img align="left" src="https://imgur.com/RMx8rav.png" alt="Chameleon" height="90"/>
-<img align="left" src="https://imgur.com/T0x3f0t.png" alt="Baby Chameleon" height="90"/>
-<br>
+<table>
+<tr>
+    <td><img src="https://imgur.com/RMx8rav.png" alt="Chameleon" height="90"/></td>
+    <td><img src="https://imgur.com/T0x3f0t.png" alt="Baby Chameleon" height="90"/></td>
+    <td>
 
 The **Chameleon** is a passive, tameable mob that changes color depending on the ambient temperature. It is also a renewable source of [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt).
-
-<br><br>
+    </td>
+</tr>
+</table>
 
 ### Spawning
 Chameleons spawn in tropical and arid (desert-like) biomes by default. Some examples are Deserts and Jungles. Chameleons can also spawn in a variety of similar biomes from other mods, such as those from [Biomes o' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty), [Oh The Biomes You'll Go](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-youll-go), and [Terralith](https://www.curseforge.com/minecraft/mc-mods/terralith). 
@@ -119,3 +122,5 @@ Tamed chameleons can be bred using their taming items (spider eyes, fish, etc) p
 Baby chameleons do not shed at regular intervals like adults, instead shedding 1-3 chameleon molt when they grow into an adult. Baby chameleons also do not drop anything when killed.
 
 <br>
+
+### Drops
