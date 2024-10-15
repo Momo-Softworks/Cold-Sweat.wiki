@@ -1,7 +1,7 @@
 <table>
 <tr>
-    <td><img src="https://imgur.com/RMx8rav.png" alt="Chameleon" width="180"/></td>
-    <td><img src="https://imgur.com/T0x3f0t.png" alt="Baby Chameleon" width="160"/></td>
+    <td><img src="https://imgur.com/RMx8rav.png" alt="Chameleon" width="200"/></td>
+    <td><img src="https://imgur.com/T0x3f0t.png" alt="Baby Chameleon" width="170"/></td>
     <td>
 
 The **Chameleon** is a passive, tameable mob that changes color depending on the ambient temperature. It is also a renewable source of [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt).
