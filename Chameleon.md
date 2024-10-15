@@ -124,3 +124,16 @@ Baby chameleons do not shed at regular intervals like adults, instead shedding 1
 <br>
 
 ### Drops
+<table>
+<tr>
+    <td><img align="center" src="https://i.imgur.com/DSeYkJm.png" alt="Chameleon Molt" width="60"/></td>
+    <td>
+
+Chameleon Molt
+    </td>
+    <td>
+
+1
+    </td>
+</tr>
+</table>
