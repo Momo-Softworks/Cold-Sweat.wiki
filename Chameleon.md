@@ -117,9 +117,9 @@ When fed one of these items, the chameleon will locate the nearest corresponding
 <br>
 
 ### Breeding
-Tamed chameleons can be bred using their taming items (spider eyes, fish, etc) produce a baby chameleon. Unlike other passive mobs, however, chameleons can only be bred once.
+Tamed chameleons can be bred using their taming items (spider eyes, fish, etc) to produce a baby chameleon. Unlike other passive mobs, however, chameleons can only be bred once.
 
-Baby chameleons do not shed at regular intervals like adults, instead shedding 1-3 chameleon molt when they grow into an adult. Baby chameleons also do not drop anything when killed.
+Baby chameleons do not shed at regular intervals like adults, instead shedding 1-3 chameleon molt once they grow. Baby chameleons also do not drop anything when killed.
 
 <br>
 
