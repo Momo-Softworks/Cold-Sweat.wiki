@@ -20,7 +20,7 @@ The temperature-affecting properties of blocks are also affected by external fac
 
 * Solid blocks dampen the effectiveness of these blocks if they obstruct direct line-of-sight to the player. The temperature of the emitting block is divided by the number of solid blocks in the way, up to 3.
 
-* Some block temperatures lose effectiveness in environments that are already very hot or cold. For example. Ice will not cool the player below 0 °F (-18 °C).
+* Some block temperatures lose effectiveness in environments that are already very hot or cold. For example, ice will not cool the player below 0 °F (-18 °C).
 
 ### List of Block Temperatures
 
