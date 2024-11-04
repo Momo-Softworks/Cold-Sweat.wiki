@@ -49,11 +49,11 @@ Insulation items fit for both hot and cold environments. This type of insulation
 
 | Item | Insulation |
 |------|----------------- |
-| [Leather](https://minecraft.wiki/w/Leather) | **1/1** ( ![neutral] ) |
-| [Leather Cap](https://minecraft.wiki/w/Leather_Cap) | **4/4** ( ![neutral]![neutral]![neutral]![neutral] ) |
-| [Leather Tunic](https://minecraft.wiki/w/Leather_Tunic) | **6/6** ( ![neutral]![neutral]![neutral]![neutral]![neutral]![neutral] )|
-| [Leather Pants](https://minecraft.wiki/w/Leather_Pants) | **5/5** ( ![neutral]![neutral]![neutral]![neutral]![neutral] )|
-| [Leather Boots](https://minecraft.wiki/w/Leather_Boots) | **4/4** ( ![neutral]![neutral]![neutral]![neutral] ) |
+| [Leather](https://minecraft.wiki/w/Leather) | **1+1** ( ![neutral] ) |
+| [Leather Cap](https://minecraft.wiki/w/Leather_Cap) | **4+4** ( ![neutral]![neutral]![neutral]![neutral] ) |
+| [Leather Tunic](https://minecraft.wiki/w/Leather_Tunic) | **6+6** ( ![neutral]![neutral]![neutral]![neutral]![neutral]![neutral] )|
+| [Leather Pants](https://minecraft.wiki/w/Leather_Pants) | **5+5** ( ![neutral]![neutral]![neutral]![neutral]![neutral] )|
+| [Leather Boots](https://minecraft.wiki/w/Leather_Boots) | **4+4** ( ![neutral]![neutral]![neutral]![neutral] ) |
 
 <br>
 
