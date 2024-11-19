@@ -14,7 +14,7 @@ When placed on top of an icebox or boiler, it will grant the ability for the blo
 
 The smokestack can be crafted in a 3x3 grid with the following recipe:
 
-<img src="https://imgur.com/5isKkPx.png" alt="Waterskin recipe" width="300"/>
+<img src="https://imgur.com/YC0iXuT.png" alt="Smokestack recipe" width="300"/>
 
 **Ingredients:**
 <br>
