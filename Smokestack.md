@@ -19,6 +19,7 @@ The smokestack can be crafted in a 3x3 grid with the following recipe:
 **Ingredients:**
 <br>
 Cobblestone (6)
+Redstone (1)
 
 <br>
 
