@@ -45,3 +45,6 @@
 * [Serene Seasons](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Serene-Seasons)
 * [Spoiled](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Spoiled)
 * [Thirst Was Taken](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thirst-Was-Taken)
+
+#### Commands
+* [/temperature](https://github.com/Momo-Softworks/Cold-Sweat/wiki/-temperature-(Command))
