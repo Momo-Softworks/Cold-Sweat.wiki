@@ -41,7 +41,7 @@
 * [Grace](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Grace)
 
 #### Commands
-* [/temperature](https://github.com/Momo-Softworks/Cold-Sweat/wiki/-temperature-(Command))
+* [`/temperature`](https://github.com/Momo-Softworks/Cold-Sweat/wiki/-temperature-(Command))
 
 #### Mod Compatibility
 * [Curios](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Curios)
