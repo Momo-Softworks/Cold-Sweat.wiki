@@ -22,13 +22,10 @@ Prints the ambient temperature at the provided location in the sender's current 
 
 ## `set`
 
-Used for setting the temperature of entities.
+Used for setting the body temperature of entities.
 
 #### `/temperature set <entities> <amount>`
 Sets the target entities' body temperature to the given value.
-
-#### `/temperature set <entities> <trait> <amount>`
-Sets the value of the specified [temperature trait][trait] for the target entities to the given value.
 
 
 ## `debug`
