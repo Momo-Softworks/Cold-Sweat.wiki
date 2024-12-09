@@ -6,7 +6,6 @@ Cold Sweat adds the following features and mechanics for support with [Serene Se
 ### Temperature
 
 * The current (sub)season effects the world's temperature. Below is a graph of each season's default effect on temperature:
-
     <details>
   <summary> [Expand] <i>Graph of sub-seasonal temperatures</i></summary> <br>
 
