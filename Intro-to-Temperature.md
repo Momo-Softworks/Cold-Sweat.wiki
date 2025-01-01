@@ -24,7 +24,6 @@ If the world temperature for a player exceeds a specific critical value (normall
 * The current season (if a seasons mod is installed)
 * The player's depth underground
 * Wetness, caused by water or rain
-
 <br>
 
 The current world temperature is represented by a graphic that surrounds the player's body temperature. This will appear as icicles in cold environments, or fire in hot environments.
@@ -37,6 +36,8 @@ The current world temperature is represented by a graphic that surrounds the pla
 </details>
 <br>
 
+---
+
 ### Using a Thermometer
 
 If a [thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer) is equipped in the player's hotbar, or as a [curio](https://www.curseforge.com/minecraft/mc-mods/curios), a more advanced temperature readout will be displayed:
@@ -48,6 +49,8 @@ If a [thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer
 </details>
 
 This readout includes the current ambient temperature, in degrees Fahrenheit or Celsius (right), as well as the player's current body temperature (center).
+
+<br>
 
 ----
 
