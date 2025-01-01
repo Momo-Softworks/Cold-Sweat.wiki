@@ -37,6 +37,8 @@ The current world temperature is represented by a graphic that surrounds the pla
 </details>
 <br>
 
+### Using a Thermometer
+
 If a [thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer) is equipped in the player's hotbar, or as a [curio](https://www.curseforge.com/minecraft/mc-mods/curios), a more advanced temperature readout will be displayed:
 
 <details open>
@@ -44,6 +46,8 @@ If a [thermometer](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermometer
   <br>
   <img src="https://github.com/user-attachments/assets/2a5e9484-0d59-4457-ba35-845b82e0d174" alt="Temp indicator" height="200"/>
 </details>
+
+This readout includes the current ambient temperature, in degrees Fahrenheit or Celsius (right), as well as the player's current body temperature (center).
 
 ----
 
