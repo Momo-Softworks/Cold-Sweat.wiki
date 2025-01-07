@@ -1,7 +1,7 @@
 ### About Temperature
 Temperature is the main mechanic of Cold Sweat. Like hunger and health, it must be monitored and properly managed. When the player's core temperature reaches a critical point, either too low or too high, the player will begin to take damage and eventually die.
 
-The player's body temperature ranges from between -150 and 150. This is represented by an icon in the middle of the player's hotbar:
+The player's body temperature ranges from between -150 and 150. Note that this range is arbitrary, and doesn't correspond to any real-life temperature unit. 0 is neutral, and anything more than 100 or less than -100 is deadly. This is represented by an icon in the middle of the player's hotbar:
 
 <details>
   <summary>[Expand] <i>The player's body temperature icon as they are heating up</i></summary>
