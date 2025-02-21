@@ -1,9 +1,8 @@
-[trait]: https://mikul.gitbook.io/cold-sweat/attributes
 This page is an explanation of the functionality and parameters of the `/temperature` command. <br>
 This command can also be used with the alias `/temp`.
 
 > **Note:** <br>
-If any of the targeted entities do not have [temperature traits](trait), the command will fail with the message: *"The selector includes entities that do not have temperature"*. Ensure all targets are a player, chameleon, or other temperature-enabled entity.
+If any of the targeted entities do not have [temperature traits](https://mikul.gitbook.io/cold-sweat/attributes), the command will fail with the message: *"The selector includes entities that do not have temperature"*. Ensure all targets are a player, chameleon, or other temperature-enabled entity.
 
 
 ## `get`
