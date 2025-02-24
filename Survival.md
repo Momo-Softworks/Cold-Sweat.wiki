@@ -29,3 +29,6 @@ This item is nearly essential for venturing the Nether- though it is possible to
 
 (**Soul Sprouts**) <br>
 The soulspring lamp gradually consumes fuel as it is used, which can be replenished by [**soul sprouts**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout). These can be found naturally growing in stalks on patches of soul sand. They are most common in the soul sand valley biome, but they are present almost everywhere. Soul sprouts can also be consumed to temporarily decrease the player's body temperature by 20. This effect lasts for 1 minute and does not stack.
+
+### Hearth
+The [**hearth**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth) is a direct upgrade to the smokestack & boiler/icebox, crafted from Nether materials. It has a larger effect radius and double the effectiveness.
