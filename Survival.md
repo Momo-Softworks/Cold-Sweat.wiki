@@ -14,7 +14,10 @@ If the player has access to leather, **[waterskins](https://github.com/Momo-Soft
 To use waterskins, they must be warmed up or cooled down in a boiler or icebox. After being given fuel, these blocks can process up to 9 waterskins in 50 seconds. When the waterskin changes texture, it is halfway done.
 
 ### Boiler & Icebox
-The [**boiler**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler) and [**icebox**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Icebox) can also be used for small-scale heating and cooling when a smokestack is placed on top of it. When given redstone power, it will emit a cooling or heating effect in the nearby area that gradually increases in strength. 
+The [**boiler**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Boiler) and [**icebox**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Icebox) can also be used for small-scale heating and cooling when a [**smokestack**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Smokestack) is placed on top of it. When given redstone power, it will emit a cooling or heating effect in the nearby area that gradually increases in strength. 
+
+### Armor Insulation
+This is an important method of preparation. Various items can be applied to the player's armor to insulate it, making the player more resistant to certain temperatures. This can be performed at the sewing table. See [**Armor Insulation**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Armor-Insulation) for more details.
 
 <br>
 
@@ -25,4 +28,4 @@ The Nether is a particularly hostile environment, even hotter than the desert or
 This item is nearly essential for venturing the Nether- though it is possible to brave this dimension without it with the proper equipment. The [**soulspring lamp**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soulspring-Lamp) passively emits a small cooling aura when held in the player's hand while in the Nether. The lamp will make a sound and illuminate when it is being used. 
 
 (**Soul Sprouts**) <br>
-The soulspring lamp gradually consumes fuel as it is used, which can be replenished by [soul sprouts](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout). These can be found naturally growing in stalks on patches of soul sand. They are most common in the soul sand valley biome, but they are present almost everywhere. Soul sprouts can also be consumed to temporarily decrease the player's body temperature by 20. This effect lasts for 1 minute and does not stack.
+The soulspring lamp gradually consumes fuel as it is used, which can be replenished by [**soul sprouts**](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout). These can be found naturally growing in stalks on patches of soul sand. They are most common in the soul sand valley biome, but they are present almost everywhere. Soul sprouts can also be consumed to temporarily decrease the player's body temperature by 20. This effect lasts for 1 minute and does not stack.
