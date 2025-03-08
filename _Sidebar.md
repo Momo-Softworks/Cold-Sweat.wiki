@@ -3,6 +3,7 @@
 #### Guides
 * [Intro to Temperature](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Intro-to-Temperature)
 * [Armor Insulation](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Armor-Insulation)
+* [Survival](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Survival)
 
 #### Mechanic Explanations
 * [Depth & Altitude](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Depth-&-Altitude)
