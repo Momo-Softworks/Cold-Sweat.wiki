@@ -73,7 +73,7 @@ Water and Lava can be drained from the Hearth on certain sides. Only lava can be
 
 ### Tips
 * Taking advantage of the thermolith's ability to detect the local temperature, the hearth is able to be controlled automatically via redstone signal. 
-* Multiple hearths' areas can overlap, but will not stack in effectiveness. It is most economical to 
+* Multiple hearths' areas can overlap, but will not stack in effectiveness. It is most economical to place them 20-30 blocks apart for maximum coverage.
 
 ### Recipe
 The hearth is crafted in a 3x3 crafting grid as below:
