@@ -32,7 +32,7 @@ The hearth is only operational in a closed room, which is defined as any area th
 <details>
   <summary>[Expand] <i>Debug visualization of a hearth's area of effect</i></summary>
   <br>
-  <img src="https://i.imgur.com/9k6rFIP.png" alt="A hearth with debug mode in a room" width="800"/>
+  <img src="https://imgur.com/Xzt0EPT.png" alt="A hearth with debug mode in a room" width="800"/>
 </details>
 <br>
 
