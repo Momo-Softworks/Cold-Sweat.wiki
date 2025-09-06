@@ -21,14 +21,14 @@ Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](
 
 <table>
 <tr>
-    <td>Durability</td>
+    <td>Defense</td>
     <td> 
 
 **3** (![armor]![armor_half])
 </td>
 </tr>
 <tr>
-    <td>Defense</td>
+    <td>Durability</td>
     <td> 
 
 **154**
