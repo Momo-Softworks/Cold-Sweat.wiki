@@ -11,9 +11,9 @@ The **Hearth** is a functional block that heats up or cools down nearby blocks. 
 ### Usage
 When fueled, the hearth is capable of applying a cooling effect, warming effect, or both.
  
-When powered with redstone from the sides, the hearth will emit steam and grant players the Chill effect, consuming cold fuel in the process. 
+When powered with redstone from the left side or bottom, the hearth will emit steam and grant players the Chill effect, consuming cold fuel in the process. 
 <br>
-When powered with redstone from the bottom or back, it will emit smoke and grant players the Warmth effect, which consumes hot fuel.
+When powered with redstone from the right side or back, it will emit smoke and grant players the Warmth effect, which consumes hot fuel.
 
 After being placed, the hearth takes up to one minute to reach full effectiveness. This is represented by gradually increasing levels of the Warmth or Chill effect, starting at level I (1) and building to level X (10) over the duration.
 
@@ -73,7 +73,9 @@ Water and Lava can be drained from the Hearth on certain sides. Only lava can be
 
 ### Tips
 * Taking advantage of the thermolith's ability to detect the local temperature, the hearth is able to be controlled automatically via redstone signal. 
-* Multiple hearths' areas can overlap, but will not stack in effectiveness. It is most economical to place them 20-30 blocks apart for maximum coverage.
+* Multiple hearths' areas can overlap, but will not stack in effectiveness. It is most economical to ensure they cover as much non-overlapping space as possible. For a multi-hearth setup, use smokestacks to direct the output and make coverage more consistent.
+
+<br>
 
 ### Recipe
 The hearth is crafted in a 3x3 crafting grid as below:
@@ -89,12 +91,6 @@ Nether Brick (3)
 Iron Ingot (1)
 <br>
 Soul Sand (2)
-
-<br>
-
-Old Recipe (pre-2.3):
-
-<img src="https://imgur.com/2cBCzvm.png" alt="Old hearth recipe" width="300"/>
 
 <br><br>
 
