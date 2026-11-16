@@ -44,7 +44,7 @@ Minecart (1)
 <br>
 Minecart Insulation (1)
 
-Alternatively, an insulated minecart can be crafted in one step (without crafting minecart insulation first) using the following recipe.
+Alternatively, an insulated minecart can be crafted in one step (without crafting minecart insulation first) using the following recipe:
 
 <img src="https://imgur.com/SzIJo1r.gif" alt="Minecart insulation recipe" width="300"/>
 
