@@ -44,6 +44,7 @@
 
 #### Commands
 * [`/temperature`](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Temperature-(Command))
+* [`/coldsweat`](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Cold-Sweat-(Command))
 
 #### Mod Compatibility
 * [Create](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Create)

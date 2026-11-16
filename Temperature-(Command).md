@@ -74,14 +74,4 @@ Adds the specified temperature modifier to the given [temperature trait][trait] 
 Removes the specified temperature modifier from the given trait. If a count is given, only that many instances are removed.
 
 
-## `/coldsweat`
-
-A separate command used for managing Cold Sweat's configuration.
-
-#### `/coldsweat reload`
-Reloads Cold Sweat's config files.
-
-#### `/coldsweat dumpconfigs`
-Writes all of Cold Sweat's currently loaded settings to `config/coldsweat/dump`.
-
 [trait]: https://mikul.gitbook.io/cold-sweat/attributes
