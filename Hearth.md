@@ -11,11 +11,13 @@ The **Hearth** is a functional block that heats up or cools down nearby blocks. 
 ### Usage
 When fueled, the hearth is capable of applying a cooling effect, warming effect, or both.
  
-When powered with redstone from the left side or bottom, the hearth will emit steam and grant players the Chill effect, consuming cold fuel in the process. 
+When powered with redstone from the left side or bottom, the hearth will emit steam and grant players the Frigidness effect, consuming cold fuel in the process. 
 <br>
 When powered with redstone from the right side or back, it will emit smoke and grant players the Warmth effect, which consumes hot fuel.
 
-After being placed, the hearth takes up to one minute to reach full effectiveness. This is represented by gradually increasing levels of the Warmth or Chill effect, starting at level I (1) and building to level X (10) over the duration.
+After being placed, the hearth takes up to one minute to reach full effectiveness. This is represented by gradually increasing levels of the Warmth or Frigidness effect, starting at level I (1) and building to level X (10) over the duration.
+
+If "Automatic Hearth" is enabled in `coldsweat/world.toml`, the hearth will instead turn on and off by itself based on the temperature of nearby players, without needing a redstone signal.
 
 #### Area of Influence
 
@@ -44,24 +46,28 @@ The hearth has two fuel pools: one for hot fuel, which warms up players in cold 
   <br>
 
   Hot:
-* Coal (3.7%)
-* Charcoal (3.7%)
-* Burnable Planks (3.7%)
-* Burnable Log (33%)
-* Coal Block (33%)
+* Burnable Planks (1%)
+* Burnable Log (4%)
+* Dried Kelp Block (4%)
+* Coal (5.5%)
+* Charcoal (5.5%)
 * Magma Block (33%)
+* Coal Block (50%)
 * Lava (100%)
 
 Cold:
 * Snowball (1%)
 * Clay Ball (3.7%)
-* Snow Block (10%)
+* Snow Block (4%)
+* Powder Snow (10%)
 * Ice (25%)
 * Clay Block (33%)
-* Powder Snow (10%)
 * Packed Ice (100%)
 
 </details>
+
+#### Potions
+Potions can also be placed in the hearth's fuel slot. The hearth will grant the potion's effects to all players within its area for the potion's duration. Potions with harmful effects (instant damage, poison, wither, weakness, mining fatigue, and slowness) are not accepted by default. A milk bucket can be used to clear the hearth's current effects.
 
 #### Automation
 
@@ -90,7 +96,7 @@ Nether Brick (3)
 <br>
 Iron Ingot (1)
 <br>
-Soul Sand (2)
+Soul Sand or Soul Soil (2)
 
 <br><br>
 
@@ -106,4 +112,4 @@ Blast Resistance: **10**
 <br>
 Hardness: **2**
 #### Item
-Stacks to: **64**
+Stacks to: **1**

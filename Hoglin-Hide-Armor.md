@@ -38,7 +38,7 @@ Hoglin hide armor is a somewhat protective armor set crafted from [Hoglin Hide](
     <td>Insulation</td>
     <td> 
 
-**8** ( ![heat]![heat]![heat]![heat] )
+**10** ( ![heat]![heat]![heat]![heat]![heat] )
 </td>
 </tr>
 </table>
@@ -82,7 +82,7 @@ Hoglin Hide (5)
     <td>Insulation</td>
     <td>
 
-**12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )
+**14** ( ![heat]![heat]![heat]![heat]![heat]![heat]![heat] )
 </td>
 </tr>
 </table>
@@ -124,7 +124,7 @@ Hoglin Hide (8)
     <td>Insulation</td>
     <td>
 
-**10** ( ![heat]![heat]![heat]![heat]![heat] )
+**12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )
 </td>
 </tr>
 </table>
@@ -166,7 +166,7 @@ Hoglin Hide (7)
     <td>Insulation</td>
     <td>
 
-**8** ( ![heat]![heat]![heat]![heat] )
+**10** ( ![heat]![heat]![heat]![heat]![heat] )
 </td>
 </tr>
 </table>

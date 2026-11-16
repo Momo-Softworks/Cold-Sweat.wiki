@@ -22,15 +22,15 @@ Using the GUI, an armor item can be combined with an insulation ingredient to ad
 <br>
 
 ### Recipe
-The boiler is crafted in a 3x3 crafting grid as below. Any color of wool and any type of planks can be interchangeably used:
+The sewing table is crafted in a 3x3 crafting grid as below. Any color of wool and any type of planks can be interchangeably used:
 
 <img src="https://imgur.com/ORUSu21.png" alt="Sewing table recipe" width="300"/>
 
 **Ingredients:**
 <br>
-Any Wool (3)
+Any Wool (2)
 <br>
-Any Wooden Planks (6)
+Any Wooden Planks (4)
 
 <br>
 

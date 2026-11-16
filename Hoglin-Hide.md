@@ -12,7 +12,7 @@
 <br>
 
 ### Obtaining
-**1-3 hoglin hide** are dropped when a [Hoglin](https://minecraft.wiki/w/Hoglin) dies.
+**1-3 hoglin hide** are dropped when a [Hoglin](https://minecraft.wiki/w/Hoglin) dies, replacing its usual leather drop. **1-2 hoglin hide** can also be obtained by bartering with [Piglins](https://minecraft.wiki/w/Piglin).
 
 ### Usages
 Hoglin hide is primarily an insulation item fit for hot environments. It grants 2 heat insulation ( ![heat] ) when applied to armor.
@@ -27,7 +27,7 @@ Hoglin hide is primarily an insulation item fit for hot environments. It grants 
 #### Recipes
 Hoglin hide is also used in crafting recipes for [Hoglin Hide Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor).
 
-It can also be crafted into [leather](https://minecraft.wiki/w/Leather):
+It can also be crafted into **2** [leather](https://minecraft.wiki/w/Leather):
 <br>
 <img src="https://imgur.com/Mqb4hH9.png" alt="Waterskin recipe" width="300"/>
 <br>

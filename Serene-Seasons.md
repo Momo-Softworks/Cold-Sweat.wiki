@@ -22,4 +22,4 @@ Cold Sweat adds the following features and mechanics for support with [Serene Se
 </details>
 
 * These effects are only applied to whitelisted dimensions in Serene Seasons's config.
-* These effects can be configured in `world_settings.toml`
+* These effects can be configured in `coldsweat/world.toml`

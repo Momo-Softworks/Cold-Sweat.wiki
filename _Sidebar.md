@@ -25,6 +25,7 @@
 #### Armor
 * [Hoglin Hide Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor)
 * [Goat Fur Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur-Armor)
+* [Chameleon Scale Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Scale-Armor)
 
 #### Blocks
 * [Hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth)
@@ -45,7 +46,9 @@
 * [`/temperature`](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Temperature-(Command))
 
 #### Mod Compatibility
+* [Create](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Create)
 * [Curios](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Curios)
 * [Serene Seasons](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Serene-Seasons)
 * [Spoiled](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Spoiled)
 * [Thirst Was Taken](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thirst-Was-Taken)
+* [Tough As Nails](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Tough-As-Nails)

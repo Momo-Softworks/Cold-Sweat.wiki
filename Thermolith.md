@@ -10,7 +10,7 @@ The **Thermolith** is a [redstone component](https://minecraft.wiki/w/Redstone_c
 </table>
 
 ### Usage
-The thermolith outputs a redstone signal from the front based on the world's ambient temperature at that position. Every 10 ticks (0.5 seconds), the thermolith will update its signal strength. The signal can range from **0** (when the world temperature is at the freezing point) to **15** (when the world temperature is at the burning point). 
+The thermolith outputs a redstone signal from the front based on the world's ambient temperature at that position. Every 20 ticks (1 second), the thermolith will update its signal strength. The signal can range from **0** (when the world temperature is at the freezing point) to **15** (when the world temperature is at the burning point). 
 
 <details>
   <summary>[Expand] <i>A thermolith outputting a redstone signal strength of 4</i></summary>

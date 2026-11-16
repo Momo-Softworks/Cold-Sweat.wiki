@@ -12,7 +12,9 @@
 <br>
 
 ### Obtaining
-Chameleon molt is dropped by a **chameleon** when it sheds. Chameleons typically shed about once per day, producing **1-3 chameleon molt**. It is also dropped when the mob is killed.
+Chameleon molt is dropped by a [chameleon](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon) when it sheds. Chameleons will become ready to shed about once every two in-game days, indicated by the chameleon turning white and emitting molt particles. When right-clicked, it drops **1-3 chameleon molt**.
+
+Chameleon molt is also dropped when the mob is killed.
 
 ### Usages
 Chameleon molt grants 2 adaptive insulation ( ![adapt] ) when applied to armor. 
@@ -30,6 +32,8 @@ Adaptive insulation is a special kind of insulation that adapts to the player's 
 Chameleon molt is used in the [thermolith](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Thermolith) recipe:
 
 <img src="https://imgur.com/acXOik6.png" alt="Thermolith recipe" width="300"/>
+
+It is also used to craft [Chameleon Scale Armor](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Scale-Armor).
 
 ### Properties
 Stacks to: **64**

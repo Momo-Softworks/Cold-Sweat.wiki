@@ -6,7 +6,7 @@ Insulation items give insulating properties to armor when applied to it via the 
 
 [goat_armor]: https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur-Armor
 [hoglin_armor]: https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor
-[leather_armor]: https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide-Armor
+[chameleon_armor]: https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Scale-Armor
 
 [cold]: https://imgur.com/rZLm3tX.png
 [cold_half]: https://imgur.com/FIcDSeY.png
@@ -21,12 +21,12 @@ Insulation items fit for cold environments:
 
 | Item | Insulation |
 |------|----------------- |
-| [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Fur) | **2** ( ![cold] ) |
+| [Goat Fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur) | **2** ( ![cold] ) |
 | Any [Wool](https://minecraft.wiki/w/Wool) | **1.5** ( ![cold_half] ) |
-| [Goat Fur Cap][goat_armor] | **8** ( ![cold]![cold]![cold]![cold] ) |
-| [Goat Fur Parka][goat_armor] | **12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )|
-| [Goat Fur Pants][goat_armor] | **10** ( ![cold]![cold]![cold]![cold]![cold] )|
-| [Goat Fur Boots][goat_armor] | **8** ( ![cold]![cold]![cold]![cold] ) |
+| [Goat Fur Cap][goat_armor] | **10** ( ![cold]![cold]![cold]![cold]![cold] ) |
+| [Goat Fur Parka][goat_armor] | **14** ( ![cold]![cold]![cold]![cold]![cold]![cold]![cold] )|
+| [Goat Fur Pants][goat_armor] | **12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )|
+| [Goat Fur Boots][goat_armor] | **10** ( ![cold]![cold]![cold]![cold]![cold] ) |
 
 <br>
 
@@ -37,10 +37,10 @@ Insulation items fit for hot environments:
 |------|----------------- |
 | [Hoglin Hide](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hoglin-Hide) | **2** ( ![heat] ) |
 | [Rabbit Hide](https://minecraft.wiki/w/Rabbit_Hide) | **1.5** ( ![heat_half] ) |
-| [Hoglin Headpiece][hoglin_armor] | **8** ( ![heat]![heat]![heat]![heat] ) |
-| [Hoglin Tunic][hoglin_armor] | **12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )|
-| [Hoglin Trousers][hoglin_armor] | **10** ( ![heat]![heat]![heat]![heat]![heat] )|
-| [Hoglin Hooves][hoglin_armor] | **8** ( ![heat]![heat]![heat]![heat] ) |
+| [Hoglin Headpiece][hoglin_armor] | **10** ( ![heat]![heat]![heat]![heat]![heat] ) |
+| [Hoglin Tunic][hoglin_armor] | **14** ( ![heat]![heat]![heat]![heat]![heat]![heat]![heat] )|
+| [Hoglin Trousers][hoglin_armor] | **12** ( ![heat]![heat]![heat]![heat]![heat]![heat] )|
+| [Hoglin Hooves][hoglin_armor] | **10** ( ![heat]![heat]![heat]![heat]![heat] ) |
 
 <br>
 
@@ -50,10 +50,10 @@ Insulation items fit for both hot and cold environments. This type of insulation
 | Item | Insulation |
 |------|----------------- |
 | [Leather](https://minecraft.wiki/w/Leather) | **1+1** ( ![neutral] ) |
-| [Leather Cap](https://minecraft.wiki/w/Leather_Cap) | **4+4** ( ![neutral]![neutral]![neutral]![neutral] ) |
-| [Leather Tunic](https://minecraft.wiki/w/Leather_Tunic) | **6+6** ( ![neutral]![neutral]![neutral]![neutral]![neutral]![neutral] )|
-| [Leather Pants](https://minecraft.wiki/w/Leather_Pants) | **5+5** ( ![neutral]![neutral]![neutral]![neutral]![neutral] )|
-| [Leather Boots](https://minecraft.wiki/w/Leather_Boots) | **4+4** ( ![neutral]![neutral]![neutral]![neutral] ) |
+| [Leather Cap](https://minecraft.wiki/w/Leather_Cap) | **5+5** ( ![neutral]![neutral]![neutral]![neutral]![neutral] ) |
+| [Leather Tunic](https://minecraft.wiki/w/Leather_Tunic) | **7+7** ( ![neutral]![neutral]![neutral]![neutral]![neutral]![neutral]![neutral] )|
+| [Leather Pants](https://minecraft.wiki/w/Leather_Pants) | **6+6** ( ![neutral]![neutral]![neutral]![neutral]![neutral]![neutral] )|
+| [Leather Boots](https://minecraft.wiki/w/Leather_Boots) | **5+5** ( ![neutral]![neutral]![neutral]![neutral]![neutral] ) |
 
 <br>
 
@@ -63,3 +63,7 @@ Insulation items fit for both hot and cold environments. This type of insulation
 | Item | Insulation |
 |------|----------------- |
 | [Chameleon Molt](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Chameleon-Molt) | **2** ( ![adapt] ) |
+| [Chameleon Scale Helmet][chameleon_armor] | **10** ( ![adapt]![adapt]![adapt]![adapt]![adapt] ) |
+| [Chameleon Scale Chestplate][chameleon_armor] | **14** ( ![adapt]![adapt]![adapt]![adapt]![adapt]![adapt]![adapt] )|
+| [Chameleon Scale Leggings][chameleon_armor] | **12** ( ![adapt]![adapt]![adapt]![adapt]![adapt]![adapt] )|
+| [Chameleon Scale Boots][chameleon_armor] | **10** ( ![adapt]![adapt]![adapt]![adapt]![adapt] ) |

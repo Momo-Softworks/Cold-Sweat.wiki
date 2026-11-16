@@ -18,12 +18,12 @@ World temperature measures how the player experiences the temperature of a given
 If the world temperature for a player exceeds a specific critical value (normally a lower bound of **50 °F / 10 °C**, and upper bound of **100 °F / 38 °C**), the player's body temperature will begin to decrease or increase respectively. This process is accelerated for more extreme world temperatures. 
 
 **Most things that affect the ambient temperature are part of the world itself. These things are:**
-* The temperature of biomes bear the player
+* The temperature of biomes near the player
 * The time of day
 * Nearby blocks, such as lava or ice
 * The current season (if a seasons mod is installed)
 * The player's depth underground
-* Wetness, caused by water or rain
+* Wetness, caused by water or rain. The player can dry off instantly by using a sponge, which turns it into a wet sponge.
 <br>
 
 The current world temperature is represented by a graphic that surrounds the player's body temperature. This will appear as icicles in cold environments, or fire in hot environments.
@@ -35,6 +35,14 @@ The current world temperature is represented by a graphic that surrounds the pla
   <img src="https://github.com/user-attachments/assets/1e4a21ce-9aa3-4569-8c48-aeed54e16c20" alt="Temp indicator" height="100"/>
 </details>
 <br>
+
+### Acclimation
+
+Over time, the player gradually acclimates to their environment, shifting the range of habitable world temperatures:
+* Spending time in **cold** environments lowers the lower bound by up to about 21 °F (11.5 °C), but also lowers the upper bound by up to about 10 °F (6 °C).
+* Spending time in **hot** environments raises the upper bound by up to about 21 °F (11.5 °C), but also raises the lower bound by up to about 10 °F (6 °C).
+
+Acclimation is slow, taking about an hour of play to reach its full effect. It gradually wears off when the player spends time in a moderate climate.
 
 ---
 

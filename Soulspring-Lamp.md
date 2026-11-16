@@ -10,7 +10,7 @@ The **Soulspring Lamp** is an item that reduces the local world temperature to a
 
 
 ### Usage
-When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 aura of cooling, reducing all nearby entities' temperatures to at most **1 degree below the overheating threshold**. This effect does not stack with multiple lamps, and only one soulspring lamp consumes fuel if multiple are present.
+When held in the player's main hand or offhand in the Nether, the soulspring lamp emits a 10x10x10 aura of cooling, reducing all nearby entities' world temperature to **99% of the overheating threshold**. In extremely hot areas, the lamp can be overwhelmed, reducing the temperature by only 60% instead. This effect does not stack with multiple lamps, and only one soulspring lamp consumes fuel if multiple are present. The lamp will also work if equipped in a [Curios](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Curios) slot, though no slot accepts it by default (a datapack must be written to assign the soulspring lamp to a Curio slot).
 
 <details>
   <summary>[Expand] <i>A soulspring lamp held in the player's offhand</i></summary>
@@ -20,9 +20,9 @@ When held in the player's main hand or offhand, the soulspring lamp emits a 9x9 
 <br>
 
 ### Fueling
-During use, the soulspring lamp gradually runs out of fuel. The rate of fuel consumption depends on how high the world temperature is above the player's maximum threshold. This can be anywhere from **6** to **18** fuel per minute.
+During use, the soulspring lamp gradually runs out of fuel. The rate of fuel consumption depends on how high the world temperature is above the player's maximum threshold. This can be anywhere from **1.2** to **3.6** fuel per minute.
 
-By default, the soulspring lamp is fueled with [soul sprouts](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout/), with each one increasing the lamp's fuel by 4. This means 16 soul sprouts can completely fuel an empty soulspring lamp Fuel items are inserted into the soulspring lamp by clicking the fuel item onto the same slot as the lamp when in an inventory.
+By default, the soulspring lamp is fueled with [soul sprouts](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Soul-Sprout/), with each one increasing the lamp's fuel by 4. This means 16 soul sprouts can completely fuel an empty soulspring lamp. Fuel items are inserted into the soulspring lamp by clicking the fuel item onto the same slot as the lamp when in an inventory.
 
 <details>
   <summary>[Expand] <i>A Soul Sprout being inserted into the soulspring lamp</i></summary>

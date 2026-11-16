@@ -4,17 +4,17 @@
     <td><img src="https://imgur.com/7RlApyA.png" alt="Frosted Icebox" width="90"/></td>
     <td>
 
-The **Icebox** is a technical block that is used to cool [Waterskins](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Waterskin).<br>
-It can also cool down nearby players when equipped with a [Smokestack](https://github.com/MikulGamour/Cold-Sweat-Rework-Forge/wiki/Smokestack).
+The **Icebox** is a technical block that is used to cool [Waterskins](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Waterskin).<br>
+It can also cool down nearby players when equipped with a [Smokestack](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Smokestack).
     </td>
 </tr>
 </table>
 
 ### Usage
 
-Up to 9 waterskins can be placed into the top slots of its GUI, which will decrease in temperature at a rate of **1 °F every 2 seconds** if the icebox has adequate fuel, **down to 70° F or 21° C**. If all waterskins are at their minimum temperature, or the icebox does not contain any waterskins, no fuel will be consumed.
+Up to 9 waterskins can be placed into the top slots of its GUI, which will gradually decrease in temperature if the icebox has adequate fuel, becoming **fully cooled after 50 seconds**. If all waterskins are at their minimum temperature, or the icebox does not contain any waterskins, no fuel will be consumed. Food items can also be stored in these slots.
 
-When equipped with a [smokestack](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Smokestack), the icebox has the ability to grant nearby players the Chill effect, up to level V (5), in a similar style to the [hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth). It can be powered from any side but the top to activate this behavior.
+When equipped with a [smokestack](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Smokestack), the icebox has the ability to grant nearby players the Frigidness effect, up to level V (5), in a similar style to the [hearth](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Hearth). It can be powered from any side but the top to activate this behavior. If "Automatic Icebox" is enabled in `coldsweat/world.toml`, it will instead turn on and off by itself based on the temperature of nearby players.
 
 <details>
   <summary>[Expand] <i>The GUI of an icebox cooling five waterskins</i></summary>
@@ -31,10 +31,10 @@ The icebox accepts the following items as fuel by default (% of fuel gauge reple
 
 * Snowball (1%)
 * Clay Ball (3.7%)
-* Snow Block (10%)
+* Snow Block (4%)
+* Powder Snow (10%)
 * Ice (25%)
 * Clay Block (33%)
-* Powder Snow (10%)
 * Packed Ice (100%)
 
 #### Automation

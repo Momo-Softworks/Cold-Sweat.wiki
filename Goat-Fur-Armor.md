@@ -38,7 +38,7 @@ Goat fur armor is a low-protection armor set crafted from [Goat Fur](https://git
     <td>Insulation</td>
     <td>
 
-**8** ( ![cold]![cold]![cold]![cold] )
+**10** ( ![cold]![cold]![cold]![cold]![cold] )
 </td>
 </tr>
 </table>
@@ -80,7 +80,7 @@ Goat Fur (5)
     <td>Insulation</td>
     <td>
 
-**12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )
+**14** ( ![cold]![cold]![cold]![cold]![cold]![cold]![cold] )
 </td>
 </tr>
 </table>
@@ -122,7 +122,7 @@ Goat Fur (8)
     <td>Insulation</td>
     <td>
 
-**10** ( ![cold]![cold]![cold]![cold]![cold] )
+**12** ( ![cold]![cold]![cold]![cold]![cold]![cold] )
 </td>
 </tr>
 </table>
@@ -164,7 +164,7 @@ Goat Fur (7)
     <td>Insulation</td>
     <td>
 
-**8** ( ![cold]![cold]![cold]![cold] )
+**10** ( ![cold]![cold]![cold]![cold]![cold] )
 </td>
 </tr>
 </table>

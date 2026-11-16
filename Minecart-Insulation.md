@@ -24,15 +24,15 @@ An entity inside an insulated minecart will not experience any detrimental chang
 <br>
 
 ### Crafting
-Minecart insulation can be crafted in a 3x3 grid with the following recipe. Any color of wool can be interchangeably used:
+Minecart insulation can be crafted in a 3x3 grid with the following recipe. Any color of wool can be interchangeably used, and [goat fur](https://github.com/Momo-Softworks/Cold-Sweat/wiki/Goat-Fur) can be used in place of wool:
 
-<img src="https://imgur.com/IsB1VVP.png" alt="Minecart insulation recipe" width="300"/>
+<img src="https://imgur.com/XrWDslu.gif" alt="Minecart insulation recipe" width="300"/>
 
 **Ingredients:**
 <br>
 Leather (3)
 <br>
-Wool (2)
+Wool or Goat Fur (2)
 
 A Minecart with Insulation can also be crafted using the following recipe. This recipe is shaped, meaning the minecart insulation must be in the slot above the minecart:
 
@@ -44,6 +44,17 @@ Minecart (1)
 <br>
 Minecart Insulation (1)
 
+Alternatively, an insulated minecart can be crafted in one step (without crafting minecart insulation first) using the following recipe.
+
+<img src="https://imgur.com/SzIJo1r.gif" alt="Minecart insulation recipe" width="300"/>
+
+**Ingredients:**
+<br>
+Minecart (1)
+<br>
+Leather (3)
+<br>
+Wool or Goat Fur (2)
 <br>
 
 ### Properties
