@@ -17,7 +17,7 @@
 > Note: In 1.16, Cold Sweat adds a goat entity that mirrors the one present in 1.18.
 
 ### Usages
-Goat fur is primarily an insulation item fit for cold environments. It grants 2 cold insulation ( ![cold] ) when applied to armor.
+Goat fur is primarily an insulation item fit for cold environments. It grants 1 cell of cold insulation ( ![cold] ) when applied to armor.
 
 <details>
   <summary>[Expand] <i>Fur being sewn into a diamond chestplate</i></summary>

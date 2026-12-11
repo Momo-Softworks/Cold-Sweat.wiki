@@ -15,7 +15,7 @@
 **1-3 hoglin hide** are dropped when a [Hoglin](https://minecraft.wiki/w/Hoglin) dies, replacing its usual leather drop. **1-2 hoglin hide** can also be obtained by bartering with [Piglins](https://minecraft.wiki/w/Piglin).
 
 ### Usages
-Hoglin hide is primarily an insulation item fit for hot environments. It grants 2 heat insulation ( ![heat] ) when applied to armor.
+Hoglin hide is primarily an insulation item fit for hot environments. It grants 1 cell of heat insulation ( ![heat] ) when applied to armor.
 
 <details>
   <summary>[Expand] <i>Hoglin Hide being sewn into a diamond chestplate</i></summary>

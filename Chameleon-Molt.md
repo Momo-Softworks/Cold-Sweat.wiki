@@ -17,7 +17,7 @@ Chameleon molt is dropped by a [chameleon](https://github.com/Momo-Softworks/Col
 Chameleon molt is also dropped when the mob is killed.
 
 ### Usages
-Chameleon molt grants 2 adaptive insulation ( ![adapt] ) when applied to armor. 
+Chameleon molt grants 1 cell of adaptive insulation ( ![adapt] ) when applied to armor. 
 
 Adaptive insulation is a special kind of insulation that adapts to the player's environment, gradually morphing into either hot or cold insulation as needed. This change is visually indicated by the color of the insulation icon when applied to armor.
 
