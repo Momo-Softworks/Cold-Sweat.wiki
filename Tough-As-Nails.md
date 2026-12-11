@@ -16,5 +16,7 @@ Cold Sweat adds the following features and mechanics for support with [Tough As 
 
   | Armor | Helmet | Chestplate | Leggings | Boots |
   |-------|--------|------------|----------|-------|
-  | Leaf (heat) | 5 | 7 | 6 | 5 |
-  | Wool (cold) | 7.5 | 10.5 | 9 | 7.5 |
+  | Leaf (heat) | 2.5 | 3.5 | 3 | 2.5 |
+  | Wool (cold) | 3.75 | 5.25 | 4.5 | 3.75 |
+
+  * Values are in cells. Each piece has 5, 7, 6 or 5 partial cells (helmet, chestplate, leggings, boots). Each leaf cell is half full (0.5) and each wool cell is 0.75 full.

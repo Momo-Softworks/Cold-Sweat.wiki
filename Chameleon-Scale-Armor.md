@@ -35,7 +35,7 @@ Like chameleon molt, the armor's insulation gradually adapts to the wearer's env
     <td>Insulation</td>
     <td>
 
-**10** ( ![adapt]![adapt]![adapt]![adapt]![adapt] )
+**5** ( ![adapt]![adapt]![adapt]![adapt]![adapt] )
 </td>
 </tr>
 </table>
@@ -77,7 +77,7 @@ Chameleon Molt (5)
     <td>Insulation</td>
     <td>
 
-**14** ( ![adapt]![adapt]![adapt]![adapt]![adapt]![adapt]![adapt] )
+**7** ( ![adapt]![adapt]![adapt]![adapt]![adapt]![adapt]![adapt] )
 </td>
 </tr>
 </table>
@@ -119,7 +119,7 @@ Chameleon Molt (8)
     <td>Insulation</td>
     <td>
 
-**12** ( ![adapt]![adapt]![adapt]![adapt]![adapt]![adapt] )
+**6** ( ![adapt]![adapt]![adapt]![adapt]![adapt]![adapt] )
 </td>
 </tr>
 </table>
@@ -161,7 +161,7 @@ Chameleon Molt (7)
     <td>Insulation</td>
     <td>
 
-**10** ( ![adapt]![adapt]![adapt]![adapt]![adapt] )
+**5** ( ![adapt]![adapt]![adapt]![adapt]![adapt] )
 </td>
 </tr>
 </table>
